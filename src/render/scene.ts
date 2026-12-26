@@ -100,9 +100,12 @@ export class SpaceScene {
     const face = this.facing.get(o.id)
     if (face) return { focus: p, distanceKm, yaw: Math.atan2(face[1], face[0]) + 0.35, pitch: Math.max(-1.3, Math.min(1.3, Math.asin(face[2]) + (face[2] > 0.6 ? -0.4 : 0.4))) }
     if (o.kind === 'satellite' || o.kind === 'station') {
-      // Look down on it, with Earth behind.
-      const up = sub(p, this.registry.get('earth')!.position(t)!)
-      return { focus: p, distanceKm, yaw: Math.atan2(up[1], up[0]) + 0.35, pitch: Math.max(-1.3, Math.min(1.3, Math.asin(up[2] / norm(up)) + 0.25)) }
+      // Look at it from above and to the side, with Earth's curve behind.
+      const e = sub(p, this.registry.get('earth')!.position(t)!), n = norm(e), flat = Math.hypot(e[0], e[1]) || 1
+      const side = [-e[1] / flat, e[0] / flat, 0]
+      const [c, q] = [Math.cos(1.12), Math.sin(1.12)]
+      const at = [0, 1, 2].map((k) => (e[k] / n) * c + side[k] * q)
+      return { focus: p, distanceKm, yaw: Math.atan2(at[1], at[0]), pitch: Math.max(-1.3, Math.min(1.3, Math.asin(at[2]))) }
     }
     return { focus: p, distanceKm, yaw: lit ? Math.atan2(d[1], d[0]) + 0.65 : this.view.yaw, pitch: 0.32 }
   }
