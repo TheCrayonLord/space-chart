@@ -95,6 +95,7 @@ export function satelliteObjects(records: OmmRecord[], accessed = new Date().toI
     return {
       id: satelliteId(r.NORAD_CAT_ID), name: k?.name ?? r.OBJECT_NAME, aliases: k?.aliases, kind: k?.kind ?? 'satellite', parentId: 'earth',
       importance: k?.importance ?? 0.05, color: k ? '#ffffff' : '#7fd4ff', viewKm: 500, orbitPeriodDays: 1 / r.MEAN_MOTION,
+      aroundEarth: (t) => satellitePosition(r, t),
       position: (t) => { const p = satellitePosition(r, t); return p && add(helio(Body.Earth, t), p) },
       get facts(): Fact[] {
         return [

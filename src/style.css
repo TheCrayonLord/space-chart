@@ -56,6 +56,15 @@ details.group > summary { font-weight: 600; font-size: 14px; }
 .facts dt { color: var(--soft); } .facts dd { margin: 0; overflow-wrap: anywhere; }
 .story p { margin: 0 0 11px; }
 .kids summary { font-size: 14px; font-weight: 600; }
+.ahead { border: 1px solid var(--line); border-radius: 10px; padding: 11px 13px 4px; margin: 14px 0; }
+.ahead h3 { margin: 0; font-size: 15px; } .ahead .facts { margin: 8px 0; } .ahead .facts:empty { display: none; }
+.dates button { display: flex; justify-content: space-between; gap: 12px; width: 100%; padding: 7px 0; border-top: 1px solid var(--line); font-size: 14px; text-align: left; }
+.dates .on { color: var(--accent); white-space: nowrap; } .dates button:hover .on { text-decoration: underline; }
+.ahead h4 { margin: 12px 0 6px; font-size: 14px; } .ahead .note { margin: 8px 0; }
+.place { display: grid; grid-template-columns: minmax(0, 1fr); gap: 7px; margin-bottom: 8px; } .pair { display: flex; gap: 7px; } .pair > * { flex: 1; min-width: 0; } .pair .quiet { padding: 6px 4px; } .pair label { font-size: 12.5px; color: var(--soft); }
+.place input { display: block; width: 100%; color: #fff; background: rgba(0, 0, 0, .25); border: 1px solid var(--line); border-radius: 8px; padding: 6px 9px; font-size: 16px; }
+.lit { display: block; color: var(--soft); font-size: 12.5px; }
+.ahead .chips { align-items: center; border-top: 1px solid var(--line); font-size: 13px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 9px 0; }
 .chips button { border: 1px solid var(--line); border-radius: 7px; padding: 3px 9px; font-size: 13px; }
 .chips button:hover { background: rgba(150, 180, 240, .15); }

@@ -16,6 +16,8 @@ export interface SpaceObject {
   importance: number
   /** Sun-centred ecliptic J2000 km. null means there is no data for that time. */
   position(t: Date): Vec3 | null
+  /** Satellites only: position measured from Earth's centre. */
+  aroundEarth?: (t: Date) => Vec3 | null
   orbitPeriodDays?: number
   /** Radius that frames the object nicely when it has no known size (km). */
   viewKm?: number

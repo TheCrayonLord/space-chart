@@ -45,7 +45,7 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)')
 const phone = matchMedia('(max-width: 760px)')
 let returnTo: HTMLElement | null = null
 
-const info = createInfoTab($('info'), { registry, now: () => clock.now(), story: (id) => stories?.getStory(id), go, measure: startRuler, canGo: (id) => scene.canGo(id), isHere: (id) => scene.headingFor === id, close: () => select(null) })
+const info = createInfoTab($('info'), { registry, now: () => clock.now(), story: (id) => stories?.getStory(id), go, setDate: (d) => { clock.setDate(d); drawTime() }, measure: startRuler, canGo: (id) => scene.canGo(id), isHere: (id) => scene.headingFor === id, close: () => select(null) })
 const jump = createJumpList($<HTMLInputElement>('search'), $('results'), $('groups'), { registry, go })
 createLayers($('layers'), scene.layers)
 const drawTime = createTimeBar($('time'), clock)
@@ -279,7 +279,7 @@ async function start() {
   if (stories) registry.add(stories.exomoonObjects(registry))
   jump.refresh()
   tryWanted()
-  if (info.current && !scene.flying) info.show(info.current)
+  if (info.current) info.show(info.current)
   await satellites
   if (failed.length) notice('failed', `Some things could not be loaded: ${failed.join(', ')}. Reload to try again.`)
   jump.refresh()

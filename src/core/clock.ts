@@ -1,4 +1,5 @@
 const MIN = Date.UTC(1900, 0, 1), MAX = Date.UTC(2100, 11, 31)
+export const MAX_DATE = MAX
 const clamp = (t: number) => Math.min(MAX, Math.max(MIN, t))
 
 export class Clock {

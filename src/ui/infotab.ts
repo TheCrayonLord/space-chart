@@ -3,12 +3,14 @@ import { allFacts, KIND_NAMES, liveFacts, mergeFacts, summary } from '../content
 import type { Story } from '../content/stories'
 import type { Fact, SpaceObject } from '../core/types'
 import { REAL_SURFACE } from '../render/bodies'
+import { createAhead } from './ahead'
 import { h } from './dom'
 
 export interface InfoOptions {
   registry: Registry; now: () => Date; story: (id: string) => Story | undefined
   canGo: (id: string) => boolean
   isHere: (id: string) => boolean
+  setDate: (d: Date) => void
   measure: (id: string) => void
   go: (id: string) => void; close: () => void
 }
@@ -16,13 +18,14 @@ const niceDate = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString('e
 
 export function createInfoTab(root: HTMLElement, opt: InfoOptions) {
   let shown: SpaceObject | null = null
-  let live: HTMLElement | null = null, fly: HTMLElement | null = null
+  let live: HTMLElement | null = null, fly: HTMLElement | null = null, ahead: ReturnType<typeof createAhead> = null
   const rows = (facts: Fact[]) => facts.flatMap((f) => [h('dt', {}, f.label), h('dd', {}, f.value)])
 
   function show(o: SpaceObject | null, focus = false) {
     shown = o
     root.hidden = !o
     root.replaceChildren()
+    ahead = null
     if (!o) return
     const s = opt.story(o.id)
     const parent = o.parentId ? opt.registry.get(o.parentId) : undefined
@@ -36,6 +39,7 @@ export function createInfoTab(root: HTMLElement, opt: InfoOptions) {
     fly = h('button', { type: 'button', class: 'fly', onclick: () => opt.go(o.id) }, 'Go there')
     fly.hidden = opt.isHere(o.id) || !opt.canGo(o.id)
     live = h('dl', { class: 'facts' }, ...rows(liveFacts(o, opt.registry, opt.now())))
+    ahead = createAhead(o, { registry: opt.registry, now: opt.now, setDate: (d) => { opt.setDate(d); tick() } })
     const close = h('button', { type: 'button', class: 'icon close', 'aria-label': 'Close information', onclick: opt.close }, '✕')
     root.append(
       h('header', {},
@@ -45,6 +49,7 @@ export function createInfoTab(root: HTMLElement, opt: InfoOptions) {
         status && h('p', { class: 'status' }, status),
         h('div', { class: 'actions' }, fly, h('button', { type: 'button', class: 'quiet', onclick: () => opt.measure(o.id) }, 'Measure from here')),
         live,
+        ahead?.el,
         h('div', { class: 'story' }, ...(s?.paragraphs ?? [summary(o, opt.registry)]).map((p) => h('p', {}, p))),
         facts.length > 0 && h('dl', { class: 'facts' }, ...rows(facts)),
         kids.length > 0 && h('details', { class: 'kids', open: kids.length <= 12 },
@@ -59,6 +64,7 @@ export function createInfoTab(root: HTMLElement, opt: InfoOptions) {
   function tick() {
     if (shown && fly) fly.hidden = opt.isHere(shown.id) || !opt.canGo(shown.id)
     if (shown && live) live.replaceChildren(...rows(liveFacts(shown, opt.registry, opt.now())))
+    ahead?.tick()
   }
   return { show, tick, get current() { return shown } }
 }
