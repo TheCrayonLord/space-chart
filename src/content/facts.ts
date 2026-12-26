@@ -39,6 +39,20 @@ export function period(days: number): string {
   return days < 1000 ? `${formatNumber(days)} days` : `${formatNumber(days / 365.25)} years`
 }
 
+/** Facts about the same thing go by different names in stories and catalogues. */
+const TOPICS: [string, RegExp][] = [
+  ['orbit', /^(circles .* every|year length|time to orbit .*|time per orbit)$/i], ['temperature', /temperature|^(day|night) side$/i], ['mass', /^mass$/i],
+  ['found', /^(discovered|announced|first recorded)$/i], ['method', /^found by$/i], ['width', /^(width|size|size across)$/i], ['type', /^(type|star type)$/i],
+  ['planets', /planets/i], ['constellation', /^constellation$/i],
+]
+const topic = (label: string) => TOPICS.find(([, r]) => r.test(label))?.[0] ?? label.toLowerCase()
+
+/** The story's facts, plus calculated ones on subjects the story does not cover. */
+export function mergeFacts(own: Fact[], story: Fact[]): Fact[] {
+  const covered = new Set(story.map((f) => topic(f.label)))
+  return [...own.filter((f) => !covered.has(topic(f.label))), ...story]
+}
+
 /** One plain sentence for objects without a written story. */
 export function summary(o: SpaceObject, r: Registry): string {
   const parent = o.parentId ? r.get(o.parentId) : undefined

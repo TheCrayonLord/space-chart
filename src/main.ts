@@ -45,7 +45,7 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)')
 const phone = matchMedia('(max-width: 760px)')
 let returnTo: HTMLElement | null = null
 
-const info = createInfoTab($('info'), { registry, now: () => clock.now(), story: (id) => stories?.getStory(id), go, measure: startRuler, isHere: (id) => scene.headingFor === id, close: () => select(null) })
+const info = createInfoTab($('info'), { registry, now: () => clock.now(), story: (id) => stories?.getStory(id), go, measure: startRuler, canGo: (id) => scene.canGo(id), isHere: (id) => scene.headingFor === id, close: () => select(null) })
 const jump = createJumpList($<HTMLInputElement>('search'), $('results'), $('groups'), { registry, go })
 createLayers($('layers'), scene.layers)
 const drawTime = createTimeBar($('time'), clock)
@@ -95,14 +95,15 @@ function go(id: string) {
   openPanel(false)
   scene.goTo(id, calm.matches)
   select(id)
-  history.replaceState(null, '', `#${encodeURIComponent(id)}`)
+  const address = `#${encodeURIComponent(id)}`
+  if (location.hash !== address) history.pushState(null, '', address)
 }
 const tour = createTour($('tour'), {
   registry, now: () => clock.now(), auto: () => !calm.matches, read: go,
   fly: (id) => { select(null); scene.selectedId = id; scene.goTo(id, calm.matches) },
 })
-$('start-tour').addEventListener('click', () => { openPanel(false); clock.reset(); tour.start() })
-scene.onClick = select
+$('start-tour').addEventListener('click', () => { openPanel(false); scene.ruler = null; drawRuler(); clock.reset(); tour.start() })
+scene.onClick = (id) => { if (tour.running) tour.hold(); select(id) }
 scene.onOpen = go
 
 /** An address like #jupiter opens there. Data arrives in stages, so keep trying until it is all in. */
@@ -116,6 +117,8 @@ addEventListener('hashchange', () => { try { wanted = decodeURIComponent(locatio
 
 addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && tour.running) { tour.stop(); scene.selectedId = null; return }
+  if (e.key === 'Escape' && document.body.classList.contains('panel-open')) { openPanel(false); $('menu').focus(); return }
+  if (e.key === 'Escape' && scene.ruler && !$<HTMLDialogElement>('credits').open) { scene.ruler = null; drawRuler(); return }
   if (e.key === 'Escape' && info.current && !$<HTMLDialogElement>('credits').open) { select(null); return }
   if ((e.target as HTMLElement).closest('input, nav, aside, dialog')) { return }
   const k: Record<string, () => void> = {
@@ -140,7 +143,9 @@ const ZERO = () => [0, 0, 0] as [number, number, number]
 const nearList = () => { scene.near = [...registry.all()].filter((o) => o.importance > 0.5 && !['star', 'galaxy', 'extragalactic', 'exoplanet'].includes(o.kind)) }
 
 async function addSatellites() {
-  const set = await loadSatellites(new Date())
+  // Only slow when our saved copy is old and fresh data has to come from CelesTrak.
+  const slow = window.setTimeout(() => notice('fetching', 'Fetching fresh satellite positions…'), 2500)
+  const set = await loadSatellites(new Date()).finally(() => { clearTimeout(slow); notice('fetching', null) })
   const objects = satelliteObjects(set.records, set.epoch.toISOString().slice(0, 10))
   registry.add(objects)
   nearList()
@@ -158,7 +163,7 @@ async function addSatellites() {
     cloud, layer: 'satellites', origin: (t) => earth.position(t),
     fade: (v, _s, c) => {
       const near = norm(sub(v.focus, earth.position(c.now())!)) + v.distanceKm
-      const tooFar = Math.abs(+c.now() - +set.epoch) > 7 * 86400000, tooFast = Math.abs(c.rate) > 3600 && !c.paused
+      const tooFar = Math.abs(+c.now() - +set.epoch) > 7 * 86400000, tooFast = Math.abs(c.rate) >= 3600 && !c.paused
       const around = near < 3e6 && scene.layers.satellites
       notice('satellites', !around ? null : tooFar ? `Satellites are hidden: tracking data only covers about a week either side of ${day}.` : tooFast ? 'Satellites are hidden at this speed: they circle Earth too fast to follow.' : null)
       return tooFar || tooFast ? 0 : 0.62 * clamp01((3e6 - near) / 2e6)
@@ -264,15 +269,20 @@ async function start() {
   jump.refresh()
   tryWanted()
   const parts: [string, Promise<void>][] = [
-    ['stories', addStories()], ['satellites', addSatellites()], ['moons', getJson<Parameters<typeof minorMoonObjects>[0]>('moons').then((d) => registry.add(minorMoonObjects(d, registry)))],
+    ['stories', addStories()], ['moons', getJson<Parameters<typeof minorMoonObjects>[0]>('moons').then((d) => registry.add(minorMoonObjects(d, registry)))],
     ['asteroids', addSmallBodies()], ['stars', addStars()], ['galaxies', addGalaxies()],
   ]
   const failed: string[] = []
-  await Promise.all(parts.map(([name, p]) => p.then(() => { tryWanted() }, (e) => { console.error(e); failed.push(name) })))
+  const watch = ([name, p]: [string, Promise<void>]) => p.then(() => { tryWanted() }, (e) => { console.error(e); failed.push(name) })
+  const satellites = watch(['satellites', addSatellites()])
+  await Promise.all(parts.map(watch))
   if (stories) registry.add(stories.exomoonObjects(registry))
+  jump.refresh()
+  tryWanted()
+  if (info.current && !scene.flying) info.show(info.current)
+  await satellites
   if (failed.length) notice('failed', `Some things could not be loaded: ${failed.join(', ')}. Reload to try again.`)
   jump.refresh()
-  if (info.current && !scene.flying) info.show(info.current)
   tryWanted(true)
   document.body.dataset.ready = 'true'
 }

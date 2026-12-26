@@ -1,14 +1,9 @@
-import { Body, RotationAxis } from 'astronomy-engine'
 import * as THREE from 'three'
-import { equatorialToEcliptic } from '../core/frames'
+import { bodyAxes } from '../core/orientation'
 import type { SpaceObject, Vec3 } from '../core/types'
 
 const BASE = import.meta.env.BASE_URL
 export const REAL_SURFACE = new Set(['sun', 'mercury', 'venus', 'earth', 'moon', 'mars', 'jupiter', 'saturn', 'uranus', 'neptune'])
-const AXIS: Record<string, Body> = {
-  sun: Body.Sun, mercury: Body.Mercury, venus: Body.Venus, earth: Body.Earth, moon: Body.Moon, mars: Body.Mars,
-  jupiter: Body.Jupiter, saturn: Body.Saturn, uranus: Body.Uranus, neptune: Body.Neptune, pluto: Body.Pluto,
-}
 const sphere = new THREE.SphereGeometry(1, 96, 64)
 const loader = new THREE.TextureLoader()
 
@@ -115,6 +110,14 @@ gl_FragColor = vec4(0.35, 0.62, 1.0, 1.0) * clamp(pow(max(dot(vN, vP), 0.0) * 3.
         new THREE.MeshBasicMaterial({ map, transparent: true, side: THREE.DoubleSide, depthWrite: false }))))
     }
   }
+  dispose() {
+    this.group.traverse((x) => {
+      if (!(x instanceof THREE.Mesh)) return
+      if (x.geometry !== sphere) x.geometry.dispose()
+      const m = x.material as THREE.MeshStandardMaterial
+      m.map?.dispose(); m.alphaMap?.dispose(); m.emissiveMap?.dispose(); m.dispose()
+    })
+  }
   place(at: Vec3, scale: number, radiusPx: number, t: Date) {
     if (!this.textured && radiusPx > 10) this.addTexture()
     this.group.visible = true
@@ -127,18 +130,9 @@ gl_FragColor = vec4(0.35, 0.62, 1.0, 1.0) * clamp(pow(max(dot(vN, vP), 0.0) * 3.
 }
 
 const matrix = new THREE.Matrix4()
-/** Points north and the zero meridian the right way, using the official rotation formulas. */
 function orientation(id: string, t: Date): THREE.Matrix4 | null {
-  const body = AXIS[id]
-  if (!body) return null
-  const a = RotationAxis(body, t)
-  const ra = (a.ra * Math.PI) / 12, w = (a.spin * Math.PI) / 180
-  const n: Vec3 = [a.north.x, a.north.y, a.north.z]
-  const q: Vec3 = [-Math.sin(ra), Math.cos(ra), 0]
-  const m: Vec3 = [n[1] * q[2] - n[2] * q[1], n[2] * q[0] - n[0] * q[2], n[0] * q[1] - n[1] * q[0]]
-  const x: Vec3 = [0, 1, 2].map((k) => q[k] * Math.cos(w) + m[k] * Math.sin(w)) as Vec3
-  const X = new THREE.Vector3(...equatorialToEcliptic(x)).normalize(), Y = new THREE.Vector3(...equatorialToEcliptic(n)).normalize()
-  return matrix.makeBasis(X, Y, new THREE.Vector3().crossVectors(X, Y))
+  const a = bodyAxes(id, t)
+  return a && matrix.makeBasis(new THREE.Vector3(...a.x), new THREE.Vector3(...a.y), new THREE.Vector3(...a.z))
 }
 
 /** Soft round glow used for the Sun, stars and galaxies. */

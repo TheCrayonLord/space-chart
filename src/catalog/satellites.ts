@@ -23,6 +23,14 @@ export const unpack = (p: PackedSatellites): OmmRecord[] =>
 let live: { at: number; set: SatelliteSet } | null = null
 export const resetSatelliteCache = () => { live = null }
 
+export async function fetchLive(fetchFn: typeof fetch, timeoutMs = 45000): Promise<OmmRecord[]> {
+  const r = await fetchFn(LIVE_URL, { signal: AbortSignal.timeout(timeoutMs) })
+  if (!r.ok) throw new Error(`CelesTrak answered ${r.status}`)
+  const records = (await r.json()) as OmmRecord[]
+  if (!Array.isArray(records) || records.length < 1000) throw new Error('CelesTrak sent too little data')
+  return records
+}
+
 export async function loadSatellites(now: Date, fetchFn: typeof fetch = fetch): Promise<SatelliteSet> {
   const res = await fetchFn(`${import.meta.env?.BASE_URL ?? '/'}data/satellites.json`)
   if (!res.ok) throw new Error('Saved satellite data is missing')
@@ -33,10 +41,7 @@ export async function loadSatellites(now: Date, fetchFn: typeof fetch = fetch): 
   const stored = await readStored(now)
   if (stored) { live = stored; return stored.set }
   try {
-    const r = await fetchFn(LIVE_URL)
-    if (!r.ok) throw new Error(`CelesTrak answered ${r.status}`)
-    const records = (await r.json()) as OmmRecord[]
-    if (!Array.isArray(records) || records.length < 1000) throw new Error('CelesTrak sent too little data')
+    const records = await fetchLive(fetchFn)
     live = { at: now.getTime(), set: { epoch: now, records, origin: 'live' } }
     void writeStored({ generated: now.toISOString(), rows: pack(records) })
     return live.set

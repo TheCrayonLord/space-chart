@@ -1,5 +1,5 @@
 import type { Registry } from '../catalog/registry'
-import { allFacts, KIND_NAMES, liveFacts, summary } from '../content/facts'
+import { allFacts, KIND_NAMES, liveFacts, mergeFacts, summary } from '../content/facts'
 import type { Story } from '../content/stories'
 import type { Fact, SpaceObject } from '../core/types'
 import { REAL_SURFACE } from '../render/bodies'
@@ -7,6 +7,7 @@ import { h } from './dom'
 
 export interface InfoOptions {
   registry: Registry; now: () => Date; story: (id: string) => Story | undefined
+  canGo: (id: string) => boolean
   isHere: (id: string) => boolean
   measure: (id: string) => void
   go: (id: string) => void; close: () => void
@@ -25,15 +26,15 @@ export function createInfoTab(root: HTMLElement, opt: InfoOptions) {
     if (!o) return
     const s = opt.story(o.id)
     const parent = o.parentId ? opt.registry.get(o.parentId) : undefined
-    const kids = opt.registry.children(o.id).filter((c) => c.kind !== 'satellite')
+    const kids = opt.registry.children(o.id).filter((c) => !['satellite', 'asteroid', 'comet'].includes(c.kind))
       .sort((a, b) => b.importance - a.importance || a.name.localeCompare(b.name, 'en', { numeric: true }))
     const status = s?.status ?? o.status
     const own = allFacts(o, opt.registry)
-    const facts = s ? [...own.filter((f) => !s.facts.some((g) => g.label === f.label)), ...(o.facts === s.facts ? [] : s.facts)] : own
+    const facts = s ? mergeFacts(own, s.facts) : own
     const sources = [...(s?.sources ?? []), ...o.sources].filter((a, k, all) => all.findIndex((b) => b.url === a.url) === k)
     const invented = !REAL_SURFACE.has(o.id) && ['moon', 'dwarf', 'asteroid', 'comet'].includes(o.kind)
     fly = h('button', { type: 'button', class: 'fly', onclick: () => opt.go(o.id) }, 'Go there')
-    fly.hidden = opt.isHere(o.id)
+    fly.hidden = opt.isHere(o.id) || !opt.canGo(o.id)
     live = h('dl', { class: 'facts' }, ...rows(liveFacts(o, opt.registry, opt.now())))
     const close = h('button', { type: 'button', class: 'icon close', 'aria-label': 'Close information', onclick: opt.close }, '✕')
     root.append(
@@ -56,7 +57,7 @@ export function createInfoTab(root: HTMLElement, opt: InfoOptions) {
     if (focus) close.focus()
   }
   function tick() {
-    if (shown && fly) fly.hidden = opt.isHere(shown.id)
+    if (shown && fly) fly.hidden = opt.isHere(shown.id) || !opt.canGo(shown.id)
     if (shown && live) live.replaceChildren(...rows(liveFacts(shown, opt.registry, opt.now())))
   }
   return { show, tick, get current() { return shown } }

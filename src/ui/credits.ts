@@ -15,7 +15,7 @@ export function fillCredits(dialog: HTMLDialogElement) {
   dialog.replaceChildren(
     h('h2', {}, 'About this chart'),
     h('p', {}, 'Sizes and distances are true to scale. Rings, dots and glows are markers, so you can find things too small to see. The Milky Way, glowing galaxies and the surfaces of worlds without pictures are illustrations.'),
-    h('p', {}, 'More than a million asteroids are known. This chart shows several thousand of the brightest, plus comets that return within 200 years.'),
+    h('p', {}, 'More than a million asteroids are known. This chart shows several thousand of the brightest, plus comets that return within 200 years. A few tiny moons are left out because no orbit we could use is published: one of Saturn, two of Haumea and one of Makemake.'),
     h('h3', {}, 'Where everything comes from'),
     h('ul', { class: 'credits' }, ...CREDITS.map(([what, who, lic, url]) => h('li', {}, h('strong', {}, what), h('br'), h('a', { href: url, target: '_blank', rel: 'noopener' }, who), ` · ${lic}`))),
     h('button', { type: 'button', class: 'fly', onclick: () => dialog.close() }, 'Close'))

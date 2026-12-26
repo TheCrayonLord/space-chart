@@ -31,5 +31,5 @@ export function createTour(root: HTMLElement, opt: { registry: Registry; now: ()
     if (opt.auto()) timer = window.setTimeout(() => { if (at < list.length - 1) go(at + 1) }, STAY_MS)
   }
   function stop() { clearTimeout(timer); root.hidden = true; at = -1; document.body.classList.remove('touring') }
-  return { start: () => go(0), stop, get running() { return at >= 0 } }
+  return { start: () => go(0), stop, /** Stops moving on by itself, so someone can read. */ hold: () => clearTimeout(timer), get running() { return at >= 0 } }
 }

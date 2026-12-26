@@ -34,7 +34,7 @@ An interactive 3D map of space for exploring and feeling true scale: planets, mo
 | Active satellites and stations | about 17,000, including ISS, Tiangong, Hubble | CelesTrak |
 | Probes | Voyager 1 and 2, Pioneer 10 and 11, New Horizons, Parker Solar Probe, Solar Orbiter, Webb, Juno, Lucy, Psyche, Europa Clipper, JUICE | JPL Horizons |
 | Stars | naked-eye stars (magnitude 6.5 or brighter) and all within 25 parsecs | HYG v4.1 |
-| Planets of other stars | about 5,400 | Open Exoplanet Catalogue (MIT) |
+| Planets of other stars | about 6,460 | NASA Exoplanet Archive |
 | Galaxies | those with a usable distance | OpenNGC (CC BY-SA 4.0) |
 | Objects in other galaxies | R136a1, WOH G64, S Doradus and SN 1987A (Large Magellanic Cloud); M31* and Hubble's V1 (Andromeda); NGC 604 and M33 X-7 (Triangulum); M87*; M51-ULS-1b (planet candidate); 3C 273; TON 618; Icarus; Earendel | hand-written, individually sourced |
 
@@ -75,7 +75,7 @@ A daily GitHub job downloads fresh satellite and moon data and republishes the s
 
 ## Not in this version
 
-Debris and dead satellites, rovers and landers on surfaces, asteroids beyond the dwarf planets, spacecraft 3D models, sky view from the ground, accounts or saved places.
+Debris and dead satellites, rovers and landers on surfaces, asteroids too faint for the brightness cut, spacecraft 3D models, sky view from the ground, accounts or saved places.
 
 ## Failure would be
 
@@ -84,3 +84,10 @@ Losing your place in empty space, not knowing what you're looking at, or present
 ## Left to the builder
 
 Visual styling details, marker icons, wording of short interface messages.
+
+## Changes made while building
+
+- Scope grew at the user's request: all planetary moons with a published orbit, about 5,500 asteroids, comets and interstellar visitors, planets of other stars, and three unconfirmed exomoon candidates, labelled as such.
+- Five improvements were added at the end: a ruler, a guided tour, a living Earth (clouds, city lights, air), spiral shapes for well-known galaxies (illustrations), and travel times.
+- Left out for lack of a usable orbit: Saturn's S/2009 S 1, Haumea's Hi'iaka and Namaka, and Makemake's MK 2.
+- Satellites are hidden at one hour a second and faster, and more than seven days from their tracking data.

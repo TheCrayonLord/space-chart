@@ -124,6 +124,8 @@ export class SpaceScene {
     return x
   }
 
+  canGo(id: string) { return !!this.registry.get(id)?.position(this.clock.now()) }
+  get drawnBodies() { return this.bodies.size }
   goTo(id: string, instant = false, distanceKm?: number) {
     const o = this.registry.get(id)
     const t = this.clock.now()
@@ -138,7 +140,7 @@ export class SpaceScene {
 
   private listen(el: HTMLElement) {
     const pts = new Map<number, { x: number; y: number }>()
-    let moved = 0, spread = 0, lastTap = 0
+    let moved = 0, spread = 0, last = { at: 0, x: 0, y: 0, id: null as string | null }
     const gap = () => { const [a, b] = [...pts.values()]; return Math.hypot(a.x - b.x, a.y - b.y) }
     el.addEventListener('pointerdown', (e) => {
       el.setPointerCapture(e.pointerId)
@@ -157,11 +159,12 @@ export class SpaceScene {
     })
     const up = (e: PointerEvent) => {
       if (!pts.delete(e.pointerId) || e.type === 'pointercancel' || moved > 6 || pts.size) return
-      const id = this.pickAt(e.clientX, e.clientY, e.pointerType === 'mouse' ? 12 : 24)
       const now = performance.now()
-      if (id && now - lastTap < 350) this.onOpen(id)
-      else this.onClick(id)
-      lastTap = now
+      // Opening the tab shifts the picture, so a second click means whatever the first one hit.
+      if (last.id && now - last.at < 400 && Math.hypot(e.clientX - last.x, e.clientY - last.y) < 20) { this.onOpen(last.id); last.id = null; return }
+      const id = this.pickAt(e.clientX, e.clientY, e.pointerType === 'mouse' ? 12 : 24)
+      last = { at: now, x: e.clientX, y: e.clientY, id }
+      this.onClick(id)
     }
     el.addEventListener('pointerup', up)
     el.addEventListener('pointercancel', up)
@@ -176,7 +179,8 @@ export class SpaceScene {
     this.view = { ...this.view, yaw: this.view.yaw + yaw, pitch: Math.min(1.55, Math.max(-1.55, this.view.pitch + pitch)) }
   }
   zoomBy(factor: number) {
-    this.trip = null
+    // During a flight, zooming changes how close we end up.
+    if (this.trip) { this.trip.to = zoom(this.trip.to, factor, this.minKm(this.registry.get(this.trip.toId))); return }
     this.view = zoom(this.view, factor, this.minKm(this.registry.get(this.focusId)))
   }
 
@@ -238,7 +242,13 @@ export class SpaceScene {
       this.view = flight(from, to)(s)
       if (s >= 1) { this.focusId = toId; this.trip = null }
     } else {
-      const p = this.registry.get(this.focusId)?.position(t)
+      let o = this.registry.get(this.focusId)
+      const p = o?.position(t)
+      if (!p && o) {
+        // No data for this date: follow what it circles instead of drifting in empty space.
+        while (o && !o.position(t)) o = o.parentId ? this.registry.get(o.parentId) : undefined
+        if (o) { this.view = this.framing(o, t); this.focusId = o.id }
+      }
       if (p) this.view = { ...this.view, focus: p }
     }
     const v = this.view, focal = this.focalPx
@@ -273,6 +283,14 @@ export class SpaceScene {
       let b = this.bodies.get(s.o.id)
       if (!b) { b = new BodyMesh(s.o); this.bodies.set(s.o.id, b); this.scene.add(b.group) }
       b.place(s.at, radiusKm / v.distanceKm, px, t)
+    }
+    for (const [id, b] of this.bodies) {
+      if (this.bodies.size <= 40) break
+      if (!b.group.visible) { this.scene.remove(b.group); b.dispose(); this.bodies.delete(id) }
+    }
+    for (const [id, g] of this.glows) {
+      if (this.glows.size <= 600) break
+      if (!g.visible) { this.scene.remove(g); g.material.dispose(); this.glows.delete(id) }
     }
     this.placeOrbits(t)
 
