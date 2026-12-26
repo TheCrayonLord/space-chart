@@ -19,6 +19,8 @@ export interface SpaceObject {
   orbitPeriodDays?: number
   /** Radius that frames the object nicely when it has no known size (km). */
   viewKm?: number
+  /** Full width of something spread out, such as a galaxy (km). */
+  spanKm?: number
   color?: string
   /** Orbit shape, when known in closed form, for drawing smooth paths. */
   elements?: Elements

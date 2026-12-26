@@ -1,0 +1,117 @@
+import { expect, test } from '@playwright/test'
+import { arrive, noSideScroll, open, showPanel, where } from './helpers'
+
+test('opens on Earth, draws, and zooms', async ({ page, isMobile }) => {
+  let bytes = 0
+  page.on('response', (r) => { if (!/(satellites|moons|stars|exoplanets|smallbodies|galaxies)\.json/.test(r.url())) bytes += Number(r.headers()['content-length'] ?? 0) })
+  const problems = await open(page)
+  expect((await where(page, 'earth'))!.radiusPx).toBeGreaterThan(20)
+  const before = await page.evaluate(() => window.spaceChart.scene.view.distanceKm)
+  if (!isMobile) {
+    await page.mouse.move(700, 300)
+    await page.mouse.wheel(0, 400)
+    await expect.poll(() => page.evaluate(() => window.spaceChart.scene.view.distanceKm)).toBeGreaterThan(before * 1.2)
+  }
+  const colours = await page.locator('#space').screenshot().then((b) => new Set(b).size)
+  expect(colours).toBeGreaterThan(100)
+  expect(bytes).toBeLessThan(3_000_000)
+  expect(problems).toEqual([])
+  await noSideScroll(page)
+})
+test('the jump list centres Jupiter and shows its information', async ({ page }) => {
+  await open(page)
+  await showPanel(page)
+  await page.locator('#groups .item[data-id="jupiter"]').click()
+  await arrive(page, 'jupiter')
+  const p = (await where(page, 'jupiter'))!
+  const size = page.viewportSize()!
+  expect(p.x).toBeGreaterThan(size.width * 0.3); expect(p.x).toBeLessThan(size.width * 0.7)
+  expect(p.radiusPx).toBeGreaterThan(60)
+  await expect(page.locator('#info h2')).toHaveText('Jupiter')
+  // On a phone the sheet must leave the planet visible above it.
+  if (size.width < 700) expect(p.y).toBeLessThan((await page.locator('#info').boundingBox())!.y)
+  await expect(page.locator('#info .sources a').first()).toHaveAttribute('href', /^https:\/\//)
+  await expect(page.locator('#info .sources a').first()).toHaveAttribute('rel', 'noopener')
+  expect(page.url()).toContain('#jupiter')
+  await noSideScroll(page)
+})
+test('searching "iss" and pressing Enter reaches the station', async ({ page }) => {
+  await open(page)
+  await showPanel(page)
+  await page.locator('#search').fill('iss')
+  await page.keyboard.press('Enter')
+  await arrive(page, 'iss')
+  await expect(page.locator('#info h2')).toHaveText('International Space Station')
+  await expect(page.locator('#scale')).toContainText('km')
+})
+test('zooming far out reaches light-years, and back in is safe', async ({ page }) => {
+  const problems = await open(page)
+  await page.evaluate(() => { for (let k = 0; k < 90; k++) window.spaceChart.scene.zoomBy(1.4) })
+  await expect(page.locator('#scale')).toContainText('ly')
+  await page.evaluate(() => { for (let k = 0; k < 200; k++) window.spaceChart.scene.zoomBy(0.7) })
+  await expect(page.locator('#scale')).toContainText('km')
+  expect(problems).toEqual([])
+})
+test('flies from the Space Station to a black hole in another galaxy and back', async ({ page }) => {
+  const problems = await open(page, '#iss')
+  await arrive(page, 'iss')
+  for (const id of ['m87-star', 'exo-trappist-1-e', 'iss']) { await page.evaluate((x) => window.spaceChart.go(x), id); await arrive(page, id) }
+  expect(problems).toEqual([])
+})
+test('clicking Earth opens its tab; Escape closes it', async ({ page }) => {
+  await open(page)
+  const p = (await where(page, 'earth'))!
+  await page.evaluate(() => { window.spaceChart.scene.layers.satellites = false })
+  await page.waitForTimeout(300)
+  await page.mouse.click(p.x + p.radiusPx * 0.4, p.y + p.radiusPx * 0.5)
+  await expect(page.locator('#info h2')).toHaveText('Earth')
+  await page.keyboard.press('Escape')
+  await expect(page.locator('#info')).toBeHidden()
+})
+test('satellites hide on far-off dates and come back', async ({ page }) => {
+  await open(page)
+  await page.locator('#time input').fill('2027-12-26T12:00')
+  await page.locator('#time input').blur()
+  await expect(page.locator('#notice')).toContainText('tracking data only covers about a week')
+  await page.getByRole('button', { name: 'Now' }).click()
+  await expect(page.locator('#notice')).toBeHidden()
+  expect(await page.evaluate(() => window.spaceChart.registry.get('sat-900')!.position(window.spaceChart.clock.now()))).not.toBeNull()
+})
+test('an unknown address falls back to the Sun; a deep one opens', async ({ page }) => {
+  await open(page, '#no-such-thing')
+  await arrive(page, 'sun')
+  await page.goto('./#titan')
+  await arrive(page, 'titan')
+  await expect(page.locator('#info h2')).toHaveText('Titan')
+})
+test('the ruler measures between two things', async ({ page }) => {
+  await open(page, '#earth')
+  await arrive(page, 'earth')
+  await page.getByRole('button', { name: 'Measure from here' }).click()
+  await expect(page.locator('#ruler')).toContainText('Measuring from Earth')
+  await page.evaluate(() => window.spaceChart.go('moon'))
+  await expect(page.locator('#ruler')).toContainText(/Earth to Moon: 3\d\d,\d{3} km|Earth to Moon: 40\d,\d{3} km/)
+  await page.locator('#ruler button').click()
+  await expect(page.locator('#ruler')).toBeHidden()
+})
+test('the tour starts, moves on and ends', async ({ page }) => {
+  const problems = await open(page)
+  await showPanel(page)
+  await page.getByRole('button', { name: 'Take the tour' }).click()
+  await expect(page.locator('#tour strong')).toHaveText('International Space Station')
+  await page.getByRole('button', { name: 'Next' }).click()
+  await expect(page.locator('#tour')).toContainText('Light takes 1.')
+  await arrive(page, 'moon')
+  await page.getByRole('button', { name: 'Read more' }).click()
+  await expect(page.locator('#tour')).toBeHidden()
+  await expect(page.locator('#info h2')).toHaveText('Moon')
+  expect(problems).toEqual([])
+})
+test('missing pictures and data do not break the chart', async ({ page }) => {
+  await page.route(/textures\/|galaxies\.json|stars\.json/, (r) => r.abort())
+  await page.goto('./#saturn')
+  await page.waitForFunction(() => document.body.dataset.ready === 'true', null, { timeout: 40000 })
+  await arrive(page, 'saturn')
+  await expect(page.locator('#notice')).toContainText('could not be loaded')
+  await expect(page.locator('#info h2')).toHaveText('Saturn')
+})

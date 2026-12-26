@@ -60,9 +60,11 @@ export function matchHosts(planets: Planet[], stars: Star[]): Map<string, Star> 
   for (const p of planets) {
     if (seen.has(p.host)) continue
     seen.add(p.host)
-    let best: Star | undefined, bestSep = 0.03
+    // Nearby stars drift noticeably between the catalogues' dates, so allow them more room.
+    const room = p.pc < 10 ? 0.08 : 0.03
+    let best: Star | undefined, bestSep = room
     for (const s of stars) {
-      if (Math.abs(s.dec - p.dec) > 0.03 || Math.abs(s.pc / p.pc - 1) > 0.15 || used.has(s)) continue
+      if (Math.abs(s.dec - p.dec) > room || Math.abs(s.pc / p.pc - 1) > 0.15 || used.has(s)) continue
       const dra = (((s.ra - p.ra + 540) % 360) - 180) * Math.cos((p.dec * Math.PI) / 180)
       const sep = Math.hypot(dra, s.dec - p.dec)
       if (sep < bestSep) { best = s; bestSep = sep }

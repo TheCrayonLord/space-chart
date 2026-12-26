@@ -1,6 +1,7 @@
 import type { Registry } from '../catalog/registry'
 import { norm, sub } from '../core/frames'
 import type { Fact, Kind, SpaceObject } from '../core/types'
+import { travelFacts } from '../core/travel'
 import { formatDistance, formatLightTime, formatNumber } from '../core/units'
 
 export const KIND_NAMES: Record<Kind, string> = {
@@ -19,6 +20,7 @@ export function liveFacts(o: SpaceObject, r: Registry, t: Date): Fact[] {
   if (o.parentId === 'earth' && o.kind !== 'moon') return [{ label: 'Height above Earth', value: formatDistance(km - 6371) }]
   const out = [{ label: 'Distance from Earth', value: formatDistance(km) }]
   if (km < 9e14) out.push({ label: 'Light takes', value: formatLightTime(km).replace('light-', '') })
+  if (km < 100 * 9.46e12) out.push(...travelFacts(km))
   return out
 }
 

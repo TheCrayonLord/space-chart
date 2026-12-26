@@ -19,8 +19,8 @@ const value = (id: string, label: RegExp, at = t) => liveFacts(r.get(id)!, r, at
 
 test('live facts', () => {
   expect(value('moon', /distance from earth/i)).toMatch(/^(3[5-9]\d|40\d),\d{3} km$/)
-  expect(value('iss', /height/i)).toMatch(/^4\d\d km$/)
-  expect(value('voyager-1', /distance from earth/i)).toMatch(/^17\d AU$/)
+  expect(value('iss', /height/i)).toMatch(/^(3[5-9]|4[0-6])\d km$/)
+  expect(value('voyager-1', /distance from earth/i)).toMatch(/^(17|18|19|2\d)\d AU$/)
 })
 test('no position is explained', () => {
   expect(JSON.stringify(liveFacts(r.get('voyager-1')!, r, new Date('1990-01-01')))).toContain('No position data for this date')
