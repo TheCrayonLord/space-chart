@@ -18,7 +18,7 @@ export function turnFacts(o: SpaceObject, t: Date): Fact[] {
   ]
 }
 
-interface AheadOptions { registry: Registry; now: () => Date; setDate: (d: Date) => void }
+interface AheadOptions { registry: Registry; now: () => Date; setDate: (d: Date, realTime?: boolean) => void }
 /** The "Looking ahead" part of a tab: what happens next, with buttons that move the clock there. */
 export function createAhead(o: SpaceObject, opt: AheadOptions) {
   if (o.aroundEarth) return createPasses(o, o.aroundEarth, opt)
@@ -77,24 +77,26 @@ function createPasses(o: SpaceObject, at: NonNullable<SpaceObject['aroundEarth']
     const p = { lat: Number(lat.value), lon: Number(lon.value) }
     if (valid(p)) use(p)
   } }, h('div', { class: 'pair' }, h('label', {}, 'Latitude', lat), h('label', {}, 'Longitude', lon)), h('div', { class: 'pair' }, h('button', { type: 'submit', class: 'quiet' }, 'Show passes'), h('button', { type: 'button', class: 'quiet', onclick: find }, 'Use my location')))
-  const jump = (d: Date) => { opt.setDate(d); tick() }
+  const jump = (d: Date, realTime = false) => { opt.setDate(d, realTime); tick() }
 
   function tick() {
     const t = opt.now(), p = at(t), g = p && groundPoint(p, t)
     const facts: Fact[] = p && g ? [
-      { label: 'Right now over', value: `${side(g.lat, 'N', 'S')}, ${side(g.lon, 'E', 'W')}` },
+      { label: 'Directly above', value: `${side(g.lat, 'N', 'S')}, ${side(g.lon, 'E', 'W')}` },
       { label: 'In sunlight', value: inSunlight(p, sunAt(t)) ? 'Yes' : "No, in Earth's shadow" }] : []
     now.replaceChildren(...facts.flatMap((f) => [h('dt', {}, f.label), h('dd', {}, f.value)]))
-    if (!place || (+t >= from && +t < until) || performance.now() - made < 1000) return
-    const r = nextPasses(at, place, t, sunAt)
-    made = performance.now(); from = +t
-    until = r.kind === 'passes' ? +r.passes[0].end : +t + 3600000
+    // Passes are for going outside to look, so they follow the real present, not the chart's clock.
+    const real = new Date()
+    if (!place || (+real >= from && +real < until) || performance.now() - made < 1000) return
+    const r = nextPasses(at, place, real, sunAt)
+    made = performance.now(); from = +real
+    until = r.kind === 'passes' ? +r.passes[0].end : +real + 3600000
     const list = r.kind === 'passes' ? r.passes : []
-    dates.replaceChildren(...list.map((x) => h('button', { type: 'button', onclick: () => jump(x.peak) },
+    dates.replaceChildren(...list.map((x) => h('button', { type: 'button', onclick: () => jump(x.peak, true) },
       h('span', {}, `${x.from === x.to ? `in the ${x.from}` : `${x.from} to ${x.to}`}, ${Math.round(x.maxUp)}° high`.replace(/^./, (c) => c.toUpperCase()), x.lit && h('span', { class: 'lit' }, 'Dark sky, satellite in sunlight')),
       ' ', h('span', { class: 'on' }, time(x.peak)))))
     say.textContent = r.kind === 'always' ? 'It is always up in your sky.' : r.kind === 'never' ? 'It does not rise well above your horizon in the next 3 days.'
-      : r.kind === 'nodata' ? 'Tracking data does not reach this date.'
+      : r.kind === 'nodata' ? 'The tracking data is too old to predict passes.'
       : `Times are the highest point of each pass, on your device's clock. 90° is straight overhead.${list.some((x) => x.lit) && o.kind !== 'station' ? ' Many satellites are too faint to see even in a dark sky.' : ''}`
   }
   const el = h('section', { class: 'ahead' }, h('h3', {}, 'Looking ahead'), now,

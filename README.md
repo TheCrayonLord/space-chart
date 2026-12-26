@@ -5,7 +5,7 @@ An interactive 3D map of space at true scale, from the International Space Stati
 - Drag to turn, scroll or pinch to zoom, click anything to read about it.
 - The bar at the bottom always shows the scale, in kilometres, AU (Earth to Sun distances) or light-years.
 - Jump to any object from the list or the search box, measure between two things, or take the tour.
-- Pause time, speed it up, or pick a date.
+- Time runs at 2 minutes a second so you can see things move. Slow it to real time, speed it up, pause, or pick a date.
 - Planets, dwarf planets and the Moon have a "Looking ahead" section: coming dates to jump to, and which side faces the Sun. Satellites show what they are over and when they next pass over your location, which never leaves your device.
 
 ## What is on it

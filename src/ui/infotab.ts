@@ -10,7 +10,7 @@ export interface InfoOptions {
   registry: Registry; now: () => Date; story: (id: string) => Story | undefined
   canGo: (id: string) => boolean
   isHere: (id: string) => boolean
-  setDate: (d: Date) => void
+  setDate: (d: Date, realTime?: boolean) => void
   measure: (id: string) => void
   go: (id: string) => void; close: () => void
 }
@@ -39,7 +39,7 @@ export function createInfoTab(root: HTMLElement, opt: InfoOptions) {
     fly = h('button', { type: 'button', class: 'fly', onclick: () => opt.go(o.id) }, 'Go there')
     fly.hidden = opt.isHere(o.id) || !opt.canGo(o.id)
     live = h('dl', { class: 'facts' }, ...rows(liveFacts(o, opt.registry, opt.now())))
-    ahead = createAhead(o, { registry: opt.registry, now: opt.now, setDate: (d) => { opt.setDate(d); tick() } })
+    ahead = createAhead(o, { registry: opt.registry, now: opt.now, setDate: (d, slow) => { opt.setDate(d, slow); tick() } })
     const close = h('button', { type: 'button', class: 'icon close', 'aria-label': 'Close information', onclick: opt.close }, '✕')
     root.append(
       h('header', {},

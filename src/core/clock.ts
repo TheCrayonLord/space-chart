@@ -1,4 +1,6 @@
 const MIN = Date.UTC(1900, 0, 1), MAX = Date.UTC(2100, 11, 31)
+/** The speed the chart opens at: real time is right, but too slow to see anything move. */
+export const LIVELY = 120
 export const MAX_DATE = MAX
 const clamp = (t: number) => Math.min(MAX, Math.max(MIN, t))
 

@@ -19,6 +19,7 @@ import { createInfoTab } from './ui/infotab'
 import { createJumpList } from './ui/jumplist'
 import { createLayers } from './ui/layers'
 import { createScaleBar } from './ui/scalebar'
+import { LIVELY } from './core/clock'
 import { createTimeBar } from './ui/timebar'
 import { h } from './ui/dom'
 import { createTour } from './ui/tour'
@@ -42,10 +43,11 @@ let scene: SpaceScene
 try { scene = new SpaceScene($<HTMLCanvasElement>('space'), $<HTMLCanvasElement>('overlay'), registry, clock) } catch (e) { noGraphics(); throw e }
 
 const calm = matchMedia('(prefers-reduced-motion: reduce)')
+if (!calm.matches) clock.setRate(LIVELY)
 const phone = matchMedia('(max-width: 760px)')
 let returnTo: HTMLElement | null = null
 
-const info = createInfoTab($('info'), { registry, now: () => clock.now(), story: (id) => stories?.getStory(id), go, setDate: (d) => { clock.setDate(d); drawTime() }, measure: startRuler, canGo: (id) => scene.canGo(id), isHere: (id) => scene.headingFor === id, close: () => select(null) })
+const info = createInfoTab($('info'), { registry, now: () => clock.now(), story: (id) => stories?.getStory(id), go, setDate: (d, slow) => { clock.setDate(d); if (slow) clock.setRate(1); drawTime() }, measure: startRuler, canGo: (id) => scene.canGo(id), isHere: (id) => scene.headingFor === id, close: () => select(null) })
 const jump = createJumpList($<HTMLInputElement>('search'), $('results'), $('groups'), { registry, go })
 createLayers($('layers'), scene.layers)
 const drawTime = createTimeBar($('time'), clock)
@@ -102,7 +104,7 @@ const tour = createTour($('tour'), {
   registry, now: () => clock.now(), auto: () => !calm.matches, read: go,
   fly: (id) => { select(null); scene.selectedId = id; scene.goTo(id, calm.matches) },
 })
-$('start-tour').addEventListener('click', () => { openPanel(false); scene.ruler = null; drawRuler(); clock.reset(); tour.start() })
+$('start-tour').addEventListener('click', () => { openPanel(false); scene.ruler = null; drawRuler(); clock.reset(); clock.setRate(calm.matches ? 1 : LIVELY); tour.start() })
 scene.onClick = (id) => { if (tour.running) tour.hold(); select(id) }
 scene.onOpen = go
 

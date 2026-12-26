@@ -1,8 +1,8 @@
 import type { Clock } from '../core/clock'
 import { h } from './dom'
 
-const SPEEDS = [-604800, -86400, -3600, -60, -1, 1, 60, 3600, 86400, 604800]
-const SPEED_NAMES: Record<number, string> = { 1: 'Real time', 60: '1 minute a second', 3600: '1 hour a second', 86400: '1 day a second', 604800: '1 week a second' }
+const SPEEDS = [-604800, -86400, -3600, -120, -1, 1, 120, 3600, 86400, 604800]
+const SPEED_NAMES: Record<number, string> = { 1: 'Real time', 120: '2 minutes a second', 3600: '1 hour a second', 86400: '1 day a second', 604800: '1 week a second' }
 
 export function createTimeBar(root: HTMLElement, clock: Clock) {
   let typed = -1e9
@@ -16,7 +16,7 @@ export function createTimeBar(root: HTMLElement, clock: Clock) {
   const speed = h('span', { class: 'speed', 'aria-live': 'polite' })
   const date = h('input', { type: 'datetime-local', min: '1900-01-01T00:00', max: '2100-12-31T00:00', 'aria-label': 'Date and time (UTC)',
     oninput: () => { typed = performance.now() }, onchange: () => { typed = performance.now(); if (date.value) { clock.setDate(new Date(date.value + 'Z')); draw() } } })
-  const now = h('button', { type: 'button', class: 'now', onclick: () => { clock.reset(); draw() } }, 'Now')
+  const now = h('button', { type: 'button', class: 'now', title: 'Back to the present, in real time', onclick: () => { clock.reset(); draw() } }, 'Now')
   root.append(
     h('button', { type: 'button', class: 'icon', 'aria-label': 'Slower, or backwards', title: 'Slower, or backwards', onclick: step(-1) }, '«'), play,
     h('button', { type: 'button', class: 'icon', 'aria-label': 'Faster', title: 'Faster', onclick: step(1) }, '»'),
