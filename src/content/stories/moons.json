@@ -1,0 +1,824 @@
+{
+  "phobos": {
+    "paragraphs": [
+      "Phobos is doomed. It creeps about 1.8 metres closer to Mars every hundred years, and in some 50 million years it will either crash into the planet or break up into a ring. It already circles so low that from parts of Mars it can never be seen.",
+      "It has had a hard life. The impact that dug out Stickney, a crater some 9 kilometres across, nearly shattered the whole moon. Stickney is named after Angeline Stickney Hall, a mathematician whose husband, Asaph Hall, discovered both Martian moons in 1877.",
+      "Fine dust covers the ground and cannot hold heat, so the sunny side can be like a mild winter's day in Chicago while, a few kilometres away in the dark, it is colder than a night in Antarctica. The name means fear."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Mars",
+        "value": "About 9,375 km"
+      },
+      {
+        "label": "Time to orbit Mars",
+        "value": "7.6 hours"
+      },
+      {
+        "label": "Temperature range",
+        "value": "-112 to -4 °C"
+      },
+      {
+        "label": "Discovered",
+        "value": "1877, Asaph Hall"
+      },
+      {
+        "label": "Largest crater",
+        "value": "Stickney"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Phobos – NASA Science",
+        "url": "https://science.nasa.gov/mars/moons/phobos/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "deimos": {
+    "paragraphs": [
+      "Deimos keeps dusting itself. When something hits this little moon, its gravity is too weak to hold on to the debris, which drifts off into a ring around Mars. As Deimos travels around, it sweeps the dust up again. That half-buries its craters and makes it look smoother than its battered brother, Phobos.",
+      "The loose layer on top may be as much as 100 metres deep. Below, Deimos seems to be made of the same kind of dark material as asteroids in the outer part of the asteroid belt. Its name means dread, after a son of the Greek god of war."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Mars",
+        "value": "About 23,460 km"
+      },
+      {
+        "label": "Time to orbit Mars",
+        "value": "30 hours"
+      },
+      {
+        "label": "Discovered",
+        "value": "1877, Asaph Hall"
+      },
+      {
+        "label": "Largest crater",
+        "value": "About 2.3 km wide"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Deimos – NASA Science",
+        "url": "https://science.nasa.gov/mars/moons/deimos/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "io": {
+    "paragraphs": [
+      "Io is the most volcanic place in the solar system. It has hundreds of volcanoes, some throwing fountains of lava dozens of kilometres high, and lakes of molten rock. Fresh lava keeps burying old scars, so craters hardly get a chance to last.",
+      "The heat comes from a tug-of-war. Jupiter pulls one way while Europa and Ganymede tug regularly from the other, and Io is flexed so hard that its solid ground rises and falls by up to 100 metres. Ocean tides on Earth manage 18 metres at most.",
+      "It is a power station too. Moving through Jupiter's magnetic field, Io can build up 400,000 volts, and the current sets off lightning in the giant planet's upper air. Voyager 1 saw the first signs of its eruptions in 1979."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Jupiter",
+        "value": "About 421,800 km"
+      },
+      {
+        "label": "Time to orbit Jupiter",
+        "value": "1.8 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1610, Galileo"
+      },
+      {
+        "label": "Volcanoes",
+        "value": "Hundreds"
+      },
+      {
+        "label": "Thin air made of",
+        "value": "Mostly sulfur dioxide"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Io: Facts – NASA Science",
+        "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Io – NASA Science",
+        "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "europa": {
+    "paragraphs": [
+      "Beneath Europa's cracked ice there is probably a salty ocean holding twice as much water as all of Earth's seas. It may have existed for around 4 billion years, long enough for life to get started, which makes this one of the best places to look for living things beyond Earth.",
+      "The ice on top is thought to be 15 to 25 kilometres thick. Reddish-brown cracks run across it for thousands of kilometres, opened by the constant squeeze of Jupiter's gravity. Some telescope observations hint at thin plumes of water rising 160 kilometres above the surface, but they have not been confirmed.",
+      "A visitor is on the way. NASA's Europa Clipper launched in October 2024 and flew past Earth in December 2026, using our planet's gravity to help it along. Once at Jupiter it will make dozens of close passes to find out whether the ocean has what life needs."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Jupiter",
+        "value": "About 671,100 km"
+      },
+      {
+        "label": "Time to orbit Jupiter",
+        "value": "3.5 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1610, Galileo"
+      },
+      {
+        "label": "Ocean depth",
+        "value": "60 to 150 km (estimate)"
+      },
+      {
+        "label": "Age of the surface",
+        "value": "No more than 40 to 90 million years"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Europa: Facts – NASA Science",
+        "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Europa – NASA Science",
+        "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Discovery Circumstances – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "ganymede": {
+    "paragraphs": [
+      "Ganymede is the biggest moon in the solar system, larger even than the planet Mercury. It is also the only moon known to make its own magnetic field, and that gives it glowing auroras around both poles.",
+      "Those lights gave away a secret. By watching with Hubble how they rock back and forth, scientists found strong evidence of a hidden salty ocean, about 100 kilometres deep and buried under 150 kilometres of mostly ice. It is thought to hold more water than all the water on Earth's surface. There may even be several layers of ice and ocean, stacked like a club sandwich.",
+      "About 40 percent of the surface is old, dark and full of craters. The rest is younger and lighter, combed with grooves that run for thousands of kilometres."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Jupiter",
+        "value": "About 1,070,400 km"
+      },
+      {
+        "label": "Time to orbit Jupiter",
+        "value": "7.2 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1610, Galileo"
+      },
+      {
+        "label": "Magnetic field",
+        "value": "Yes, its own"
+      },
+      {
+        "label": "Ocean depth",
+        "value": "About 100 km (estimate)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ganymede: Facts – NASA Science",
+        "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Ganymede – NASA Science",
+        "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "callisto": {
+    "paragraphs": [
+      "No other world we know is as heavily cratered as Callisto. Its surface is about 4 billion years old, and with no volcanoes or shifting ground to wipe it clean, nearly every blow it has taken still shows. Bright dots sprinkled across the dark landscape are probably crater peaks capped with ice.",
+      "Some scientists used to dismiss it as an ugly duckling, just a hunk of rock and ice. Then in the 1990s the Galileo spacecraft picked up hints of a salty ocean, perhaps 250 kilometres down. It may be deeper than that, or not there at all, but the idea put Callisto on the list of places where life might be possible."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Jupiter",
+        "value": "About 1,882,700 km"
+      },
+      {
+        "label": "Time to orbit Jupiter",
+        "value": "16.7 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1610, Galileo"
+      },
+      {
+        "label": "Age of the surface",
+        "value": "About 4 billion years"
+      },
+      {
+        "label": "Rank among moons",
+        "value": "Third largest in the solar system"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Callisto: Facts – NASA Science",
+        "url": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Callisto – NASA Science",
+        "url": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "mimas": {
+    "paragraphs": [
+      "Mimas looks like the Death Star from Star Wars. The resemblance comes from one enormous crater, Herschel, which stretches a third of the way across the moon's face, with walls 5 kilometres high and a peak in the middle that rises 6. The blow that made it probably came close to smashing Mimas apart.",
+      "There is a puzzle here as well. Mimas should be warmed by Saturn's gravity more than its neighbour Enceladus is, yet Enceladus shoots out water while Mimas seems frozen solid. Any theory about one has to explain the other, a challenge scientists call the Mimas Test. Water ice is the only thing ever detected on it."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Saturn",
+        "value": "About 186,000 km"
+      },
+      {
+        "label": "Time to orbit Saturn",
+        "value": "22.6 hours"
+      },
+      {
+        "label": "Discovered",
+        "value": "1789, William Herschel"
+      },
+      {
+        "label": "Largest crater",
+        "value": "Herschel, 130 km wide"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Mimas – NASA Science",
+        "url": "https://science.nasa.gov/saturn/moons/mimas/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "enceladus": {
+    "paragraphs": [
+      "Enceladus sprays its ocean into space. Jets of water vapour and ice burst from cracks near the south pole, nicknamed the tiger stripes, at about 400 metres per second. The Cassini spacecraft discovered them in 2005, and they mean that a probe can sample a hidden sea without landing.",
+      "What Cassini found there is exciting: salt, carbon-rich molecules and tiny grains of silica that form only where hot water meets rock. That points to warm vents on the sea floor, like those in Earth's oceans. Most of the ingredients needed for life seem to be present.",
+      "Much of the spray falls back like snow, which keeps Enceladus the whitest, most reflective body in the solar system. The rest feeds one of Saturn's rings, the faint E ring."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Saturn",
+        "value": "About 238,400 km"
+      },
+      {
+        "label": "Time to orbit Saturn",
+        "value": "1.4 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1789, William Herschel"
+      },
+      {
+        "label": "Surface temperature",
+        "value": "About -201 °C"
+      },
+      {
+        "label": "Average ice thickness",
+        "value": "About 20 to 25 km"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Enceladus – NASA Science",
+        "url": "https://science.nasa.gov/saturn/moons/enceladus/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "tethys": {
+    "paragraphs": [
+      "Two giant scars mark Tethys. One is Odysseus, a crater 400 kilometres across, nearly two-fifths as wide as the moon itself. A hit like that could have shattered a solid body, so Tethys was probably still soft and partly molten inside when it happened.",
+      "The other is Ithaca Chasma, a valley 100 kilometres wide that runs for 2,000 kilometres, roughly from pole to pole. It may have split open as water inside froze and swelled, or it may be damage from the Odysseus impact on the opposite side.",
+      "Tethys is almost pure water ice, and ice grains from the geysers of Enceladus keep hitting it and help it stay bright. It does not travel alone: two small moons, Telesto and Calypso, share its path, one ahead and one behind."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Saturn",
+        "value": "About 295,000 km"
+      },
+      {
+        "label": "Time to orbit Saturn",
+        "value": "1.9 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1684, Giovanni Cassini"
+      },
+      {
+        "label": "Average temperature",
+        "value": "About -187 °C"
+      },
+      {
+        "label": "Density",
+        "value": "0.98 g/cm³"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tethys – NASA Science",
+        "url": "https://science.nasa.gov/saturn/moons/tethys/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Physical Parameters – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "dione": {
+    "paragraphs": [
+      "The Voyager spacecraft saw mysterious bright wisps draped over Dione. Decades later Cassini flew closer and solved the riddle: they are cliffs of ice, some several hundred metres high, that shine because darker material slides off and leaves clean ice showing.",
+      "Another riddle remains. A moon should collect most of its craters on the side that faces forward as it travels, but Dione's are mostly at the back. Perhaps an impact spun the whole moon around. Why it would have turned by exactly half a circle, nobody knows.",
+      "Ice as fine as smoke, which began in the geysers of Enceladus, rains down on it all the time. Two tiny moons, Helene and Polydeuces, share its path around Saturn."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Saturn",
+        "value": "About 377,700 km"
+      },
+      {
+        "label": "Time to orbit Saturn",
+        "value": "2.7 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1684, Giovanni Cassini"
+      },
+      {
+        "label": "Average temperature",
+        "value": "About -186 °C"
+      },
+      {
+        "label": "Made of",
+        "value": "About one-third dense core, the rest ice"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Dione – NASA Science",
+        "url": "https://science.nasa.gov/saturn/moons/dione/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "rhea": {
+    "paragraphs": [
+      "Rhea has oxygen in its air, though you could never breathe it. The gas is about 5 trillion times thinner than the oxygen around us. When Cassini found it in 2010, it was the first time a spacecraft had directly caught molecules of an oxygen atmosphere at a world other than Earth.",
+      "The oxygen seems to come from the ground itself. Particles trapped in Saturn's magnetic field pepper the icy surface and break it down, setting the gas free.",
+      "Inside, Rhea seems to be about three parts ice to one part rock, all mixed together like a frozen dirty snowball, with no separate core. It is more heavily cratered than its sisters Dione and Tethys, and some of its plains are around 4 billion years old."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Saturn",
+        "value": "About 527,200 km"
+      },
+      {
+        "label": "Time to orbit Saturn",
+        "value": "4.5 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1672, Giovanni Cassini"
+      },
+      {
+        "label": "Temperature",
+        "value": "About -220 to -174 °C"
+      },
+      {
+        "label": "Rank among Saturn’s moons",
+        "value": "Second largest"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Rhea – NASA Science",
+        "url": "https://science.nasa.gov/saturn/moons/rhea/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "titan": {
+    "paragraphs": [
+      "Titan is the only place besides Earth known to have rivers, lakes and seas on its surface. They are not filled with water, though. At -179 °C water ice is as hard as rock, and it is liquid methane and ethane that fall as rain, carve channels and fill the lakes.",
+      "No other moon has a thick atmosphere. Titan's is mostly nitrogen, like ours, and presses down about 60 percent harder than the air on Earth. A golden haze hides everything below, including great dunes of dark grains that may look like coffee grounds.",
+      "Far beneath the ice there seems to be an ocean of real water as well. Europe's Huygens probe landed here in 2005. That gives Titan two very different places where some kind of life might be possible, one of them unlike anything we know."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Saturn",
+        "value": "About 1,221,900 km"
+      },
+      {
+        "label": "Time to orbit Saturn",
+        "value": "15.9 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1655, Christiaan Huygens"
+      },
+      {
+        "label": "Surface temperature",
+        "value": "About -179 °C"
+      },
+      {
+        "label": "Length of a season",
+        "value": "More than 7 Earth years"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Titan: Facts – NASA Science",
+        "url": "https://science.nasa.gov/saturn/moons/titan/facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "iapetus": {
+    "paragraphs": [
+      "Iapetus is two-faced: one half is as dark as coal and the other is bright. Giovanni Cassini worked this out after discovering it in 1671, long before anyone could see the surface, because he could spot the moon only when it was on one side of Saturn.",
+      "The likely cause is a slow runaway effect. Dark ground soaks up sunlight and warms, its ice turns to vapour, and that vapour settles on the colder bright areas. So the dark gets darker and the bright gets brighter. Dust from another moon may have started it off.",
+      "A chain of mountains 10 kilometres high also runs around the equator, perhaps the remains of a fallen ring. And because its path is tilted, Iapetus is the only large moon with a good view of Saturn's rings."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Saturn",
+        "value": "About 3,561,000 km"
+      },
+      {
+        "label": "Time to orbit Saturn",
+        "value": "79 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1671, Giovanni Cassini"
+      },
+      {
+        "label": "Dark side reflects",
+        "value": "About 3 to 5% of light"
+      },
+      {
+        "label": "Bright side reflects",
+        "value": "About 50 to 60% of light"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Iapetus – NASA Science",
+        "url": "https://science.nasa.gov/saturn/moons/iapetus/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "miranda": {
+    "paragraphs": [
+      "Miranda looks as if it had been put together from pieces that do not fit, a bit like Frankenstein's monster. Three huge patches of ridges and valleys, called coronae, sit among older cratered ground with sharp edges between them. Nothing else like them is known in the solar system.",
+      "Its canyons are up to 12 times as deep as the Grand Canyon. Gravity is so weak that a rock dropped from the highest cliff would take about 10 minutes to reach the bottom.",
+      "How did it get this way? Maybe Miranda was smashed apart and clumsily reassembled. Perhaps more likely, meteorites melted some of the ice below, and slush welled up and froze again. Our only close look came from Voyager 2 in 1986."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Uranus",
+        "value": "About 129,800 km"
+      },
+      {
+        "label": "Time to orbit Uranus",
+        "value": "1.4 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1948, Gerard Kuiper"
+      },
+      {
+        "label": "Named after",
+        "value": "Prospero’s daughter in The Tempest"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Miranda – NASA Science",
+        "url": "https://science.nasa.gov/uranus/moons/miranda/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "ariel": {
+    "paragraphs": [
+      "Ariel has the brightest and probably the youngest surface of the large moons of Uranus. It has plenty of small craters but few big ones, a sign that the marks of older, heavier impacts have been wiped away. Valleys with fault lines on either side cut across it.",
+      "The ground seems to be loose and full of tiny holes, perhaps because small meteorites have been tilling it for ages. It heats up and cools down quickly as the sunlight comes and goes.",
+      "We owe its discovery to beer. William Lassell, who found Ariel in 1851, made his fortune as a brewer and spent it on telescopes. The name belongs to a spirit in Shakespeare's The Tempest and also to a character in a poem by Alexander Pope."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Uranus",
+        "value": "About 190,900 km"
+      },
+      {
+        "label": "Time to orbit Uranus",
+        "value": "2.5 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1851, William Lassell"
+      },
+      {
+        "label": "Made of",
+        "value": "About half water ice, half rock"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ariel – NASA Science",
+        "url": "https://science.nasa.gov/uranus/moons/ariel/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "umbriel": {
+    "paragraphs": [
+      "Umbriel is the gloomy one of the family, the darkest of the large moons of Uranus. It reflects only about 16 percent of the light that reaches it, and what darkened its ancient, cratered surface is still a mystery.",
+      "Against all that darkness, one thing stands out. When Voyager 2 flew by in 1986 it photographed a bright ring about 140 kilometres across. It could be frost linked to a crater, but nobody is certain. The moon's name fits its looks: Umbriel is a malevolent spirit in Alexander Pope's poem The Rape of the Lock."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Uranus",
+        "value": "About 266,000 km"
+      },
+      {
+        "label": "Time to orbit Uranus",
+        "value": "4.1 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1851, William Lassell"
+      },
+      {
+        "label": "Light reflected",
+        "value": "About 16%"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Umbriel – NASA Science",
+        "url": "https://science.nasa.gov/uranus/moons/umbriel/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "titania": {
+    "paragraphs": [
+      "Titania, the largest moon of Uranus, is split by enormous valleys, some of them nearly 1,600 kilometres long. They formed where the crust was stretched and pulled apart, a sign that this frozen world was once active inside. Bright material on the sunlit valley walls may be frost.",
+      "For almost two centuries after William Herschel discovered it in 1787, Titania was little more than a speck of light. That changed in January 1986, when Voyager 2 sped past. It is named after the queen of the fairies in Shakespeare's A Midsummer Night's Dream."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Uranus",
+        "value": "About 436,300 km"
+      },
+      {
+        "label": "Time to orbit Uranus",
+        "value": "8.7 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1787, William Herschel"
+      },
+      {
+        "label": "Longest valleys",
+        "value": "Nearly 1,600 km"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Titania – NASA Science",
+        "url": "https://science.nasa.gov/uranus/moons/titania/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "oberon": {
+    "paragraphs": [
+      "Oberon wears its age openly. It has more craters than any other moon of Uranus, which suggests its surface is the oldest of them all. The floors of its biggest craters, Hamlet, Othello and Macbeth, are covered in very dark material, and scientists are not sure what it is.",
+      "At least one large mountain rises kilometres above the surrounding land. Beneath the ice there could be a layer of liquid water, although that is far from certain. Oberon is named after the king of the fairies, and William Herschel discovered it on the same day as Titania, the fairy queen, in January 1787."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Uranus",
+        "value": "About 583,500 km"
+      },
+      {
+        "label": "Time to orbit Uranus",
+        "value": "13.5 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1787, William Herschel"
+      },
+      {
+        "label": "Made of",
+        "value": "About half ice, half rock"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Oberon – NASA Science",
+        "url": "https://science.nasa.gov/uranus/moons/oberon/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Titania – NASA Science",
+        "url": "https://science.nasa.gov/uranus/moons/titania/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Oberon (moon) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oberon_(moon)",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "triton": {
+    "paragraphs": [
+      "Triton probably does not belong here. It circles Neptune backwards, against the planet's spin, and no other large moon does that. Scientists think it was once an independent world from the same icy region as Pluto, until Neptune's gravity captured it.",
+      "At about -235 °C it is one of the coldest places in the solar system, yet it is not dead. When Voyager 2 flew past in 1989, it found geysers shooting icy material 8 kilometres high. The crust is frozen nitrogen, and nitrogen frost gives the surface a sheen that reflects 70 percent of the sunlight falling on it.",
+      "William Lassell discovered Triton in 1846, only 17 days after Neptune itself was found. No spacecraft has been back since Voyager."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Neptune",
+        "value": "About 354,800 km"
+      },
+      {
+        "label": "Time to orbit Neptune",
+        "value": "5.9 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1846, William Lassell"
+      },
+      {
+        "label": "Surface temperature",
+        "value": "About -235 °C"
+      },
+      {
+        "label": "Direction",
+        "value": "Backwards, against Neptune’s spin"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Triton – NASA Science",
+        "url": "https://science.nasa.gov/neptune/moons/triton/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Neptune: Facts – NASA Science",
+        "url": "https://science.nasa.gov/neptune/neptune-facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "charon": {
+    "paragraphs": [
+      "Charon is half as wide as Pluto, so big for a moon that the pair are sometimes called a double dwarf planet. They are locked face to face: each always shows the other the same side, and Charon never rises or sets in Pluto's sky.",
+      "New Horizons gave us our first good look in 2015. It revealed a reddish cap at the north pole, informally named Mordor Macula, and a vast belt of cracked, stretched ground around the equator. That suggests Charon once had an ocean of water that is long gone.",
+      "The discovery in 1978 was a lucky accident. James Christy was trying to improve measurements of Pluto's path when he noticed an odd bulge that kept moving around it. He chose the name of the ferryman of the dead partly because it begins like his wife's name, Charlene."
+    ],
+    "facts": [
+      {
+        "label": "Distance from Pluto",
+        "value": "About 19,600 km"
+      },
+      {
+        "label": "Time to orbit Pluto",
+        "value": "6.4 days"
+      },
+      {
+        "label": "Discovered",
+        "value": "1978, James Christy"
+      },
+      {
+        "label": "Rotation",
+        "value": "Same side always faces Pluto"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Charon – NASA Science",
+        "url": "https://science.nasa.gov/dwarf-planets/pluto/moons/charon/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Charon in Enhanced Color – NASA Science",
+        "url": "https://science.nasa.gov/resource/charon-in-enhanced-color/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "New Horizons – NASA Science",
+        "url": "https://science.nasa.gov/mission/new-horizons/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Mean Elements – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  }
+}

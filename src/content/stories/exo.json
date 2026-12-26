@@ -1,0 +1,1474 @@
+{
+  "Proxima Cen b": {
+    "paragraphs": [
+      "This is a planet of the closest star to the Sun. Astronomers caught it in 2016 without seeing it at all: its gravity tugs the star back and forth at about 5 kilometres per hour, roughly the pace of a person out for a walk, and that tiny wobble gave the planet away.",
+      "It sits in the zone where temperatures could suit liquid water, but that is no promise of a pleasant place. Its star throws off strong flares that could strip away an atmosphere, and nobody knows yet whether the planet has one. One side may always face the star."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 11.2 Earth days"
+      },
+      {
+        "label": "Discovered",
+        "value": "Announced 24 August 2016"
+      },
+      {
+        "label": "Mass",
+        "value": "At least about 1.06 times Earth"
+      },
+      {
+        "label": "Found by",
+        "value": "Watching the star wobble"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Planet Found in Habitable Zone Around Nearest Star – ESO",
+        "url": "https://www.eso.org/public/news/eso1629/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Proxima Centauri b – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Proxima_Centauri_b",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "Proxima Cen d": {
+    "paragraphs": [
+      "Proxima d is a featherweight among known worlds, with at least about a quarter of Earth's mass. It nudges its star by only around 40 centimetres per second, and picking up a movement that faint took one of the most precise instruments on ESO's Very Large Telescope in Chile.",
+      "It was put forward as a possible planet in 2022 and independently confirmed in 2025. The planet circles closer in than the zone suited to liquid water, so most of it is probably too hot, although its poles could in theory be milder."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 5.1 Earth days"
+      },
+      {
+        "label": "Confirmed",
+        "value": "2025"
+      },
+      {
+        "label": "Mass",
+        "value": "At least about 0.26 times Earth"
+      },
+      {
+        "label": "Pull on its star",
+        "value": "About 40 cm per second"
+      }
+    ],
+    "sources": [
+      {
+        "title": "New planet detected around star closest to the Sun – ESO",
+        "url": "https://www.eso.org/public/news/eso2202/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Proxima Centauri d – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Proxima_Centauri_d",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Proxima Centauri d – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/proxima-centauri-d/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "TRAPPIST-1 b": {
+    "paragraphs": [
+      "The innermost of seven sibling planets, TRAPPIST-1 b soaks up about four times the energy Earth gets from the Sun. In 2023 the James Webb Space Telescope took its temperature by measuring its own faint heat glow, something never done before for a planet so small and so cool.",
+      "The day side came in at roughly 230 °C, which suggested there is no significant air to carry the warmth around. Later Webb data left a little room for doubt: a bare surface of fresh dark rock fits slightly better, but a hazy carbon dioxide atmosphere has not been fully ruled out."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 1.5 Earth days"
+      },
+      {
+        "label": "Day-side temperature",
+        "value": "Roughly 230 °C"
+      },
+      {
+        "label": "Discovered",
+        "value": "2016"
+      },
+      {
+        "label": "Sunlight",
+        "value": "About 4 times what Earth receives"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Webb measures the temperature of a rocky exoplanet – ESA/Webb",
+        "url": "https://esawebb.org/news/weic2309/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "TRAPPIST-1b – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/TRAPPIST-1b",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "TRAPPIST-1 b – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/trappist-1-b/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "TRAPPIST-1 c": {
+    "paragraphs": [
+      "On paper this world looks like a twin of Venus: a similar size, bathed in a similar amount of starlight. Astronomers half expected to find the same smothering blanket of carbon dioxide, and pointed the James Webb Space Telescope at it to check.",
+      "The blanket was missing. In 2023 Webb measured a day side of about 107 °C, a sign that any atmosphere must be extremely thin or made of something else, such as oxygen. The planet probably keeps one face turned to its star all the time."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 2.4 Earth days"
+      },
+      {
+        "label": "Day-side temperature",
+        "value": "About 107 °C"
+      },
+      {
+        "label": "Discovered",
+        "value": "2016"
+      },
+      {
+        "label": "Mass",
+        "value": "1.31 times Earth"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Webb Rules Out Thick Carbon Dioxide Atmosphere for Rocky Exoplanet – NASA",
+        "url": "https://science.nasa.gov/missions/webb/webb-rules-out-thick-carbon-dioxide-atmosphere-for-rocky-exoplanet/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "TRAPPIST-1c – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/TRAPPIST-1c",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "TRAPPIST-1 c – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/trappist-1-c/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "TRAPPIST-1 d": {
+    "paragraphs": [
+      "TRAPPIST-1 d receives only about 4 percent more starlight than Earth does, which puts it right at the warm edge of the zone where water could stay liquid. Its star shines mostly in invisible infrared, though, so even midday there would probably look no brighter than twilight here.",
+      "Hopes for an Earth-like sky took a knock in 2025. Webb telescope observations ruled out several kinds of thick, clear atmosphere. The planet may be bare rock like Mercury or our Moon, or it could be hiding thin air or high clouds that are hard to detect."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 4 Earth days"
+      },
+      {
+        "label": "Starlight",
+        "value": "1.04 times what Earth receives"
+      },
+      {
+        "label": "Mass",
+        "value": "0.39 times Earth"
+      },
+      {
+        "label": "Discovered",
+        "value": "2016"
+      }
+    ],
+    "sources": [
+      {
+        "title": "TRAPPIST-1d – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/TRAPPIST-1d",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "TRAPPIST-1 d – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/trappist-1-d/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "TRAPPIST-1 e": {
+    "paragraphs": [
+      "Of the seven TRAPPIST-1 planets, researchers in 2018 picked this one as the best bet for an Earth-like world with oceans. It is rocky, gets a comfortable amount of starlight and has gravity about 82 percent as strong as ours.",
+      "The big question is whether it has air. Scientists have already ruled out a clear, puffy hydrogen atmosphere, but observations in 2025 could not settle whether something thinner and more Earth-like is there. If it does have a thick atmosphere, the ground could be much warmer than the planet's chilly calculated temperature."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 6.1 Earth days"
+      },
+      {
+        "label": "Mass",
+        "value": "0.69 times Earth"
+      },
+      {
+        "label": "Surface gravity",
+        "value": "About 82% of Earth’s"
+      },
+      {
+        "label": "Discovered",
+        "value": "2017"
+      }
+    ],
+    "sources": [
+      {
+        "title": "TRAPPIST-1e – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/TRAPPIST-1e",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "TRAPPIST-1 e – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/trappist-1-e/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "TRAPPIST-1 f": {
+    "paragraphs": [
+      "Early measurements made TRAPPIST-1 f look like a water world, with as much as a fifth of its mass in the form of water. Better measurements changed the picture: it is only slightly less dense than Earth, which points to an ordinary rocky planet.",
+      "It probably keeps the same side facing its star, giving one half endless day and the other endless night. That makes it a candidate for a so-called eyeball planet. The Webb telescope has ruled out all but the thinnest hydrogen and helium air, but heavier gases remain possible."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 9.2 Earth days"
+      },
+      {
+        "label": "Mass",
+        "value": "1.04 times Earth"
+      },
+      {
+        "label": "Temperature without air",
+        "value": "About −55 °C"
+      },
+      {
+        "label": "Discovered",
+        "value": "2017"
+      }
+    ],
+    "sources": [
+      {
+        "title": "TRAPPIST-1f – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/TRAPPIST-1f",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "TRAPPIST-1 – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/TRAPPIST-1",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "TRAPPIST-1 f – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/trappist-1-f/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "TRAPPIST-1 g": {
+    "paragraphs": [
+      "TRAPPIST-1 g gets only about a quarter of the light that Earth does. Without an atmosphere to hold in warmth, it is probably wrapped in a thick shell of ice. With one, computer models allow for something very different: a deep ocean beneath heavy, oxygen-rich air.",
+      "Its path is the closest to a perfect circle of all seven planets around this star. The distance to the star changes by only about 41,000 kilometres over a lap, compared with around 5 million kilometres for Earth, so its climate is likely to be very steady."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 12.4 Earth days"
+      },
+      {
+        "label": "Starlight",
+        "value": "About 25% of what Earth receives"
+      },
+      {
+        "label": "Mass",
+        "value": "1.32 times Earth"
+      },
+      {
+        "label": "Discovered",
+        "value": "2017"
+      }
+    ],
+    "sources": [
+      {
+        "title": "TRAPPIST-1g – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/TRAPPIST-1g",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "TRAPPIST-1 g – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/trappist-1-g/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "TRAPPIST-1 h": {
+    "paragraphs": [
+      "The outermost of the seven, TRAPPIST-1 h has an estimated temperature of about −104 °C. Even so, its whole orbit would fit well inside the path of Mercury, because everything around this tiny star is packed so tightly.",
+      "Any water here is likely locked in ice, though the squeeze of gravity from its star might warm a hidden ocean below. Webb has watched the planet cross its star twice and found no clear evidence for or against an atmosphere; at least nine more crossings are needed to know."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 18.8 Earth days"
+      },
+      {
+        "label": "Estimated temperature",
+        "value": "About −104 °C"
+      },
+      {
+        "label": "Mass",
+        "value": "0.33 times Earth"
+      },
+      {
+        "label": "Discovered",
+        "value": "2017"
+      }
+    ],
+    "sources": [
+      {
+        "title": "TRAPPIST-1h – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/TRAPPIST-1h",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "TRAPPIST-1 h – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/trappist-1-h/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "51 Peg b": {
+    "paragraphs": [
+      "In October 1995 Michel Mayor and Didier Queloz announced this planet and changed astronomy. It was the first world found around a star like our Sun, and it earned them a share of the 2019 Nobel Prize in Physics.",
+      "It was also deeply puzzling. Here was a giant with about half the mass of Jupiter, racing around its star in just four days, far closer than Mercury is to the Sun. Theories of the time said that should not happen. Many more such hot Jupiters have turned up since. Its official name, Dimidium, is Latin for half, a nod to its mass."
+    ],
+    "facts": [
+      {
+        "label": "Official name",
+        "value": "Dimidium"
+      },
+      {
+        "label": "Year length",
+        "value": "About 4.2 Earth days"
+      },
+      {
+        "label": "Orbital speed",
+        "value": "136 km per second"
+      },
+      {
+        "label": "Discovered",
+        "value": "Announced 6 October 1995"
+      }
+    ],
+    "sources": [
+      {
+        "title": "51 Pegasi b – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/51_Pegasi_b",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "51 Pegasi b – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/51-pegasi-b/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "HD 209458 b": {
+    "paragraphs": [
+      "In 1999 this became the first planet around another star seen crossing in front of its sun, causing a small regular dip in the light. That trick let astronomers work out a distant planet's true width for the first time.",
+      "The planet is also leaking. Hubble found its hydrogen atmosphere being heated so fiercely that it escapes into space, at least 10,000 tonnes every second, streaming out behind like the tail of a comet. That slow loss inspired its nickname, Osiris, after the Egyptian god who lost part of his body."
+    ],
+    "facts": [
+      {
+        "label": "Nickname",
+        "value": "Osiris (not official)"
+      },
+      {
+        "label": "Year length",
+        "value": "About 3.5 Earth days"
+      },
+      {
+        "label": "Estimated temperature",
+        "value": "About 1,000 °C"
+      },
+      {
+        "label": "Hydrogen lost",
+        "value": "At least 10,000 tonnes per second"
+      }
+    ],
+    "sources": [
+      {
+        "title": "European astronomers observe first evaporating planet – ESA/Hubble",
+        "url": "https://esahubble.org/news/heic0303/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "HD 209458 b – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/HD_209458_b",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "HD 209458 b – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/hd-209458-b/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "HD 189733 b": {
+    "paragraphs": [
+      "From afar this planet would look a lovely deep blue, a little like Earth. The resemblance stops there. The colour comes from a hazy atmosphere thought to be laced with glassy silicate particles, not from any ocean.",
+      "The air is hotter than 1,000 °C, and winds howl at about 7,000 kilometres per hour, so the glass is thought to rain sideways. In 2013 Hubble measured the blue by watching how the light changed as the planet slipped behind its star, the first time a distant planet's true colour had been worked out."
+    ],
+    "facts": [
+      {
+        "label": "Colour",
+        "value": "Deep azure blue"
+      },
+      {
+        "label": "Winds",
+        "value": "About 7,000 km per hour"
+      },
+      {
+        "label": "Temperature",
+        "value": "Over 1,000 °C"
+      },
+      {
+        "label": "Year length",
+        "value": "About 2.2 Earth days"
+      },
+      {
+        "label": "Discovered",
+        "value": "2005"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble spots azure blue planet – ESA/Hubble",
+        "url": "https://esahubble.org/news/heic1312/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "HD 189733 b – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/hd-189733-b/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "55 Cnc e": {
+    "paragraphs": [
+      "A year on this planet is over in less than 18 hours. It hugs its star so tightly that the surface is probably molten, a bubbling ocean of magma, with one side stuck in permanent daylight.",
+      "In 2024 the Webb telescope found signs of gas surrounding it, probably rich in carbon dioxide or carbon monoxide. At the time NASA called it the best evidence yet for air around any rocky planet beyond our solar system. Its official name, Janssen, honours a spectacle maker linked to the invention of the telescope."
+    ],
+    "facts": [
+      {
+        "label": "Official name",
+        "value": "Janssen"
+      },
+      {
+        "label": "Year length",
+        "value": "Under 18 hours"
+      },
+      {
+        "label": "Mass",
+        "value": "About 8 times Earth"
+      },
+      {
+        "label": "Discovered",
+        "value": "2004"
+      }
+    ],
+    "sources": [
+      {
+        "title": "NASA’s Webb Hints at Possible Atmosphere Surrounding Rocky Exoplanet – NASA",
+        "url": "https://science.nasa.gov/missions/webb/nasas-webb-hints-at-possible-atmosphere-surrounding-rocky-exoplanet/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "55 Cancri e – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/55_Cancri_e",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "55 Cancri e – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/55-cancri-e/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "Kepler-186 f": {
+    "paragraphs": [
+      "When it was announced in April 2014, Kepler-186 f was the first planet close to Earth's size found in the zone where water could be liquid around another star. It gets only about a third of the light we do and sits near the cool outer edge of that zone, a bit like Mars in our own system.",
+      "Its mass, make-up and air are all unknown, and it is too remote for even the Webb telescope to study its atmosphere. Some later studies have also argued that the signal is not strong enough to be completely sure, although NASA lists it as a planet."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 130 Earth days"
+      },
+      {
+        "label": "Announced",
+        "value": "17 April 2014"
+      },
+      {
+        "label": "Starlight",
+        "value": "About 32% of what Earth receives"
+      },
+      {
+        "label": "Known planets in the system",
+        "value": "5"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kepler-186f – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kepler-186f",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Kepler-186 f – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/kepler-186-f/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "Kepler-452 b": {
+    "paragraphs": [
+      "NASA introduced this world in 2015 as a bigger, older cousin to Earth. Its year lasts 385 days, and its star is very like the Sun but about 1.5 billion years older. Seen from there, the star would look almost the same as our own Sun does.",
+      "Older stars burn brighter, so the planet now takes in about 10 percent more energy than Earth and could be heading for a Venus-like overheating. Nobody is sure that it is rocky, and some studies have questioned whether the planet is real at all, while others support it."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 385 Earth days"
+      },
+      {
+        "label": "Announced",
+        "value": "23 July 2015"
+      },
+      {
+        "label": "Age of its star",
+        "value": "About 6 billion years"
+      },
+      {
+        "label": "Starlight",
+        "value": "About 10% more than Earth receives"
+      }
+    ],
+    "sources": [
+      {
+        "title": "NASA’s Kepler Mission Discovers Bigger, Older Cousin to Earth – NASA",
+        "url": "https://www.nasa.gov/news-release/nasas-kepler-mission-discovers-bigger-older-cousin-to-earth/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Kepler-452b – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kepler-452b",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Kepler-452 b – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/kepler-452-b/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "Kepler-16 b": {
+    "paragraphs": [
+      "Stand near Kepler-16 b and you would see two suns set. It was the first clearly confirmed planet known to circle a pair of stars, and NASA calls it the first Tatooine-like planet found in our galaxy. The two stars whirl around each other about every 41 days.",
+      "There would be nowhere to stand on the planet itself: it is a cold gas giant with no solid surface, at around −100 to −70 °C. Seen from Earth, it stopped passing in front of its stars in 2018, and it is not expected to do so again until around 2042."
+    ],
+    "facts": [
+      {
+        "label": "Suns",
+        "value": "2"
+      },
+      {
+        "label": "Year length",
+        "value": "About 229 Earth days"
+      },
+      {
+        "label": "Temperature",
+        "value": "About −100 to −70 °C"
+      },
+      {
+        "label": "Discovered",
+        "value": "2011"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kepler-16b – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/kepler-16b/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Kepler-16b – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kepler-16b",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "K2-18 b": {
+    "paragraphs": [
+      "Bigger than Earth and smaller than Neptune, K2-18 b is a type of planet our solar system lacks. The Webb telescope found methane and carbon dioxide in its air in 2023. One idea is that a hydrogen sky covers a global ocean; another is that it is mostly gas with no ocean at all.",
+      "It made headlines when scientists reported hints of dimethyl sulphide, a gas that on Earth is made by living things. That claim is not widely accepted. The signal may be something else, and the gas can also form without life, so this is not evidence of aliens."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 33 Earth days"
+      },
+      {
+        "label": "Mass",
+        "value": "About 8.6 times Earth"
+      },
+      {
+        "label": "Gases found",
+        "value": "Methane and carbon dioxide"
+      },
+      {
+        "label": "Discovered",
+        "value": "2015"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Webb discovers methane, carbon dioxide in atmosphere of K2-18 b – ESA/Webb",
+        "url": "https://esawebb.org/news/weic2321/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "K2-18b – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/K2-18b",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "K2-18 b – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/k2-18-b/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "WASP-12 b": {
+    "paragraphs": [
+      "This giant is being eaten by its star. It orbits so close that gravity has pulled it into the shape of an egg and is dragging its atmosphere away. Its year, only a little over one Earth day, is getting shorter by about 30 thousandths of a second annually.",
+      "At that rate it should spiral into the star in roughly 3 million years. It is also remarkably dark. Hubble found that it reflects at most about 6 percent of the light that hits it, making it blacker than fresh asphalt, even though its day side sizzles at 2,600 °C."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 1.1 Earth days"
+      },
+      {
+        "label": "Day-side temperature",
+        "value": "About 2,600 °C"
+      },
+      {
+        "label": "Light reflected",
+        "value": "At most about 6%"
+      },
+      {
+        "label": "Time left",
+        "value": "About 3 million years"
+      },
+      {
+        "label": "Discovered",
+        "value": "2008"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble observes pitch black planet – ESA/Hubble",
+        "url": "https://esahubble.org/news/heic1714/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "WASP-12b – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/WASP-12b",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "WASP-12 b – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/wasp-12-b/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "WASP-76 b": {
+    "paragraphs": [
+      "On WASP-76 b the forecast may be iron rain. One side always faces the star and climbs above 2,400 °C, hot enough to turn metal into vapour. In 2020 astronomers proposed that strong winds carry that vapour to the cooler night side, where it condenses and falls as droplets.",
+      "Not everyone is convinced. The same signal could come from temperature differences around the planet, and the data so far cannot settle it. Another curious clue is an odd bright patch on one edge that might be a light effect called a glory. If so, it would be the first found beyond our solar system."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 1.8 Earth days"
+      },
+      {
+        "label": "Day side",
+        "value": "Above 2,400 °C"
+      },
+      {
+        "label": "Night side",
+        "value": "Around 1,500 °C"
+      },
+      {
+        "label": "Discovered",
+        "value": "2016"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ESO Telescope Observes Exoplanet Where It Rains Iron – ESO",
+        "url": "https://www.eso.org/public/news/eso2005/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "WASP-76b – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/WASP-76b",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "WASP-76 b – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/wasp-76-b/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "GJ 1214 b": {
+    "paragraphs": [
+      "For years this planet hid its face. When it was found in 2009, scientists suspected it was mostly water, but every look at its atmosphere came back blank because a thick layer of haze or cloud covers the whole globe.",
+      "The Webb telescope finally made progress by following the planet's heat through almost a full orbit. The temperature falls from about 279 °C by day to 165 °C at night, a drop that points to heavier gases such as water vapour or methane. A true water world now looks unlikely. Its official name is Enaiposha."
+    ],
+    "facts": [
+      {
+        "label": "Official name",
+        "value": "Enaiposha"
+      },
+      {
+        "label": "Year length",
+        "value": "About 1.6 Earth days"
+      },
+      {
+        "label": "Day and night",
+        "value": "About 279 °C and 165 °C"
+      },
+      {
+        "label": "Discovered",
+        "value": "2009"
+      }
+    ],
+    "sources": [
+      {
+        "title": "NASA’s Webb Takes Closest Look Yet at Mysterious Planet – NASA",
+        "url": "https://www.nasa.gov/universe/nasas-webb-takes-closest-look-yet-at-mysterious-planet/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "GJ 1214 b – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GJ_1214_b",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Astronomers Find World with Thick, Inhospitable Atmosphere and an Icy Heart – ESO",
+        "url": "https://www.eso.org/public/news/eso0950/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "GJ 1214 b – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/gj-1214-b/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "TOI-700 d": {
+    "paragraphs": [
+      "This was the first Earth-size planet in a star's liquid-water zone found by NASA's TESS spacecraft, which hunts for planets around nearby stars. It was nearly overlooked, because the star had been wrongly listed as more like the Sun. A high school student was among those who spotted the mistake.",
+      "It gets about 88 percent of the energy Earth does, and its star is unusually calm, with no flares seen in 11 months of data. That gives any atmosphere a better chance of surviving, though nobody has yet shown that it has one."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 37.4 Earth days"
+      },
+      {
+        "label": "Starlight",
+        "value": "About 88% of what Earth receives"
+      },
+      {
+        "label": "Announced",
+        "value": "January 2020"
+      },
+      {
+        "label": "Found by",
+        "value": "NASA’s TESS spacecraft"
+      }
+    ],
+    "sources": [
+      {
+        "title": "NASA Planet Hunter Finds its 1st Earth-size Habitable-zone World – NASA",
+        "url": "https://www.nasa.gov/universe/nasa-planet-hunter-finds-its-1st-earth-size-habitable-zone-world/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "TOI-700 d – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/TOI-700_d",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "TOI-700 d – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/toi-700-d/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "LHS 1140 b": {
+    "paragraphs": [
+      "First thought to be a dense ball of rock, LHS 1140 b turned out to be lighter than expected. The best explanation may be water, and lots of it: perhaps 9 to 19 percent of the planet's mass. It orbits entirely within the zone where liquid water could exist.",
+      "Webb has ruled out a hydrogen-rich sky, and there are tentative hints of nitrogen in its air. If those hold up, the planet might resemble an eyeball, mostly frozen with a patch of open sea facing its quiet red star."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 24.7 Earth days"
+      },
+      {
+        "label": "Mass",
+        "value": "About 5.6 times Earth"
+      },
+      {
+        "label": "Starlight",
+        "value": "About 43% of what Earth receives"
+      },
+      {
+        "label": "Discovered",
+        "value": "2017"
+      }
+    ],
+    "sources": [
+      {
+        "title": "LHS 1140 b – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/LHS_1140_b",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "LHS 1140 b – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/lhs-1140-b/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "Barnard b": {
+    "paragraphs": [
+      "After decades of false alarms, astronomers finally pinned down a planet around Barnard's star in 2024. It took five years of observing with ESO's Very Large Telescope. An earlier claim from 2018 did not hold up; this is a different, much smaller world.",
+      "Barnard b has at least about a third of Earth's mass and orbits twenty times closer to its star than Mercury does to the Sun. At around 125 °C, it is too hot for liquid water. Three more small siblings were confirmed in 2025, making a compact family of four."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 3.15 Earth days"
+      },
+      {
+        "label": "Surface temperature",
+        "value": "Around 125 °C"
+      },
+      {
+        "label": "Announced",
+        "value": "1 October 2024"
+      },
+      {
+        "label": "Known planets in the system",
+        "value": "4"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Scientists discover planet orbiting closest single star to our Sun – ESO",
+        "url": "https://www.eso.org/public/news/eso2414/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Barnard's Star – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Barnard's_Star",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "bet Pic b": {
+    "paragraphs": [
+      "Most distant planets are known only from their effect on a star, but this one has had its picture taken. ESO images first showed it as a faint dot in 2003. It then vanished into the glare and reappeared on the star's other side in 2009, proving it was a planet on the move.",
+      "It is a hot young giant orbiting within a dusty disc around a star only about 23 million years old, a toddler next to our Sun. A day there lasts just 8 or 9 hours. It was the first planet outside our solar system to have its spin measured."
+    ],
+    "facts": [
+      {
+        "label": "Year length",
+        "value": "About 23.8 Earth years"
+      },
+      {
+        "label": "Day length",
+        "value": "About 8 to 9 hours"
+      },
+      {
+        "label": "Found by",
+        "value": "Direct photographs"
+      },
+      {
+        "label": "Discovered",
+        "value": "2008"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Exoplanet Caught on the Move – ESO",
+        "url": "https://www.eso.org/public/news/eso1024/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Beta Pictoris b – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beta_Pictoris_b",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Beta Pictoris b – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/beta-pictoris-b/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "HR 8799 e": {
+    "paragraphs": [
+      "Imagine a ball of gas lit from within, warm light swirling between stormy patches of dark cloud. That is how astronomers described HR 8799 e in 2019, after combining four large telescopes in Chile to study its light. The clouds contain iron and silicate dust.",
+      "The planet is only about 30 million years old and still glowing from its birth, at roughly 1,000 °C. It is the innermost of four giants known around its star. In 2025 scientists announced that they had detected carbon dioxide directly in its air, a first for a planet outside our solar system."
+    ],
+    "facts": [
+      {
+        "label": "Temperature",
+        "value": "Roughly 1,000 °C"
+      },
+      {
+        "label": "Age",
+        "value": "About 30 million years"
+      },
+      {
+        "label": "Clouds",
+        "value": "Iron and silicate dust"
+      },
+      {
+        "label": "Discovered",
+        "value": "2010"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GRAVITY Instrument Breaks New Ground in Exoplanet Imaging – ESO",
+        "url": "https://www.eso.org/public/news/eso1905/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "HR 8799 e – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/HR_8799_e",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "HR 8799 e – NASA Exoplanet Catalog",
+        "url": "https://science.nasa.gov/exoplanet-catalog/hr-8799-e/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "star:TRAPPIST-1": {
+    "paragraphs": [
+      "A dim red star with a remarkable family: seven rocky planets, each roughly comparable to Earth in size, all circling closer in than Mercury orbits the Sun. The first were found in 2016 with a small telescope in Chile called TRAPPIST, which gave the star its name.",
+      "With about 9 percent of the Sun's mass, it is barely heavy enough to shine as a star at all, and most of what it gives off is invisible infrared. Up to four of its planets could be the right temperature for liquid water, but no atmosphere has been found on any of them yet."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Ultra-cool red dwarf"
+      },
+      {
+        "label": "Known planets",
+        "value": "7"
+      },
+      {
+        "label": "Surface temperature",
+        "value": "About 2,290 °C"
+      },
+      {
+        "label": "Estimated age",
+        "value": "7.6 billion years"
+      }
+    ],
+    "sources": [
+      {
+        "title": "TRAPPIST-1 – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/TRAPPIST-1",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Ultracool Dwarf and the Seven Planets – ESO",
+        "url": "https://www.eso.org/public/news/eso1706/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "star:Proxima Cen": {
+    "paragraphs": [
+      "The Sun's nearest neighbour among the stars is too faint to see with the naked eye, and was not discovered until 1915. It gives off well under 1 percent of the Sun's light, most of it as infrared.",
+      "Small does not mean gentle. Proxima regularly erupts in flares that suddenly make it brighter. It is also a slow burner: because it keeps stirring its fuel and uses nearly all of it, it should go on shining for another four trillion years. It takes about 550,000 years to circle its brighter partners, Alpha Centauri A and B."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Red dwarf"
+      },
+      {
+        "label": "Discovered",
+        "value": "1915, by Robert Innes"
+      },
+      {
+        "label": "Confirmed planets",
+        "value": "2"
+      },
+      {
+        "label": "Expected time left",
+        "value": "About 4 trillion years"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Proxima Centauri – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Proxima_Centauri",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "star:Alpha Centauri A": {
+    "paragraphs": [
+      "This is the brighter half of a pair of Sun-like stars that look like a single point to the naked eye. Together they make the third-brightest star in the night sky. The two swing around each other every 79 years, while little Proxima circles far outside. Its official name is Rigil Kentaurus, meaning the foot of the centaur.",
+      "It may have a planet too. In August 2024 the Webb telescope spotted a faint object that could be a gas giant with roughly Saturn's mass. When astronomers looked again in 2025 it was gone from view, perhaps because it had moved too close to the star, so it is still unconfirmed."
+    ],
+    "facts": [
+      {
+        "label": "Official name",
+        "value": "Rigil Kentaurus"
+      },
+      {
+        "label": "Type",
+        "value": "Sun-like star (class G)"
+      },
+      {
+        "label": "Mass",
+        "value": "About 1.1 times the Sun"
+      },
+      {
+        "label": "Orbit with its partner",
+        "value": "About 79 years"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Alpha Centauri – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alpha_Centauri",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Webb finds new evidence for planet around closest solar twin – ESA/Webb",
+        "url": "https://esawebb.org/news/weic2515/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "star:Sirius": {
+    "paragraphs": [
+      "No star in our night sky shines brighter than Sirius. It is known as the Dog Star, from its place in the constellation of the Greater Dog. In ancient Egypt its return to the dawn sky signalled the coming flood of the Nile, and the Greeks linked it with the hot dog days of summer.",
+      "Hidden in its glare is a companion, Sirius B, the burned-out core of a star that was once the heavier of the two. It packs 98 percent of the Sun's mass into a ball smaller than Earth. The pair circle each other every 50 years."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "White main star with a white dwarf companion"
+      },
+      {
+        "label": "Brightness",
+        "value": "About 25 times the Sun"
+      },
+      {
+        "label": "Orbit of the pair",
+        "value": "About 50 years"
+      },
+      {
+        "label": "Age",
+        "value": "200 to 300 million years"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sirius – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sirius",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Astronomers use Hubble to ‘weigh’ Dog Star’s companion – ESA/Hubble",
+        "url": "https://esahubble.org/news/heic0516/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "star:Vega": {
+    "paragraphs": [
+      "Vega was once the North Star, about 14,000 years ago, and it will be again around the year 13,700 as Earth's axis slowly wobbles. It was also the first star after the Sun to be photographed. It spins so fast that its middle bulges outward.",
+      "A huge disc of dust surrounds it. In 2024 astronomers using the Hubble and Webb telescopes reported that the disc is astonishingly smooth, with no sign of large planets ploughing through it. That is a surprise, and it has made them rethink how varied planetary systems can be."
+    ],
+    "facts": [
+      {
+        "label": "Constellation",
+        "value": "Lyra"
+      },
+      {
+        "label": "Mass",
+        "value": "About 2.1 times the Sun"
+      },
+      {
+        "label": "Spin speed at the equator",
+        "value": "236 km per second"
+      },
+      {
+        "label": "Age",
+        "value": "About a tenth of the Sun’s"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vega – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vega",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "NASA’s Hubble, Webb Probe Surprisingly Smooth Disk Around Vega – NASA",
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-webb-probe-surprisingly-smooth-disk-around-vega/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "star:Betelgeuse": {
+    "paragraphs": [
+      "In late 2019 this famous red star in Orion faded so much that people could notice without a telescope, and some wondered if it was about to explode. By April 2020 it was back to normal. Astronomers traced the fading to a cloud of dust, formed after the star threw off a great bubble of gas.",
+      "Betelgeuse will explode one day, most likely within the next 100,000 years. When it does it should shine as brightly as a half Moon for more than three months, without harming life on Earth. It probably also has a small companion star, named Siwarha."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Red supergiant"
+      },
+      {
+        "label": "Constellation",
+        "value": "Orion"
+      },
+      {
+        "label": "Age",
+        "value": "Less than 10 million years"
+      },
+      {
+        "label": "Great Dimming",
+        "value": "Late 2019 to early 2020"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Mystery of Betelgeuse’s dip in brightness solved – ESO",
+        "url": "https://www.eso.org/public/news/eso2109/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Betelgeuse – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Betelgeuse",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "star:Polaris": {
+    "paragraphs": [
+      "Polaris sits less than one degree from the point in the sky directly above Earth's North Pole, so it stays almost still while the other stars wheel around it. That has made it a trusted guide for travellers in the northern half of the world.",
+      "The North Star is really three stars. The main one is a yellow supergiant that swells and shrinks, changing slightly in brightness about every four days. It is the closest star of this pulsing type, called a Cepheid, which astronomers use to measure distances across space. William Herschel spotted its outer companion in 1779."
+    ],
+    "facts": [
+      {
+        "label": "Also called",
+        "value": "The North Star"
+      },
+      {
+        "label": "Type",
+        "value": "Yellow supergiant"
+      },
+      {
+        "label": "Stars in the system",
+        "value": "3"
+      },
+      {
+        "label": "Pulse",
+        "value": "Roughly every 4 days"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Polaris – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Polaris",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "star:Barnard's star": {
+    "paragraphs": [
+      "Barnard's star is the fastest mover in our sky. In 1916 Edward Emerson Barnard measured how quickly it drifts against the other stars, and nothing has beaten it since. Even so, it needs a human lifetime to shift by about half the width of the full Moon.",
+      "This red dwarf may be among the oldest stars in the Milky Way, yet it still flares up now and then. It is heading our way too, and will be at its nearest around the year 11,800, when it will still be too dim to see without help. Four small planets, all confirmed by 2025, circle it."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Red dwarf"
+      },
+      {
+        "label": "Estimated age",
+        "value": "7 to 12 billion years"
+      },
+      {
+        "label": "Known planets",
+        "value": "4"
+      },
+      {
+        "label": "Closest approach to the Sun",
+        "value": "Around the year 11,800"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Barnard's Star – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Barnard's_Star",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "star:Rigel": {
+    "paragraphs": [
+      "Rigel is usually the brightest star in Orion, shining blue-white in contrast to reddish Betelgeuse. It pours out tens of thousands of times more light than the Sun, at the very least, and constantly sheds material in a powerful wind.",
+      "That brilliance comes at a price. Rigel is only seven to nine million years old, yet it has already used up the hydrogen in its core. It is expected to end in a supernova explosion, leaving behind a neutron star or a black hole. What looks like one point of light is a system of at least four stars."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Blue supergiant"
+      },
+      {
+        "label": "Surface temperature",
+        "value": "About 12,100 K (11,800 °C)"
+      },
+      {
+        "label": "Mass",
+        "value": "About 18 to 24 times the Sun"
+      },
+      {
+        "label": "Age",
+        "value": "7 to 9 million years"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Rigel – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rigel",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "star:Antares": {
+    "paragraphs": [
+      "The red heart of the Scorpion, Antares gets its name from the Greek for rival to Ares, because its colour looks so much like that of Mars. The Ngarrindjeri people of South Australia noticed that its brightness changes, and wove that into their stories.",
+      "It is nearing the end of its life and will one day explode as a supernova. In 2017 astronomers used telescopes in Chile to make what was then the most detailed image of any star other than the Sun, and found gas churning much farther out than expected. A hot, fainter star keeps it company."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Red supergiant"
+      },
+      {
+        "label": "Constellation",
+        "value": "Scorpius"
+      },
+      {
+        "label": "Mass",
+        "value": "About 13 to 16 times the Sun"
+      },
+      {
+        "label": "Stars in the system",
+        "value": "2"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Best Ever Image of a Star’s Surface and Atmosphere – ESO",
+        "url": "https://www.eso.org/public/news/eso1726/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Antares – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Antares",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "exomoon:Kepler-1625 b I": {
+    "status": "Unconfirmed candidate",
+    "hostPlanet": "Kepler-1625 b",
+    "radiusEarths": 4,
+    "orbitKm": 3290000,
+    "paragraphs": [
+      "If it is real, this moon is a monster: as big as Neptune, circling a planet several times heavier than Jupiter. Nothing like it exists around our own planets. Hints turned up in data from the Kepler telescope in 2017. Hubble then saw a second small dip in the star's light, trailing the planet like a dog following its owner.",
+      "No moon outside our solar system has been confirmed, and this one is disputed. One team that rechecked the data found the same dip, but another did not. A hidden planet could explain some of the clues.",
+      "A 2024 paper argued against the moon altogether. A published reply rejected most of its points, and new observations are needed to decide."
+    ],
+    "facts": [
+      {
+        "label": "Status",
+        "value": "Unconfirmed and disputed"
+      },
+      {
+        "label": "Host planet",
+        "value": "Kepler-1625 b"
+      },
+      {
+        "label": "First hints",
+        "value": "2017"
+      },
+      {
+        "label": "Suspected make-up",
+        "value": "Gas, not rock"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Astronomers Find First Evidence of Possible Moon Outside Our Solar System – NASA",
+        "url": "https://science.nasa.gov/missions/hubble/astronomers-find-first-evidence-of-possible-moon-outside-our-solar-system/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Kepler-1625b – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kepler-1625b",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Kepler-1708b – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kepler-1708b",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Exomoon – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Exomoon",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "List of exomoon candidates – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_exomoon_candidates",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Neptune Facts – NASA",
+        "url": "https://science.nasa.gov/neptune/neptune-facts/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "exomoon:Kepler-1708 b I": {
+    "status": "Unconfirmed candidate",
+    "hostPlanet": "Kepler-1708 b",
+    "radiusEarths": 2.6,
+    "orbitKm": 750000,
+    "paragraphs": [
+      "Astronomers searched for moons around 70 cool giant planets seen by the Kepler telescope, and only one showed a promising sign. As Kepler-1708 b crossed its star, an extra faint dip hinted at a companion between Earth and Neptune in size.",
+      "Nobody has confirmed a moon beyond our solar system, and this case is still argued over. Only two crossings have ever been recorded. A 2024 study disputed the moon, and a reply to it maintained that the moon is likely but needs more observations. The Webb telescope should be able to settle the matter."
+    ],
+    "facts": [
+      {
+        "label": "Status",
+        "value": "Unconfirmed and disputed"
+      },
+      {
+        "label": "Host planet",
+        "value": "Kepler-1708 b"
+      },
+      {
+        "label": "Reported",
+        "value": "2021"
+      },
+      {
+        "label": "Crossings seen",
+        "value": "2"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kepler-1708b – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kepler-1708b",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Exomoon – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Exomoon",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "List of exomoon candidates – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_exomoon_candidates",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "exomoon:WASP-49 b I": {
+    "status": "Unconfirmed candidate",
+    "hostPlanet": "WASP-49 b",
+    "paragraphs": [
+      "This possible moon has never been seen. The clue is a giant cloud of sodium near the planet WASP-49 b, fed by about 100,000 kilograms of the stuff every second. Neither the planet nor its star holds enough sodium to explain that, but a volcanic moon like Jupiter's Io might.",
+      "A study published in 2024 found the cloud moving out of step with the planet, and a moon circling every eight hours could account for it. Still, no moon outside our solar system is confirmed. The cloud's behaviour is not settled, and the researchers say they need to watch for longer."
+    ],
+    "facts": [
+      {
+        "label": "Status",
+        "value": "Unconfirmed and debated"
+      },
+      {
+        "label": "Host planet",
+        "value": "WASP-49 b"
+      },
+      {
+        "label": "Suspected orbit",
+        "value": "About 8 hours"
+      },
+      {
+        "label": "Sodium released",
+        "value": "About 100,000 kg per second"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Does Distant Planet Host Volcanic Moon Like Jupiter’s Io? – NASA",
+        "url": "https://www.nasa.gov/universe/exoplanets/does-distant-planet-host-volcanic-moon-like-jupiters-io/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "WASP-49 – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/WASP-49b",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Exomoon – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Exomoon",
+        "accessed": "2026-12-26"
+      }
+    ]
+  }
+}

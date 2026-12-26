@@ -1,0 +1,776 @@
+{
+  "iss": {
+    "paragraphs": [
+      "The International Space Station is a laboratory and a home at the same time. Inside there is more living space than in a six-bedroom house, with sleeping quarters, two bathrooms, a gym and a bay window that looks out in every direction. It circles Earth about every 90 minutes, so people on board pass through 16 sunrises and 16 sunsets each day.",
+      "It was built piece by piece, starting in 1998, and 42 assembly flights carried up its main parts. Five space agencies, from the United States, Russia, Europe, Japan and Canada, run it together. From end to end it measures 109 metres, almost the length of an American football field. Someone has been living there without a break since November 2000.",
+      "As of late December 2026, the seven people of Expedition 75 are on board, led by Roscosmos cosmonaut Pyotr Dubrov. One of the station's two outside cooling loops shut down on 21 December, and two astronauts spent Christmas Eve on a spacewalk of 6 hours 20 minutes to start swapping the faulty pump. NASA said the crew was safe and the other loop was working normally."
+    ],
+    "facts": [
+      {
+        "label": "First parts launched",
+        "value": "1998"
+      },
+      {
+        "label": "Operators",
+        "value": "NASA, Roscosmos, ESA, JAXA and CSA"
+      },
+      {
+        "label": "Lived in since",
+        "value": "November 2000"
+      },
+      {
+        "label": "Crew",
+        "value": "7 (Expedition 75, as of December 2026)"
+      },
+      {
+        "label": "Mass",
+        "value": "419,725 kg"
+      },
+      {
+        "label": "Length",
+        "value": "109 m end to end"
+      }
+    ],
+    "sources": [
+      {
+        "title": "International Space Station Facts and Figures – NASA",
+        "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "International Space Station – NASA reference page",
+        "url": "https://www.nasa.gov/reference/international-space-station/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Expedition 75 Crew Prepares for Christmas Eve Spacewalk – NASA",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Astronauts Complete First Spacewalk for Thermal Repairs – NASA",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module – NASA",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "tiangong": {
+    "paragraphs": [
+      "Tiangong is China's own space station, made of three large modules joined together. Tianhe, the core, controls the whole station and holds the living quarters. Wentian and Mengtian are science labs. Mengtian, the last to arrive, docked on 1 November 2022, and two days later it was moved to a side port, giving the station its basic T shape.",
+      "Crews ride up in Shenzhou spacecraft, while uncrewed Tianzhou ships bring supplies. In November 2025 a crack, apparently made by space debris, was found in the window of the Shenzhou-20 capsule. Its crew went home in the next crew's spacecraft instead, and an empty Shenzhou-22 was sent up as a replacement ride.",
+      "In November 2026 Pakistan's Muhammad Zeeshan Ali became the first person from another country to fly on a Chinese space mission. As of 30 November 2026, Tang Hongbo, Wu Yi and Zhu Yangzhu were on board. Zhu had stayed behind when crewmates left, to attempt China's first year-long mission."
+    ],
+    "facts": [
+      {
+        "label": "First module launched",
+        "value": "Tianhe, April 2021"
+      },
+      {
+        "label": "Operator",
+        "value": "China Manned Space Agency"
+      },
+      {
+        "label": "Crew",
+        "value": "3 (as of 30 November 2026)"
+      },
+      {
+        "label": "Modules",
+        "value": "Tianhe, Wentian and Mengtian"
+      },
+      {
+        "label": "Mass",
+        "value": "About 22.5 tonnes per module"
+      },
+      {
+        "label": "Future",
+        "value": "Chinese officials said in 2023 they plan to grow it to six modules"
+      }
+    ],
+    "sources": [
+      {
+        "title": "China's Human Spaceflight Program fact sheet, updated 30 November 2026 – SpacePolicyOnline.com (PDF)",
+        "url": "https://spacepolicyonline.com/wp-content/uploads/2013/06/Chinese-HSF-Launches-Automated-and-Crewed-Nov-30-2026-1.pdf",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "First Pakistani Astronaut Enroute to Tiangong – SpacePolicyOnline.com",
+        "url": "https://spacepolicyonline.com/news/first-pakistani-astronaut-enroute-to-tiangong/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Core Module Tianhe – China Manned Space",
+        "url": "https://en.cmse.gov.cn/missions/CMTH/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Mengtian Lab Module – China Manned Space",
+        "url": "https://en.cmse.gov.cn/missions/mengtian/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "hubble": {
+    "paragraphs": [
+      "The Hubble Space Telescope was carried into orbit by the space shuttle Discovery in 1990. Up there it avoids the blurring effect of Earth's air. It is named after the astronomer Edwin Hubble, and it sees ultraviolet light, the visible light our eyes use, and some infrared. A mirror 2.4 metres wide gathers the light.",
+      "Hubble was built to be repaired in space. Astronauts visited it five times to swap old parts and add better instruments, which is a big reason it has far outlived its expected 15 years. It has made more than 1.7 million observations, found moons around Pluto, watched a comet hit Jupiter and studied the air of planets around other stars.",
+      "Thin air drags the telescope slowly downward, and it has no engine to climb back up. As of October 2026, NASA expected it to fall back into the atmosphere around 2033 or 2034. The agency asked companies that month for ideas on lifting it higher, servicing it, or bringing it down safely."
+    ],
+    "facts": [
+      {
+        "label": "Launched",
+        "value": "1990, on space shuttle Discovery"
+      },
+      {
+        "label": "Operator",
+        "value": "NASA, with ESA"
+      },
+      {
+        "label": "Mission",
+        "value": "Observing the universe in ultraviolet, visible and near-infrared light"
+      },
+      {
+        "label": "Status",
+        "value": "Operating (as of October 2026)"
+      },
+      {
+        "label": "Length",
+        "value": "13.2 m"
+      },
+      {
+        "label": "Mass",
+        "value": "About 12,200 kg after its last servicing"
+      }
+    ],
+    "sources": [
+      {
+        "title": "About Hubble – NASA Science",
+        "url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Hubble FAQs – NASA Science",
+        "url": "https://science.nasa.gov/mission/hubble/overview/faqs/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "NASA Explores Potential Commercial Servicing for Hubble Telescope – NASA Science",
+        "url": "https://science.nasa.gov/missions/hubble/nasa-explores-potential-commercial-servicing-for-hubble-telescope/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "voyager-1": {
+    "paragraphs": [
+      "No machine has travelled farther from home than Voyager 1. It left Earth in September 1977, passed Jupiter in March 1979 and Saturn in November 1980. Along the way it found a thin ring around Jupiter, two new moons there and five more at Saturn. In August 2012 it became the first spacecraft to cross into interstellar space, beyond the Sun's protective bubble.",
+      "One of its last photographs showed Earth as a tiny speck, the picture now known as the Pale Blue Dot. Voyager 1 also carries a gold-plated record for anyone who might find it, with greetings in 55 languages, whale songs, and music from Bach to Chuck Berry.",
+      "On 18 November 2026 it reached one light-day from Earth, meaning a radio message needs a full day to arrive. Four days earlier it had stopped sending data. Engineers fixed the fault with help from notes on a similar problem 45 years ago. As of 22 December 2026, science data was coming home again."
+    ],
+    "facts": [
+      {
+        "label": "Launched",
+        "value": "5 September 1977"
+      },
+      {
+        "label": "Operator",
+        "value": "NASA / Jet Propulsion Laboratory"
+      },
+      {
+        "label": "Mission",
+        "value": "Jupiter and Saturn flybys, now interstellar space"
+      },
+      {
+        "label": "Status",
+        "value": "Active, sending science data (as of December 2026)"
+      },
+      {
+        "label": "Mass",
+        "value": "721.9 kg"
+      },
+      {
+        "label": "Record",
+        "value": "First spacecraft in interstellar space (2012)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Voyager 1 – NASA Science",
+        "url": "https://science.nasa.gov/mission/voyager/voyager-1/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "NASA's Voyager 1 Returns Science Data to Earth Again – NASA Science",
+        "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Voyager 1 Engineers Analyze Data Issue, Ready to Confirm Light-day – NASA Science",
+        "url": "https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "voyager-2": {
+    "paragraphs": [
+      "Voyager 2 is the only spacecraft to have visited all four giant planets. It flew past Jupiter in 1979, Saturn in 1981, Uranus in 1986 and Neptune in 1989. Nothing else has ever been to the last two. At Uranus it discovered 10 moons and two rings, and at Neptune it skimmed about 4,800 km above the cloud tops.",
+      "Its final stop held a surprise. Neptune's largest moon, Triton, turned out to be extremely cold, with a dimpled surface that looks like the skin of a melon and a kind of volcano made of nitrogen ice. Neptune itself had winds of 1,100 km per hour and a huge dark spot in its clouds.",
+      "In 2018 it followed its twin into interstellar space. Both probes run on heat from decaying plutonium and lose about 4 watts of power every year. As of August 2026, engineers had swapped several devices for thriftier ones, which should keep Voyager 2's three remaining science instruments running for at least another year."
+    ],
+    "facts": [
+      {
+        "label": "Launched",
+        "value": "20 August 1977"
+      },
+      {
+        "label": "Operator",
+        "value": "NASA / Jet Propulsion Laboratory"
+      },
+      {
+        "label": "Mission",
+        "value": "Flybys of all four giant planets, now interstellar space"
+      },
+      {
+        "label": "Status",
+        "value": "Active with three science instruments (as of August 2026)"
+      },
+      {
+        "label": "Mass",
+        "value": "721.9 kg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Voyager 2 – NASA Science",
+        "url": "https://science.nasa.gov/mission/voyager/voyager-2/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "NASA Engineers Help Prolong Voyager 2's Science Mission – NASA Science",
+        "url": "https://science.nasa.gov/blogs/voyager/2026/08/04/nasa-engineers-help-prolong-voyager-2s-science-mission/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "pioneer-10": {
+    "paragraphs": [
+      "Pioneer 10 went first. Launched in March 1972, it was the first spacecraft to travel beyond Mars, the first to cross the asteroid belt and the first to fly past Jupiter. The belt crossing took about seven months and covered around 435 million km, and the probe took fewer hits from debris than expected.",
+      "It swept past Jupiter in December 1973 at roughly 126,000 km per hour and took about 500 pictures of the planet's atmosphere. Jupiter's fierce radiation triggered some false commands, but nearly every goal was met. In June 1983 it became the first human-made object to pass beyond Neptune, then the outermost planet.",
+      "The mission was planned to last 21 months, yet the probe kept going for more than 30 years. Its last signal arrived in January 2003, and a final attempt to reach it in 2006 failed. Now silent, it is drifting roughly towards the red star Aldebaran, a trip of about two million years, with a plaque showing where it came from."
+    ],
+    "facts": [
+      {
+        "label": "Launched",
+        "value": "2 March 1972"
+      },
+      {
+        "label": "Operator",
+        "value": "NASA / Ames Research Center"
+      },
+      {
+        "label": "Mission",
+        "value": "First flyby of Jupiter"
+      },
+      {
+        "label": "Status",
+        "value": "Silent; last signal 23 January 2003"
+      },
+      {
+        "label": "Mass",
+        "value": "258 kg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Pioneer 10 – NASA Science",
+        "url": "https://science.nasa.gov/mission/pioneer-10/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "pioneer-11": {
+    "paragraphs": [
+      "Pioneer 11 gave people their first close look at Saturn. It launched in April 1973, a little over a year after its sister Pioneer 10. At Jupiter in December 1974 it passed three times closer than its sister had, and it sent back the first pictures of the giant planet's polar regions.",
+      "Jupiter's gravity then flung it across the solar system towards Saturn. On 1 September 1979 it passed about 20,900 km from the planet, spotting a narrow new ring, now called the F ring, and a small moon about 200 km across. It also gave the first firm proof that Saturn has a magnetic field.",
+      "Contact ended in 1995, when only two instruments were still working, 22 years after launch. The probe is on a path out of the solar system and will pass near the star Lambda Aquila in almost four million years. Like Pioneer 10, it carries a small metal plaque showing when and where it came from."
+    ],
+    "facts": [
+      {
+        "label": "Launched",
+        "value": "6 April 1973"
+      },
+      {
+        "label": "Operator",
+        "value": "NASA / Ames Research Center"
+      },
+      {
+        "label": "Mission",
+        "value": "Jupiter flyby and first flyby of Saturn"
+      },
+      {
+        "label": "Status",
+        "value": "Mission ended in 1995; no contact since"
+      },
+      {
+        "label": "Mass",
+        "value": "258.5 kg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Pioneer 11 – NASA Science",
+        "url": "https://science.nasa.gov/mission/pioneer-11/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "new-horizons": {
+    "paragraphs": [
+      "New Horizons turned Pluto from a blurry dot into a real place. After more than nine years of flight it passed within 12,500 km of the dwarf planet on 14 July 2015. Its photos showed a heart-shaped glacier of frozen nitrogen about 1,000 km wide, thought to be the largest glacier in the solar system.",
+      "It kept going. On 1 January 2019 it flew by Arrokoth, a lumpy, two-part object about 35 km long in the Kuiper Belt, a distant region that starts near Neptune's orbit. That is still the most distant object ever explored up close. Mission scientists said they had never seen anything like it, and it made them rethink how the building blocks of planets form.",
+      "The spacecraft sleeps through quiet stretches to save resources, while a few sensors keep recording. As of June 2026 it had just woken in good health after 321 days, its longest sleep yet. The team planned to collect the stored data and study hydrogen gas near the edge of the Sun's bubble."
+    ],
+    "facts": [
+      {
+        "label": "Launched",
+        "value": "19 January 2006"
+      },
+      {
+        "label": "Operator",
+        "value": "NASA / Johns Hopkins Applied Physics Laboratory"
+      },
+      {
+        "label": "Mission",
+        "value": "Exploring Pluto and the Kuiper Belt"
+      },
+      {
+        "label": "Status",
+        "value": "Awake and healthy (as of June 2026)"
+      },
+      {
+        "label": "Mass",
+        "value": "478 kg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "New Horizons – NASA Science",
+        "url": "https://science.nasa.gov/mission/new-horizons/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "NASA's New Horizons Spacecraft Wakes from Hibernation in Good Health – NASA Science",
+        "url": "https://science.nasa.gov/missions/new-horizons/nasas-new-horizons-spacecraft-wakes-from-hibernation-in-good-health/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "parker-solar-probe": {
+    "paragraphs": [
+      "Parker Solar Probe flies closer to the Sun than any spacecraft before it. In 2021 NASA announced that it had passed through the corona, the Sun's outer atmosphere, the first time a spacecraft had touched the Sun. At its closest it races along at around 700,000 km per hour, fast enough to go from Philadelphia to Washington in a second.",
+      "A carbon shield just 11.43 cm thick protects the instruments from temperatures near 1,377 degrees Celsius. Behind it, the probe tackles old puzzles: why the corona is much hotter than the Sun's surface, and what speeds up the solar wind. It is named after Eugene Parker, who predicted that wind and lived to watch the launch.",
+      "On 1 December 2026 it finished its 30th close pass, sweeping about 6.1 million km above the surface for the ninth time. It was out of touch for 11 days and flew itself, as planned, then reported that all was well. As of December 2026 the mission has been extended through 2029."
+    ],
+    "facts": [
+      {
+        "label": "Launched",
+        "value": "12 August 2018"
+      },
+      {
+        "label": "Operator",
+        "value": "NASA / Johns Hopkins Applied Physics Laboratory"
+      },
+      {
+        "label": "Mission",
+        "value": "Sampling the Sun's outer atmosphere"
+      },
+      {
+        "label": "Status",
+        "value": "Active, 30 close passes completed (as of December 2026)"
+      },
+      {
+        "label": "Mass",
+        "value": "685 kg at launch"
+      },
+      {
+        "label": "Top speed",
+        "value": "About 700,000 km/h"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Parker Solar Probe – NASA Science",
+        "url": "https://science.nasa.gov/mission/parker-solar-probe/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "NASA's Parker Solar Probe Marks 30th Solar Encounter – NASA Science",
+        "url": "https://science.nasa.gov/blogs/parker-solar-probe/2026/12/09/nasas-parker-solar-probe-marks-30th-solar-encounter/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "solar-orbiter": {
+    "paragraphs": [
+      "Every earlier picture of the Sun was taken from around its equator, because Earth, the other planets and other working spacecraft all circle in nearly the same flat plane. Solar Orbiter tilted its path out of that plane. In March 2025 it looked up from 17 degrees below the Sun's equator and photographed the south pole.",
+      "What it saw there was messy. North and south magnetic patches were jumbled together, something that happens for a short time when the Sun's magnetic field flips, roughly every 11 years. Scientists hope views like these will help them predict when the Sun will be most active, since its outbursts can disturb satellites and power grids.",
+      "The spacecraft swings as close as about 42 million km from the Sun, behind a black heat shield, and the craft was tested to withstand up to 500 degrees Celsius. It steers by flying past Venus. ESA's schedule listed a Venus pass for 24 December 2026, meant to raise the tilt to 24 degrees, with later ones to reach 33 degrees."
+    ],
+    "facts": [
+      {
+        "label": "Launched",
+        "value": "February 2020"
+      },
+      {
+        "label": "Operator",
+        "value": "ESA, with strong NASA participation"
+      },
+      {
+        "label": "Mission",
+        "value": "Studying the Sun up close and seeing its poles"
+      },
+      {
+        "label": "Status",
+        "value": "Active; still producing new results as of October 2026"
+      },
+      {
+        "label": "Instruments",
+        "value": "10"
+      },
+      {
+        "label": "Mass",
+        "value": "About 1,720 kg at launch"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Solar Orbiter – ESA",
+        "url": "https://www.esa.int/missions/about-us/directorates/science/solar-orbiter",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Solar Orbiter factsheet – ESA",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/solar-orbiter/solar-orbiter-factsheet",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Solar Orbiter gets world-first views of the Sun's poles – ESA",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/solar-orbiter/solar-orbiter-gets-world-first-views-of-the-sun-s-poles",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Solar Orbiter perihelia and flybys – ESA",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/solar-orbiter/solar-orbiter-perihelia-and-flybys",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "webb": {
+    "paragraphs": [
+      "The James Webb Space Telescope is the largest and most powerful observatory ever sent to space. It was too big for its rocket, so it travelled folded up and opened out in space. Its gold-coated main mirror is about 6.5 metres across and is made of 18 separate pieces that work together as one.",
+      "Webb sees infrared light, which lets it look inside dusty clouds where stars and planets are forming. To do that it has to stay very cold. A five-layer sunshield about the size of a tennis court blocks heat from the Sun, Earth and Moon. The hot side can reach about 85 degrees Celsius while the cold side sits near minus 233.",
+      "Because light takes time to travel, looking far away means looking back in time. As of December 2026, Webb had turned up strong evidence for some of the first stars ever to form, in a very early galaxy named Hebe. We see it as it was only 440 million years after the big bang."
+    ],
+    "facts": [
+      {
+        "label": "Launched",
+        "value": "25 December 2021"
+      },
+      {
+        "label": "Operators",
+        "value": "NASA, ESA and the Canadian Space Agency"
+      },
+      {
+        "label": "Mission",
+        "value": "Infrared views of early galaxies, stars and other worlds"
+      },
+      {
+        "label": "Status",
+        "value": "Operating (as of December 2026)"
+      },
+      {
+        "label": "Mass",
+        "value": "About 6,200 kg"
+      },
+      {
+        "label": "Main mirror",
+        "value": "About 6.5 m across, 18 segments"
+      }
+    ],
+    "sources": [
+      {
+        "title": "James Webb Space Telescope – NASA Science",
+        "url": "https://science.nasa.gov/mission/webb/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Webb Fact Sheet – NASA Science",
+        "url": "https://science.nasa.gov/mission/webb/fact-sheet/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Evidence Stacks Up: NASA's Webb Details Some of First Stars to Form – NASA Science",
+        "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "juno": {
+    "paragraphs": [
+      "Juno has been circling Jupiter since 4 July 2016, after a five-year journey. It was the first mission to orbit an outer planet from pole to pole, and it runs on sunlight even though Jupiter gets only 4 percent as much as Earth does. Its delicate electronics ride inside a titanium vault that shields them from radiation.",
+      "Named after the Roman goddess who saw through Jupiter's veil of clouds, Juno does much the same. It has found crowds of huge storms around the poles and lakes of lava on the moon Io. In 2026 its measurements showed that Jupiter is about 8 km narrower at the equator and 24 km flatter at the poles than people thought.",
+      "Its extended mission was scheduled to run through September 2025, but the spacecraft carried on after that. On 1 May 2026 it photographed Jupiter's small moon Thebe from about 5,000 km away. NASA has said that Juno's orbit will eventually decay and the spacecraft will burn up in Jupiter's atmosphere."
+    ],
+    "facts": [
+      {
+        "label": "Launched",
+        "value": "5 August 2011"
+      },
+      {
+        "label": "Operator",
+        "value": "NASA / Jet Propulsion Laboratory"
+      },
+      {
+        "label": "Mission",
+        "value": "Looking beneath Jupiter's clouds"
+      },
+      {
+        "label": "Status",
+        "value": "Still taking pictures at Jupiter as of May 2026"
+      },
+      {
+        "label": "Arrived at Jupiter",
+        "value": "4 July 2016"
+      },
+      {
+        "label": "Power",
+        "value": "Three solar arrays, each about 9 m long"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Juno – NASA Science",
+        "url": "https://science.nasa.gov/mission/juno/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "NASA's Juno Mission Redefines Size, Shape of Jupiter – NASA Science",
+        "url": "https://science.nasa.gov/blogs/science-news/2026/02/04/nasas-juno-mission-redefines-size-shape-of-jupiter/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "NASA's Juno Mission Captures Jupiter Moon Thebe – NASA Science",
+        "url": "https://science.nasa.gov/photojournal/nasas-juno-misson-captures-jupiter-moon-thebe/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "lucy": {
+    "paragraphs": [
+      "Lucy is the first mission to the Trojan asteroids, two swarms of ancient rocks that share Jupiter's path around the Sun, one ahead of the planet and one behind. They are thought to be leftovers from the material that built the outer planets, which makes them time capsules from more than four billion years ago.",
+      "The spacecraft stretches more than 16 metres from tip to tip, and its huge solar panels are each over 7 metres across. It has already practised on the way out: in November 2023 it flew past the asteroid Dinkinesh, which has a small double-lobed companion named Selam.",
+      "As of October 2026, Lucy had become the first spacecraft to enter the Trojan region, five years after launch, and was working as expected. Its first Trojan visit, to Eurybates, is set for 11 August 2027. After three more flybys it will swing past Earth in 2030 and head for the second swarm, arriving in March 2033."
+    ],
+    "facts": [
+      {
+        "label": "Launched",
+        "value": "16 October 2021"
+      },
+      {
+        "label": "Operator",
+        "value": "NASA"
+      },
+      {
+        "label": "Mission",
+        "value": "First tour of the Jupiter Trojan asteroids"
+      },
+      {
+        "label": "Status",
+        "value": "Cruising to its first Trojan flyby (as of October 2026)"
+      },
+      {
+        "label": "Next stop",
+        "value": "Eurybates, 11 August 2027"
+      },
+      {
+        "label": "Size",
+        "value": "More than 16 m from tip to tip"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lucy – NASA Science",
+        "url": "https://science.nasa.gov/mission/lucy/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "NASA's Lucy Reaches Trojan Asteroid Region 5 Years After Launch – NASA Science",
+        "url": "https://science.nasa.gov/blogs/lucy/2026/10/28/nasas-lucy-reaches-trojan-asteroid-region-5-years-after-launch/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "psyche": {
+    "paragraphs": [
+      "Psyche the spacecraft is on its way to Psyche the asteroid, a world about 280 km across at its widest that seems to be rich in metal. Scientists think it may be part of the core of a baby planet that never finished growing. Studying it could tell us about the hidden metal centres of rocky planets.",
+      "Its engines are gentle. They use electricity from solar panels to push out xenon gas, leaving a blue glow, with about as much force as the weight of one AA battery in your hand. Kept up for months on end, that tiny push will bring the craft to more than 160,000 km per hour as seen from Earth.",
+      "On 15 May 2026 it flew past Mars, using the planet's gravity to speed up and testing its instruments on the way. As of October 2026 the thrusters were running almost non-stop, pausing once a week to check in with Earth. It should reach the asteroid in summer 2029 and spend about two years in orbit there."
+    ],
+    "facts": [
+      {
+        "label": "Launched",
+        "value": "13 October 2023"
+      },
+      {
+        "label": "Operator",
+        "value": "NASA / Jet Propulsion Laboratory"
+      },
+      {
+        "label": "Mission",
+        "value": "Orbiting a metal-rich asteroid"
+      },
+      {
+        "label": "Status",
+        "value": "Cruising to the asteroid belt (as of October 2026)"
+      },
+      {
+        "label": "Arrival",
+        "value": "Summer 2029"
+      },
+      {
+        "label": "Mass",
+        "value": "About 2,747 kg at launch"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Psyche – NASA Science",
+        "url": "https://science.nasa.gov/mission/psyche/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Psyche Spacecraft – NASA Science",
+        "url": "https://science.nasa.gov/mission/psyche/spacecraft/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "NASA's Psyche Mission Aces Mars Flyby, Targets Metal-Rich Asteroid – NASA",
+        "url": "https://www.nasa.gov/missions/psyche-mission/nasas-psyche-mission-aces-mars-flyby-targets-metal-rich-asteroid/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Pedal to the Metal: NASA's Psyche Heads Toward Asteroid Belt – NASA Science",
+        "url": "https://science.nasa.gov/blogs/psyche/2026/10/22/pedal-to-the-metal-nasas-psyche-heads-toward-asteroid-belt/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "europa-clipper": {
+    "paragraphs": [
+      "Europa Clipper is heading for one of the most promising places to look for conditions that could support life beyond Earth. Jupiter's moon Europa seems to hide a salty ocean beneath its ice, possibly with more than twice the water of all Earth's oceans. The spacecraft's main job is to find out whether there are places below that icy surface where life could survive.",
+      "It is the largest spacecraft NASA has ever built for a planetary mission. With its solar panels open it spans about 30 metres, roughly a basketball court. Rather than circle Europa, it will orbit Jupiter and make 49 close passes of the moon, using all nine of its science instruments every time.",
+      "The route is a long loop that uses the gravity of planets to save fuel. It passed Mars in March 2025 and swung by Earth on 3 December 2026, a chance to test its instruments on a world we know well. As of December 2026, NASA said the spacecraft was in good shape and on track to reach Jupiter in April 2030."
+    ],
+    "facts": [
+      {
+        "label": "Launched",
+        "value": "14 October 2024"
+      },
+      {
+        "label": "Operator",
+        "value": "NASA / Jet Propulsion Laboratory"
+      },
+      {
+        "label": "Mission",
+        "value": "Finding out whether Europa could support life"
+      },
+      {
+        "label": "Status",
+        "value": "On course for Jupiter (as of December 2026)"
+      },
+      {
+        "label": "Arrival",
+        "value": "April 2030"
+      },
+      {
+        "label": "Mass",
+        "value": "About 6,000 kg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Europa Clipper – NASA Science",
+        "url": "https://science.nasa.gov/mission/europa-clipper/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "NASA's Europa Clipper Zooming by Earth on Way to Jupiter's Icy Moon – NASA Science",
+        "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "NASA's Europa Clipper Successfully Completes Earth Gravity Assist – NASA Science",
+        "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "juice": {
+    "paragraphs": [
+      "Juice is short for Jupiter Icy Moons Explorer, a European mission to three big moons thought to hold oceans: Ganymede, Callisto and Europa. Its main question is whether places like these, circling a giant planet, could ever be suitable for life. It carries 10 instruments, with contributions from NASA and Japan.",
+      "Flying straight to Jupiter would take an enormous rocket and far too much fuel, so Juice borrows energy from the worlds it passes. In August 2024 it made the first ever flyby of the Moon and Earth back to back, and a year later it passed Venus. The whole trip takes about eight years.",
+      "On 28 September 2026 it swept over the Indian Ocean, and Earth's gravity bent its path by 20 degrees and added 3.5 km per second. As of late 2026 it is on course for one more Earth flyby in January 2029. It should reach Jupiter in July 2031 and settle into orbit around Ganymede in 2034."
+    ],
+    "facts": [
+      {
+        "label": "Launched",
+        "value": "14 April 2023"
+      },
+      {
+        "label": "Operator",
+        "value": "ESA, with contributions from NASA and JAXA"
+      },
+      {
+        "label": "Mission",
+        "value": "Exploring Jupiter's ocean-bearing moons"
+      },
+      {
+        "label": "Status",
+        "value": "Cruising after its September 2026 Earth flyby"
+      },
+      {
+        "label": "Arrival",
+        "value": "July 2031"
+      },
+      {
+        "label": "Mass",
+        "value": "About 6,000 kg including fuel"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Juice – ESA",
+        "url": "https://www.esa.int/missions/about-us/directorates/science/juice",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Juice factsheet – ESA",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/juice/juice-factsheet",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Juice to fly past Earth for third gravity assist – ESA",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/juice/juice-to-fly-past-earth-for-third-gravity-assist",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Successful Earth flyby improves Juice's course to Jupiter – ESA",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/juice/successful-earth-flyby-improves-juice-s-course-to-jupiter",
+        "accessed": "2026-12-26"
+      }
+    ]
+  }
+}

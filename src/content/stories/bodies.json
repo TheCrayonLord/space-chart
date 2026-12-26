@@ -1,0 +1,711 @@
+{
+  "sun": {
+    "paragraphs": [
+      "Four and a half billion years old and still going strong, the Sun shines by squeezing hydrogen into helium in its core, where temperatures top 15 million °C. In the process it turns about 4.26 million tonnes of matter into energy every second. Scientists expect it to last another 5 billion years or so.",
+      "One of its biggest mysteries sits in plain sight. The glowing layer we see is around 5,500 °C, yet the wispy outer atmosphere far above it, the corona, reaches up to 2 million °C. It is like walking away from a bonfire and getting warmer, and nobody has fully explained why.",
+      "The Sun also has a temper. Roughly every 11 years its magnetic poles swap places, and activity swings from calm to violent. In 1859 a huge solar storm sent telegraph systems haywire, set telegraph paper on fire, and painted auroras in skies as far south as Cuba.",
+      "Its ending will be dramatic. When its fuel runs low, the Sun will swell into a red giant big enough to swallow Mercury and Venus, and possibly Earth too, before shrinking down into a white dwarf."
+    ],
+    "facts": [
+      {
+        "label": "Age",
+        "value": "About 4.5 billion years"
+      },
+      {
+        "label": "Surface temperature",
+        "value": "About 5,500 °C"
+      },
+      {
+        "label": "Core temperature",
+        "value": "About 15 million °C"
+      },
+      {
+        "label": "Rotation",
+        "value": "25 Earth days at the equator, 36 at the poles"
+      },
+      {
+        "label": "Share of the solar system’s mass",
+        "value": "99.8%"
+      },
+      {
+        "label": "Trip around the Milky Way",
+        "value": "About 230 million years"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sun: Facts – NASA Science",
+        "url": "https://science.nasa.gov/sun/facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Sun data sheet – NASA/JPL Horizons",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%2710%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27NO%27",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "mercury": {
+    "paragraphs": [
+      "Mercury is a world of brutal swings. In daylight the ground can reach 430 °C, and at night it can plunge to -180 °C, because there is no real atmosphere to hold on to the heat. Yet in deep craters at the poles, where the Sun never shines, there may be water ice.",
+      "The planet has been shrinking. As its inside cooled over billions of years, the whole world contracted and the crust buckled, pushing up cliffs hundreds of kilometres long and more than a kilometre high. Most of what lies beneath is metal: the core takes up about 85 percent of the distance from centre to surface.",
+      "Mercury races around the Sun in 88 Earth days, faster than any other planet, but turns so slowly that one full cycle of day and night lasts 176 Earth days, two of its years. In some places the morning Sun rises, sinks back below the horizon, then rises again."
+    ],
+    "facts": [
+      {
+        "label": "Day length (noon to noon)",
+        "value": "About 176 Earth days"
+      },
+      {
+        "label": "Year length",
+        "value": "About 88 Earth days"
+      },
+      {
+        "label": "Temperature range",
+        "value": "-180 to 430 °C"
+      },
+      {
+        "label": "Known moons",
+        "value": "None"
+      },
+      {
+        "label": "Surface gravity",
+        "value": "3.7 m/s²"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Mercury: Facts – NASA Science",
+        "url": "https://science.nasa.gov/mercury/facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Mercury data sheet – NASA/JPL Horizons",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27199%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27NO%27",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellites – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "venus": {
+    "paragraphs": [
+      "Venus is close to Earth in size and structure, and both may once have had oceans, but one of them went badly wrong. Its thick blanket of carbon dioxide traps heat so well that the ground sits at about 467 °C, hot enough to melt lead. That makes it hotter than Mercury, which is much nearer the Sun.",
+      "Standing there would feel like being 930 metres underwater, beneath clouds of sulfuric acid. The Soviet Union managed to land ten probes, and the toughest lasted just two hours. Their photos show a dim, barren, rocky landscape under what was probably a sulfur-yellow sky.",
+      "Radar maps from NASA's Magellan spacecraft revealed thousands of volcanoes and one mountain 11 kilometres high, taller than Everest. Some volcanoes are flat-topped domes that look like pancakes.",
+      "Venus also spins backwards, so the Sun rises in the west. It turns so lazily that one spin takes 243 Earth days, longer than the 225 it needs to circle the Sun."
+    ],
+    "facts": [
+      {
+        "label": "Day length (noon to noon)",
+        "value": "About 117 Earth days"
+      },
+      {
+        "label": "Year length",
+        "value": "About 225 Earth days"
+      },
+      {
+        "label": "Surface temperature",
+        "value": "About 467 °C"
+      },
+      {
+        "label": "Air pressure",
+        "value": "About 93 times Earth’s"
+      },
+      {
+        "label": "Known moons",
+        "value": "None"
+      },
+      {
+        "label": "Surface gravity",
+        "value": "8.87 m/s²"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Venus: Facts – NASA Science",
+        "url": "https://science.nasa.gov/venus/venus-facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Venus data sheet – NASA/JPL Horizons",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27299%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27NO%27",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellites – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "earth": {
+    "paragraphs": [
+      "Earth is the only place we know of with living things on it, and the only planet with liquid water on its surface. The oceans cover about 71 percent of the globe and gave life a place to begin around 3.8 billion years ago.",
+      "Much of the best scenery is hidden under that water. Almost all of Earth's volcanoes are down there, and so is its longest mountain range, four times longer than the Andes, Rockies and Himalayas combined. Above the waves, the ground we stand on rides on huge plates; North America drifts west about as fast as your fingernails grow.",
+      "Deep below, a core of iron and nickel reaches about 5,400 °C. Its molten part helps create the magnetic field that steers compass needles and lights up the auroras. Every so often, about once in 300,000 years on average, that field flips, and compasses would then point south."
+    ],
+    "facts": [
+      {
+        "label": "Day length",
+        "value": "24 hours"
+      },
+      {
+        "label": "Year length",
+        "value": "365.25 days"
+      },
+      {
+        "label": "Average temperature",
+        "value": "About 14 °C"
+      },
+      {
+        "label": "Known moons",
+        "value": "1"
+      },
+      {
+        "label": "Tilt",
+        "value": "23.4°"
+      },
+      {
+        "label": "Air",
+        "value": "78% nitrogen, 21% oxygen"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Earth: Facts – NASA Science",
+        "url": "https://science.nasa.gov/earth/facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Earth data sheet – NASA/JPL Horizons",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27399%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27NO%27",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "moon": {
+    "paragraphs": [
+      "The Moon was probably born in a catastrophe. About 4.5 billion years ago something, perhaps a world the size of Mars, crashed into the young Earth and threw molten and vaporised rock into space. That debris gathered into the Moon, which began life covered in a deep ocean of magma. One computer simulation suggests it could have come together in a matter of hours.",
+      "The clues came home with the Apollo astronauts, who brought back 382 kilograms of rock and soil. The samples matched Earth's rocks too closely to be a coincidence. The Moon is still the only world beyond Earth that people have visited.",
+      "The dark patches you can see from your garden are giant impact scars that filled with lava. The same side always faces us, so nobody saw the far side until a Soviet spacecraft flew past in 1959. Ice lies in polar craters that never see sunlight, and the Moon creeps a few centimetres farther away each year."
+    ],
+    "facts": [
+      {
+        "label": "Time to orbit Earth",
+        "value": "About 27 days"
+      },
+      {
+        "label": "Day length (noon to noon)",
+        "value": "29.5 Earth days"
+      },
+      {
+        "label": "Average distance from Earth",
+        "value": "384,400 km"
+      },
+      {
+        "label": "Gravity",
+        "value": "About one-sixth of Earth’s"
+      },
+      {
+        "label": "Temperature range",
+        "value": "-173 to 127 °C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Moon: Facts – NASA Science",
+        "url": "https://science.nasa.gov/moon/facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "How the Moon Formed – NASA Science",
+        "url": "https://science.nasa.gov/moon/formation/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Moon data sheet – NASA/JPL Horizons",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27301%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27NO%27",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "mars": {
+    "paragraphs": [
+      "Mars is home to the largest volcano in the solar system. Olympus Mons rises about two and a half times as high as Mount Everest stands above the sea, on a base as big as the state of Arizona. Not far behind for drama is Valles Marineris, a canyon system long enough to stretch from California to New York.",
+      "This cold desert was once a much wetter place. Dried-up river valleys, deltas and lakebeds are still there to see, and huge floods may have swept across the land 3.5 billion years ago. Today the air is too thin for liquid water to last, but there is ice under the ground near the poles.",
+      "The red colour is rust: iron in the rocks and dust has oxidised. At the equator at noon it could feel like spring at your feet, 24 °C, and like winter at your head, 0 °C. So far the only explorers to roam its surface are robots."
+    ],
+    "facts": [
+      {
+        "label": "Day length",
+        "value": "24 h 37 min to spin once"
+      },
+      {
+        "label": "Year length",
+        "value": "687 Earth days"
+      },
+      {
+        "label": "Average temperature",
+        "value": "About -63 °C"
+      },
+      {
+        "label": "Known moons",
+        "value": "2"
+      },
+      {
+        "label": "Surface gravity",
+        "value": "3.71 m/s²"
+      },
+      {
+        "label": "Valles Marineris",
+        "value": "3,870 km long, up to 9.3 km deep"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Mars: Facts – NASA Science",
+        "url": "https://science.nasa.gov/mars/facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Olympus Mons – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympus_Mons",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Mars data sheet – NASA/JPL Horizons",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27499%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27NO%27",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Discovery Circumstances – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "jupiter": {
+    "paragraphs": [
+      "Jupiter's most famous feature is a storm. The Great Red Spot is a swirling oval bigger than our whole planet, and people have been watching it for more than 300 years. NASA's Juno spacecraft found that it plunges as much as 500 kilometres below the cloud tops.",
+      "There is nowhere to stand here. Beneath the striped clouds of ammonia and water, hydrogen is squeezed into the largest ocean in the solar system, made of liquid hydrogen instead of water. Even the core seems to be fuzzy, partly dissolved into what surrounds it. Around each pole, giant cyclones sit in neat geometric rings.",
+      "Jupiter holds more than twice as much material as all the other planets combined, yet it spins faster than any of them, in just under ten hours. It has thin dusty rings, which came as a surprise in 1979, and a family of 115 known moons. Galileo spotted the four biggest in 1610."
+    ],
+    "facts": [
+      {
+        "label": "Day length",
+        "value": "9 h 56 min"
+      },
+      {
+        "label": "Year length",
+        "value": "11.9 Earth years"
+      },
+      {
+        "label": "Temperature (where pressure matches Earth’s surface)",
+        "value": "About -108 °C"
+      },
+      {
+        "label": "Known moons",
+        "value": "115"
+      },
+      {
+        "label": "Strongest winds",
+        "value": "Up to 539 km/h"
+      },
+      {
+        "label": "Magnetic field",
+        "value": "16 to 54 times as strong as Earth’s"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Jupiter: Facts – NASA Science",
+        "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Jupiter data sheet – NASA/JPL Horizons",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27599%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27NO%27",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Discovery Circumstances – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "saturn": {
+    "paragraphs": [
+      "Saturn's rings are astonishingly wide and astonishingly thin. They reach up to 282,000 kilometres from the planet, yet the main ones are typically only about 10 metres thick. They are made of billions of pieces of ice and rock, from dust-sized grains to chunks as big as a house, probably the wreckage of comets, asteroids or moons torn apart by Saturn's gravity.",
+      "At the north pole the clouds do something very odd: they form a six-sided shape about 30,000 kilometres across, with a huge storm turning in the middle. In 2026 scientists reported a ten-sided partner around the south pole, found in Hubble images.",
+      "Saturn is so light for its size that it would float in a bathtub, if you could find one big enough. It also has more known moons than any other planet, 293 of them, including hazy Titan and Enceladus, which sprays water into space."
+    ],
+    "facts": [
+      {
+        "label": "Day length",
+        "value": "10 h 39 min"
+      },
+      {
+        "label": "Year length",
+        "value": "29.4 Earth years"
+      },
+      {
+        "label": "Temperature (where pressure matches Earth’s surface)",
+        "value": "About -139 °C"
+      },
+      {
+        "label": "Known moons",
+        "value": "293"
+      },
+      {
+        "label": "Winds near the equator",
+        "value": "Up to 1,800 km/h"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Saturn: Facts – NASA Science",
+        "url": "https://science.nasa.gov/saturn/facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Saturn data sheet – NASA/JPL Horizons",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27699%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27NO%27",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Discovery Circumstances – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "uranus": {
+    "paragraphs": [
+      "Uranus has been knocked over. It lies almost on its side and rolls around the Sun like a ball, perhaps because something the size of Earth slammed into it long ago. The result is the wildest seasons in the solar system: for nearly a quarter of each long year, half the planet is left in a dark winter that lasts 21 years.",
+      "It is a cold and windy place, with gusts of up to 900 kilometres per hour and temperatures as low as -224 °C, chillier in spots than Neptune. Methane gas soaks up red light and gives the planet its blue-green colour. Below the clouds lies a hot, dense fluid of water, methane and ammonia.",
+      "William Herschel found it with a telescope in 1781, but took it for a comet or a star. He tried to name it after King George III; that did not catch on. Thirteen faint rings circle it, along with 29 known moons, many named after Shakespeare's characters."
+    ],
+    "facts": [
+      {
+        "label": "Day length",
+        "value": "About 17 hours"
+      },
+      {
+        "label": "Year length",
+        "value": "84 Earth years"
+      },
+      {
+        "label": "Tilt",
+        "value": "97.8°"
+      },
+      {
+        "label": "Discovered",
+        "value": "1781, William Herschel"
+      },
+      {
+        "label": "Known moons",
+        "value": "29"
+      },
+      {
+        "label": "Known rings",
+        "value": "13"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Uranus: Facts – NASA Science",
+        "url": "https://science.nasa.gov/uranus/facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Discovery Circumstances – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "neptune": {
+    "paragraphs": [
+      "Neptune is the windiest world in the solar system. Clouds of frozen methane are whipped along at more than 2,000 kilometres per hour, about five times the speed of Earth's fiercest winds. In 1989 it had a storm big enough to contain our entire planet. That one has since vanished, but new ones have turned up.",
+      "It was found by mathematics. Uranus was drifting off its expected path, so the French mathematician Urbain Le Verrier worked out where an unseen planet must be pulling on it. In 1846 Johann Galle in Berlin pointed a telescope and found it on his first night. Galileo had seen it more than 200 years earlier, but thought it was a star.",
+      "Noon here would look like dim twilight, since sunlight is about 900 times weaker than at Earth. Neptune takes 165 years to go around the Sun, so it has completed only one lap since its discovery. It has 16 known moons and at least five rings, one with strange clumps of dust."
+    ],
+    "facts": [
+      {
+        "label": "Day length",
+        "value": "About 16 hours"
+      },
+      {
+        "label": "Year length",
+        "value": "About 165 Earth years"
+      },
+      {
+        "label": "Discovered",
+        "value": "1846, Johann Galle"
+      },
+      {
+        "label": "Temperature (where pressure matches Earth’s surface)",
+        "value": "About -201 °C"
+      },
+      {
+        "label": "Known moons",
+        "value": "16"
+      },
+      {
+        "label": "Length of a season",
+        "value": "More than 40 years"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Neptune: Facts – NASA Science",
+        "url": "https://science.nasa.gov/neptune/neptune-facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Neptune data sheet – NASA/JPL Horizons",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27899%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27NO%27",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Discovery Circumstances – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "pluto": {
+    "paragraphs": [
+      "Pluto has a heart. When New Horizons flew past in 2015, after a nine-year journey, it photographed a bright heart-shaped plain that turned out to hold a glacier of frozen nitrogen about 1,000 kilometres wide, the largest glacier known in the solar system. In 2026 researchers reported signs that liquid nitrogen has recently seeped up through its cracks.",
+      "Around it stand mountains 2 to 3 kilometres high, made of water ice, which is as hard as rock in this cold. When Pluto drifts away from the Sun, most of its thin air may freeze and fall as snow.",
+      "A schoolgirl from Oxford, Venetia Burney, suggested the name over breakfast in 1930. Pluto counted as the ninth planet until 2006, when it was moved to a new group, the dwarf planets. It has five known moons. The biggest, Charon, always hangs above the same spot on Pluto."
+    ],
+    "facts": [
+      {
+        "label": "Day length",
+        "value": "6.4 Earth days"
+      },
+      {
+        "label": "Year length",
+        "value": "About 248 Earth years"
+      },
+      {
+        "label": "Average temperature",
+        "value": "About -232 °C"
+      },
+      {
+        "label": "Known moons",
+        "value": "5"
+      },
+      {
+        "label": "Discovered",
+        "value": "1930"
+      },
+      {
+        "label": "Visited by",
+        "value": "New Horizons, July 2015"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Pluto: Facts – NASA Science",
+        "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "New Horizons – NASA Science",
+        "url": "https://science.nasa.gov/mission/new-horizons/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "New Horizons Finds Evidence of Recent Liquid on Pluto’s Surface – NASA Science",
+        "url": "https://science.nasa.gov/blogs/science-news/2026/08/05/nasas-new-horizons-finds-evidence-of-recent-liquid-on-plutos-surface/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Planetary Satellite Discovery Circumstances – NASA/JPL Solar System Dynamics",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "ceres": {
+    "paragraphs": [
+      "Ceres greeted its first visitor with gleaming bright spots. NASA's Dawn spacecraft, which arrived in 2015, showed that they are mostly salt, left behind by salty water that seeped up from below. The brightest patch lies in a crater called Occator, and the source was an enormous underground reservoir of brine.",
+      "It is the largest object in the asteroid belt and may be as much as a quarter water. NASA researchers think that billions of years ago its buried ocean could have had the warmth and chemical energy to feed microbes, though there is no evidence that anything ever lived there.",
+      "Scientists call Ceres an embryonic planet: it began to form, but the pull of nearby Jupiter stopped it from finishing. Giuseppe Piazzi discovered it in 1801. The name comes from the Roman goddess of corn, and so does the word cereal."
+    ],
+    "facts": [
+      {
+        "label": "Day length",
+        "value": "About 9 hours"
+      },
+      {
+        "label": "Year length",
+        "value": "4.6 Earth years"
+      },
+      {
+        "label": "Discovered",
+        "value": "1801, Giuseppe Piazzi"
+      },
+      {
+        "label": "Orbited by",
+        "value": "Dawn, from March 2015"
+      },
+      {
+        "label": "Home",
+        "value": "Asteroid belt, between Mars and Jupiter"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ceres: Facts – NASA Science",
+        "url": "https://science.nasa.gov/dwarf-planets/ceres/facts/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Ceres – NASA Science",
+        "url": "https://science.nasa.gov/dwarf-planets/ceres/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Dawn at Ceres – NASA Science",
+        "url": "https://science.nasa.gov/mission/dawn/science/ceres/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Ceres May Have Had Long-Standing Energy to Fuel Habitability – NASA",
+        "url": "https://www.nasa.gov/missions/dawn/nasa-ceres-may-have-had-long-standing-energy-to-fuel-habitability/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "eris": {
+    "paragraphs": [
+      "Eris is the troublemaker that cost Pluto its place among the planets. When astronomers announced a Pluto-sized world far beyond Neptune in 2005, they had to decide what a planet really is. After months of debate, both ended up as dwarf planets. Fittingly, Eris is named after the Greek goddess of discord.",
+      "Before that it went by the nickname Xena, after the television warrior princess, and its little moon was Gabriella, after Xena's sidekick. The moon is now called Dysnomia, after the goddess's daughter, a spirit of lawlessness, and takes about 16 days to go around.",
+      "A year here lasts 557 Earth years, on a stretched path that swings from about 38 to 97 times Earth's distance from the Sun. For much of it, the air freezes and falls to the ground as snow. Closer to the Sun, it thaws again. The next close approach is in 2258."
+    ],
+    "facts": [
+      {
+        "label": "Day length",
+        "value": "25.9 hours"
+      },
+      {
+        "label": "Year length",
+        "value": "557 Earth years"
+      },
+      {
+        "label": "Surface temperature",
+        "value": "About -243 to -217 °C"
+      },
+      {
+        "label": "Known moons",
+        "value": "1 (Dysnomia)"
+      },
+      {
+        "label": "Early nickname",
+        "value": "Xena"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eris – NASA Science",
+        "url": "https://science.nasa.gov/dwarf-planets/eris/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Eris data sheet – NASA/JPL Horizons",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27136199%3B%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27NO%27",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "haumea": {
+    "paragraphs": [
+      "Haumea is shaped like an American football. It spins so fast, once in under four hours, that it has been pulled out of shape. You could see six sunrises there in a single Earth day.",
+      "It was also the first object in the Kuiper Belt, the ring of icy worlds beyond Neptune, found to have rings of its own. Astronomers discovered them by watching what happened as Haumea passed in front of a star, and announced the find in 2017.",
+      "A big collision billions of years ago may explain both the frantic spin and the two known moons, Hiʻiaka and Namaka. They are named after daughters of Haumea, the Hawaiian goddess of fertility. Before it got that name, one team called it Santa. Underneath a coat of ice, it is thought to be made of rock."
+    ],
+    "facts": [
+      {
+        "label": "Day length",
+        "value": "About 3.9 hours"
+      },
+      {
+        "label": "Year length",
+        "value": "About 285 Earth years"
+      },
+      {
+        "label": "Known moons",
+        "value": "2 (Hiʻiaka and Namaka)"
+      },
+      {
+        "label": "Rings",
+        "value": "Yes, announced in 2017"
+      },
+      {
+        "label": "Early nickname",
+        "value": "Santa"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Haumea – NASA Science",
+        "url": "https://science.nasa.gov/dwarf-planets/haumea/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Haumea data sheet – NASA/JPL Horizons",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27136108%3B%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27NO%27",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "makemake": {
+    "paragraphs": [
+      "Makemake is a reddish-brown world that may be sprinkled with frozen pellets of methane up to a centimetre across. Seen from Earth, only Pluto is brighter among the icy objects of the Kuiper Belt.",
+      "Its discoverers spotted it in March 2005, a few days after Easter, and gave it the code name Easterbunny. The official name honours the god of fertility of the Rapanui people. Along with Eris, it was one of the finds that pushed astronomers to rethink what counts as a planet.",
+      "For years it seemed to be alone. Then Hubble images revealed a small, dark moon, more than 1,300 times fainter and almost lost in the glare, nicknamed MK 2. A day here is close to ours at just under 23 hours, but a year lasts about three centuries."
+    ],
+    "facts": [
+      {
+        "label": "Day length",
+        "value": "About 22.8 hours"
+      },
+      {
+        "label": "Year length",
+        "value": "About 307 Earth years"
+      },
+      {
+        "label": "Discovered",
+        "value": "2005"
+      },
+      {
+        "label": "Known moons",
+        "value": "1 (MK 2)"
+      },
+      {
+        "label": "Early nickname",
+        "value": "Easterbunny"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Makemake – NASA Science",
+        "url": "https://science.nasa.gov/dwarf-planets/makemake/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Makemake data sheet – NASA/JPL Horizons",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27136472%3B%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27NO%27",
+        "accessed": "2026-12-26"
+      }
+    ]
+  }
+}

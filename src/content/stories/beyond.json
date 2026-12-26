@@ -1,0 +1,1288 @@
+{
+  "milky-way": {
+    "name": "Milky Way",
+    "kind": "galaxy",
+    "raDeg": 266.41684,
+    "decDeg": -29.00781,
+    "ly": 26996,
+    "distanceNote": "This is the distance from Earth to the galactic centre, marked by the black hole Sagittarius A*. We live inside the galaxy itself.",
+    "paragraphs": [
+      "This is home. The Milky Way is a spiral galaxy with a thick bar of stars across its middle, and it holds somewhere between 100 and 400 billion stars. Because we sit inside its flat disk, we see it edge-on, as a pale band of light stretched right across the night sky.",
+      "Earth is roughly halfway out from the centre, along one of the spiral arms. The whole Solar System is moving too: one lap around the galaxy takes about 240 million years.",
+      "This marker sits on the galaxy's centre, where a black hole called Sagittarius A* weighs about four million times as much as the Sun. In 2022 astronomers released the first picture of the glowing gas around it. From Earth, it looks as small as a doughnut lying on the Moon."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Barred spiral galaxy"
+      },
+      {
+        "label": "Size across",
+        "value": "About 87,400 light-years for the bright part of the disk"
+      },
+      {
+        "label": "Number of stars",
+        "value": "100 to 400 billion"
+      },
+      {
+        "label": "Mass",
+        "value": "About 1.15 trillion Suns"
+      },
+      {
+        "label": "Central black hole",
+        "value": "Sagittarius A*, about 4.3 million Suns"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Galaxies (NASA)",
+        "url": "https://science.nasa.gov/universe/galaxies/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Astronomers reveal first image of the black hole at the heart of our galaxy (ESO)",
+        "url": "https://www.eso.org/public/news/eso2208-eht-mw/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "The Milky Way Galaxy (NASA)",
+        "url": "https://science.nasa.gov/resource/the-milky-way-galaxy/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Milky Way (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Milky_Way",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Sagittarius A* (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Sagittarius_A*",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "lmc": {
+    "name": "Large Magellanic Cloud",
+    "kind": "galaxy",
+    "raDeg": 80.89167,
+    "decDeg": -69.75667,
+    "ly": 163000,
+    "paragraphs": [
+      "From dark places in the Southern Hemisphere, this galaxy looks like a torn-off scrap of cloud that never drifts away. It is a satellite of the Milky Way, and in our sky it stretches about 20 times the width of the Moon.",
+      "For its size, it is a very busy place. It contains the Tarantula Nebula, the most active star-making region in our whole local family of galaxies. The Milky Way's gravity tugs on its gas clouds, which helps them collapse into new stars.",
+      "It probably began as a small spiral galaxy, then lost its neat arms to the pull of its neighbours. Astronomers predict that it will merge with the Milky Way in about 2.4 billion years."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Barred, irregular-looking spiral"
+      },
+      {
+        "label": "Size across",
+        "value": "About 32,200 light-years"
+      },
+      {
+        "label": "Number of stars",
+        "value": "About 20 billion"
+      },
+      {
+        "label": "Mass",
+        "value": "About 138 billion Suns, including dark matter"
+      },
+      {
+        "label": "Constellation",
+        "value": "Dorado and Mensa"
+      }
+    ],
+    "sources": [
+      {
+        "title": "LHA 120-N11 in the Large Magellanic Cloud (ESA/Hubble)",
+        "url": "https://esahubble.org/images/heic1301a/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Large Magellanic Cloud (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Large_Magellanic_Cloud",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "smc": {
+    "name": "Small Magellanic Cloud",
+    "kind": "galaxy",
+    "raDeg": 13.18667,
+    "decDeg": -72.82861,
+    "ly": 203700,
+    "paragraphs": [
+      "The smaller of the two Magellanic Clouds is a dwarf galaxy orbiting the Milky Way. Without a telescope it is a faint, hazy patch in the southern sky, and it is one of the most distant things a person can see with their own eyes.",
+      "It helped people measure the universe. Studying photographs of this galaxy, Henrietta Swan Leavitt found that certain pulsing stars follow a rule: the time a star takes to pulse is tied to how bright it really is. Her result, published in 1908, gave astronomers a way to work out how far away such stars are.",
+      "A bridge of gas links it to the Large Magellanic Cloud, a sign that the two have been pulling on each other. One of its liveliest spots is NGC 346, a star cluster whose fierce light is carving the gas around it into ragged ridges."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Dwarf irregular galaxy"
+      },
+      {
+        "label": "Size across",
+        "value": "About 18,900 light-years"
+      },
+      {
+        "label": "Mass",
+        "value": "About 7 billion Suns"
+      },
+      {
+        "label": "Constellation",
+        "value": "Tucana and Hydrus"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Young stars sculpt gas with powerful outflows (ESA/Hubble)",
+        "url": "https://esahubble.org/images/heic0514a/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Small Magellanic Cloud (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Small_Magellanic_Cloud",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Cepheid variable (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Cepheid_variable",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "m31": {
+    "name": "Andromeda Galaxy (M31)",
+    "kind": "galaxy",
+    "raDeg": 10.68458,
+    "decDeg": 41.26917,
+    "ly": 2500000,
+    "paragraphs": [
+      "Andromeda is the nearest large galaxy to our own, and you can see it without a telescope from a dark spot. It covers a patch of sky about six times as wide as the full Moon.",
+      "Hubble spent more than ten years photographing it piece by piece. The finished portrait joins over 600 overlapping snapshots and picks out 200 million separate stars, which is still only a fraction of what is there.",
+      "We learn a lot about the Milky Way by looking at Andromeda. Studying our own galaxy from the inside is like trying to map New York City from the middle of Central Park, while Andromeda lets us see a big spiral from the outside.",
+      "The two galaxies may one day meet. Astronomers give them about a 50 percent chance of colliding within the next 10 billion years."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Barred spiral galaxy"
+      },
+      {
+        "label": "Size across",
+        "value": "About 152,000 light-years"
+      },
+      {
+        "label": "Number of stars",
+        "value": "About 1 trillion"
+      },
+      {
+        "label": "Mass",
+        "value": "About 1.5 trillion Suns, though estimates vary"
+      },
+      {
+        "label": "Constellation",
+        "value": "Andromeda"
+      },
+      {
+        "label": "First recorded",
+        "value": "Around the year 964, by Abd al-Rahman al-Sufi"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble Messier Catalog: Messier 31 (NASA)",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Andromeda Galaxy (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Andromeda_Galaxy",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "m33": {
+    "name": "Triangulum Galaxy (M33)",
+    "kind": "galaxy",
+    "raDeg": 23.45842,
+    "decDeg": 30.66019,
+    "ly": 2878000,
+    "distanceNote": "Measurements differ slightly: NASA pages give figures between about 2.7 and 3 million light-years.",
+    "paragraphs": [
+      "Triangulum is the third-largest galaxy in our local group, after Andromeda and the Milky Way. Under very dark, clear skies, sharp-eyed people can just make it out with no telescope at all.",
+      "It makes new stars at a furious pace, about ten times faster than the average in Andromeda. Its brightest birthplace, a glowing cloud called NGC 604, shows up as a blue patch in Hubble's giant mosaic of the galaxy. That picture separates 25 million individual stars.",
+      "Something seems to be missing in the middle. The Milky Way and Andromeda each have a giant black hole at their centre, but Triangulum does not appear to have one."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Spiral galaxy"
+      },
+      {
+        "label": "Size across",
+        "value": "About 61,000 light-years"
+      },
+      {
+        "label": "Number of stars",
+        "value": "30 to 40 billion"
+      },
+      {
+        "label": "Mass",
+        "value": "About 50 billion Suns"
+      },
+      {
+        "label": "Constellation",
+        "value": "Triangulum"
+      },
+      {
+        "label": "Catalogued",
+        "value": "1764, by Charles Messier"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble Messier Catalog: Messier 33 (NASA)",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-33/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "NGC 604 (NIRCam image) (NASA)",
+        "url": "https://science.nasa.gov/asset/webb/ngc-604-nircam-image/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Triangulum Galaxy (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Triangulum_Galaxy",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "m51": {
+    "name": "Whirlpool Galaxy (M51)",
+    "kind": "galaxy",
+    "raDeg": 202.46958,
+    "decDeg": 47.19528,
+    "ly": 31000000,
+    "distanceNote": "Published measurements range from about 23 to 31 million light-years.",
+    "paragraphs": [
+      "The Whirlpool is the classic picture of a spiral galaxy, with two sweeping arms seen almost perfectly face-on. The arms are long lanes of gas, dust and stars, and they work like factories, squeezing hydrogen gas until clusters of new stars light up.",
+      "A small yellowish galaxy, NGC 5195, sits at the tip of one arm. It has been gliding past for hundreds of millions of years, and its gravity may be the reason the arms stand out so clearly.",
+      "This was the first galaxy ever seen to have a spiral shape. William Parsons, the Earl of Rosse, spotted the pattern with his huge telescope in Ireland and sketched it in 1845."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Spiral galaxy"
+      },
+      {
+        "label": "Size across",
+        "value": "About 76,900 light-years"
+      },
+      {
+        "label": "Mass",
+        "value": "About 160 billion Suns"
+      },
+      {
+        "label": "Constellation",
+        "value": "Canes Venatici"
+      },
+      {
+        "label": "Discovered",
+        "value": "1773, by Charles Messier"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble Messier Catalog: Messier 51 (NASA)",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-51/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Whirlpool Galaxy (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Whirlpool_Galaxy",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "m81": {
+    "name": "Bode's Galaxy (M81)",
+    "kind": "galaxy",
+    "raDeg": 148.88822,
+    "decDeg": 69.06529,
+    "ly": 11990000,
+    "paragraphs": [
+      "M81 is one of the brightest galaxies in the night sky. A pair of binoculars will show it as a faint smudge, sharing the view with its neighbour, the Cigar Galaxy.",
+      "Its arms wind all the way in to the centre. They are full of hot blue stars that formed within the last few million years, mixed with others from a burst of star birth that began about 600 million years ago.",
+      "The middle is a different world, packed with much older, redder stars. Hidden there is a black hole as heavy as 70 million Suns, about 15 times the mass of the one at the centre of the Milky Way."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Spiral galaxy"
+      },
+      {
+        "label": "Size across",
+        "value": "About 96,000 light-years"
+      },
+      {
+        "label": "Central black hole",
+        "value": "About 70 million Suns"
+      },
+      {
+        "label": "Constellation",
+        "value": "Ursa Major"
+      },
+      {
+        "label": "Discovered",
+        "value": "1774, by Johann Elert Bode"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble Messier Catalog: Messier 81 (NASA)",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-81/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Messier 81 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Messier_81",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "m82": {
+    "name": "Cigar Galaxy (M82)",
+    "kind": "galaxy",
+    "raDeg": 148.9705,
+    "decDeg": 69.67948,
+    "ly": 12000000,
+    "paragraphs": [
+      "The Cigar Galaxy is in the middle of a baby boom. Around its centre, new stars are appearing ten times faster than in the whole of the Milky Way. The likely cause is its neighbour M81, whose gravity has stirred things up.",
+      "All those young stars blow a powerful wind that pushes gas and dust out of the galaxy in great plumes. The rush cannot last, though. Star birth is using up the gas it needs, and it should calm down in a few tens of millions of years.",
+      "We see this galaxy almost edge-on, through a tangle of dusty threads. For a long time it was thought to have no regular shape, until infrared pictures in 2005 revealed two hidden spiral arms."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Starburst galaxy, seen nearly edge-on"
+      },
+      {
+        "label": "Size across",
+        "value": "About 40,800 light-years"
+      },
+      {
+        "label": "Constellation",
+        "value": "Ursa Major"
+      },
+      {
+        "label": "Discovered",
+        "value": "1774, by Johann Elert Bode"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble Messier Catalog: Messier 82 (NASA)",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-82/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Messier 82 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Messier_82",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "m87": {
+    "name": "M87 (Virgo A)",
+    "kind": "galaxy",
+    "raDeg": 187.70593,
+    "decDeg": 12.39112,
+    "ly": 53500000,
+    "distanceNote": "Published figures range from about 53 to 55 million light-years.",
+    "paragraphs": [
+      "M87 is a giant. It holds several trillion stars, compared with a few hundred billion in the Milky Way, and it is the dominant member of the Virgo Cluster, a crowd of about 2,000 galaxies.",
+      "It has no spiral arms and no dark dust lanes. Instead it is a smooth, glowing ball of stars, surrounded by roughly 15,000 tight star clusters. Our galaxy has only about 150 of those. M87 may have pulled many of its own from smaller galaxies nearby.",
+      "A narrow blue jet shoots from its centre like a searchlight. It is a stream of particles travelling at almost the speed of light, powered by the enormous black hole in the galaxy's heart."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Giant elliptical galaxy"
+      },
+      {
+        "label": "Size across",
+        "value": "About 132,000 light-years at its widest"
+      },
+      {
+        "label": "Number of stars",
+        "value": "Several trillion"
+      },
+      {
+        "label": "Constellation",
+        "value": "Virgo"
+      },
+      {
+        "label": "Discovered",
+        "value": "1781, by Charles Messier"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble Messier Catalog: Messier 87 (NASA)",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Messier 87 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Messier_87",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "m101": {
+    "name": "Pinwheel Galaxy (M101)",
+    "kind": "galaxy",
+    "raDeg": 210.80227,
+    "decDeg": 54.34895,
+    "ly": 21600000,
+    "distanceNote": "This is a more precise measurement than NASA's rounded figure of 25 million light-years.",
+    "paragraphs": [
+      "The Pinwheel is a huge spiral that we happen to see from directly above, so its whole pattern is on show. It contains at least a trillion stars, spread over a disk that NASA describes as nearly twice as wide as the Milky Way.",
+      "Its arms are dotted with large glowing clouds where stars are being born, and bright clusters of hot blue newborns trace out their curves. One famous Hubble portrait was stitched together from 51 separate exposures.",
+      "The galaxy is a little lopsided, because its smaller companions tug on it. In May 2023 the skywatcher Kōichi Itagaki discovered an exploding star here, now called SN 2023ixf."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Spiral galaxy, seen face-on"
+      },
+      {
+        "label": "Size across",
+        "value": "About 170,000 light-years (some measurements give more)"
+      },
+      {
+        "label": "Number of stars",
+        "value": "At least 1 trillion"
+      },
+      {
+        "label": "Constellation",
+        "value": "Ursa Major"
+      },
+      {
+        "label": "Discovered",
+        "value": "1781, by Pierre Méchain"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble Messier Catalog: Messier 101 (NASA)",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-101/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Pinwheel Galaxy (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pinwheel_Galaxy",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "m104": {
+    "name": "Sombrero Galaxy (M104)",
+    "kind": "galaxy",
+    "raDeg": 189.99763,
+    "decDeg": -11.62309,
+    "ly": 31100000,
+    "distanceNote": "NASA gives a slightly smaller figure of 28 million light-years.",
+    "paragraphs": [
+      "It is easy to see how this galaxy got its name. We view it almost from the side, so its bright, bulging centre looks like the crown of a hat and its dark ring of dust looks like the brim.",
+      "That dusty brim is where the galaxy's new stars form. Around the crown swarm nearly 2,000 tight balls of old stars, about ten times as many as the Milky Way has. They are between 10 and 13 billion years old.",
+      "Stars near the very centre race around so quickly that something extremely heavy must be holding on to them. In the 1990s astronomers worked out that it is a black hole weighing about a billion Suns."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Nearly edge-on galaxy, part spiral and part elliptical in character"
+      },
+      {
+        "label": "Size across",
+        "value": "Roughly 95,000 to 105,000 light-years"
+      },
+      {
+        "label": "Mass",
+        "value": "About 800 billion Suns"
+      },
+      {
+        "label": "Central black hole",
+        "value": "About 1 billion Suns"
+      },
+      {
+        "label": "Constellation",
+        "value": "Virgo"
+      },
+      {
+        "label": "Discovered",
+        "value": "1781, by Pierre Méchain"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble Messier Catalog: Messier 104 (NASA)",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-104/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Sombrero Galaxy (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Sombrero_Galaxy",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "r136a1": {
+    "name": "R136a1",
+    "kind": "extragalactic",
+    "parentId": "lmc",
+    "raDeg": 84.67663,
+    "decDeg": -69.10081,
+    "ly": 163000,
+    "distanceNote": "This is the measured distance to the Large Magellanic Cloud as a whole.",
+    "paragraphs": [
+      "This is the most massive star anyone has found. It shines from a crowded cluster at the heart of the Tarantula Nebula, and if it took the Sun's place it would outshine the Sun by as much as the Sun outshines the full Moon.",
+      "Nobody is certain exactly how heavy it is. A 2010 study said about 265 Suns. A sharper image in 2022 separated the star's light from its close neighbours and suggested only 170 to 230. Other estimates go as high as 291. Every one of them still makes it the record holder.",
+      "Stars like this live fast. R136a1 is only about a million years old, yet it is already middle-aged, and its fierce winds may have blown away a fifth of the material it was born with."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Extremely hot, massive star"
+      },
+      {
+        "label": "Mass",
+        "value": "Estimates run from about 170 to 291 Suns"
+      },
+      {
+        "label": "Surface temperature",
+        "value": "About 46,000 kelvin"
+      },
+      {
+        "label": "Age",
+        "value": "About 1 million years"
+      },
+      {
+        "label": "Constellation",
+        "value": "Dorado"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Stars Just Got Bigger (ESO)",
+        "url": "https://www.eso.org/public/news/eso1030/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Sharpest Image Ever of Universe’s Most Massive Known Star (NOIRLab)",
+        "url": "https://noirlab.edu/public/news/noirlab2220/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "R136a1 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/R136a1",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Large Magellanic Cloud (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Large_Magellanic_Cloud",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "woh-g64": {
+    "name": "WOH G64",
+    "kind": "extragalactic",
+    "parentId": "lmc",
+    "raDeg": 73.79386,
+    "decDeg": -68.34167,
+    "ly": 163000,
+    "distanceNote": "This is the measured distance to the Large Magellanic Cloud as a whole.",
+    "paragraphs": [
+      "Astronomers call this one the behemoth star. It is one of the largest stars known, somewhere around 1,500 to 2,000 times as wide as the Sun. Put it in the middle of our Solar System and it would swallow the orbit of Jupiter.",
+      "In 2024 it became the first star outside the Milky Way to have a close-up picture taken. The image, made by linking telescopes in Chile, showed an egg-shaped cocoon of dust wrapped tightly around the star.",
+      "The star is near the end of its life and is throwing off its outer layers. It has faded over the past decade, and scientists are still debating why. One idea is that a smaller, hotter companion star is stirring up its outer layers as it passes close by."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Red supergiant with a smaller companion"
+      },
+      {
+        "label": "Size",
+        "value": "Roughly 1,540 times as wide as the Sun; ESO gives about 2,000"
+      },
+      {
+        "label": "Mass",
+        "value": "About 20 Suns"
+      },
+      {
+        "label": "Brightness",
+        "value": "About 282,000 times the Sun"
+      },
+      {
+        "label": "Constellation",
+        "value": "Dorado"
+      },
+      {
+        "label": "Discovered",
+        "value": "1970s, by Westerlund, Olander and Hedin"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Astronomers take the first close-up picture of a star outside our galaxy (ESO)",
+        "url": "https://www.eso.org/public/news/eso2417/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "WOH G64 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/WOH_G64",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Large Magellanic Cloud (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Large_Magellanic_Cloud",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "s-doradus": {
+    "name": "S Doradus",
+    "kind": "extragalactic",
+    "parentId": "lmc",
+    "raDeg": 79.55982,
+    "decDeg": -69.25032,
+    "ly": 163000,
+    "distanceNote": "This is the measured distance to the Large Magellanic Cloud as a whole.",
+    "paragraphs": [
+      "S Doradus is one of the most luminous stars known, pouring out around a million times as much light as the Sun. Even so, it is too far away to see without a telescope or binoculars.",
+      "It cannot keep still. Its brightness wobbles a little over months, swings further over several years, and every few decades drops sharply. A whole class of restless giant stars is named after it.",
+      "For years nobody knew what it was. In the 1940s its changes were blamed on a second star passing in front, and later some thought it might be a star still forming. By the 1980s astronomers had settled on the answer: an ageing, extremely massive star."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Luminous blue variable star"
+      },
+      {
+        "label": "Mass",
+        "value": "About 24 Suns"
+      },
+      {
+        "label": "Brightness",
+        "value": "Varies above and below 1 million Suns"
+      },
+      {
+        "label": "Constellation",
+        "value": "Dorado"
+      },
+      {
+        "label": "Noticed as unusual",
+        "value": "1897"
+      }
+    ],
+    "sources": [
+      {
+        "title": "S Doradus (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/S_Doradus",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Large Magellanic Cloud (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Large_Magellanic_Cloud",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "sn-1987a": {
+    "name": "Supernova 1987A",
+    "kind": "extragalactic",
+    "parentId": "lmc",
+    "raDeg": 83.86679,
+    "decDeg": -69.26994,
+    "ly": 163000,
+    "distanceNote": "This is the distance to its home galaxy; estimates for the supernova itself are about 168,000 light-years.",
+    "paragraphs": [
+      "On 23 February 1987, light from an exploding star reached Earth. It was the closest supernova seen since the telescope was invented, and it has been studied more thoroughly than any other.",
+      "A few hours before the flash, detectors in three places caught a tiny burst of ghostly particles called neutrinos. Only about two dozen were recorded, but it was the first time anyone had caught them coming from a supernova.",
+      "Hubble pictures show a glowing ring around the site, with two fainter rings beyond it. The star shed that material about 20,000 years before it blew up. In 2001 the blast wave slammed into the inner ring and made it blaze.",
+      "The core may have survived. In 2024 the James Webb Space Telescope found signs in the glowing gas that point to a neutron star hidden in the wreckage."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Supernova remnant (Type II, a collapsing massive star)"
+      },
+      {
+        "label": "Star that exploded",
+        "value": "Sanduleak -69 202, a blue supergiant"
+      },
+      {
+        "label": "Peak brightness",
+        "value": "About magnitude 3, in May 1987"
+      },
+      {
+        "label": "Constellation",
+        "value": "Dorado"
+      },
+      {
+        "label": "Seen from Earth",
+        "value": "23 February 1987"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cosmic blast from the past (ESA/Hubble)",
+        "url": "https://esahubble.org/news/heic1704/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "SN 1987A (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/SN_1987A",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Large Magellanic Cloud (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Large_Magellanic_Cloud",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "m31-star": {
+    "name": "M31*, Andromeda's central black hole",
+    "kind": "extragalactic",
+    "parentId": "m31",
+    "raDeg": 10.68458,
+    "decDeg": 41.26917,
+    "ly": 2500000,
+    "distanceNote": "Placed at the centre of the Andromeda Galaxy, using the distance to the galaxy as a whole.",
+    "paragraphs": [
+      "At the exact middle of the Andromeda Galaxy sits a black hole weighing about 140 million Suns. That makes it far heavier than the one at the centre of the Milky Way.",
+      "It has surprising company. More than 400 hot blue stars whirl around it in a flat disk only one light-year wide, moving at about 1,000 kilometres every second. The quickest take just 100 years to go around once.",
+      "The stars should not be there at all. A black hole's pull ought to tear gas clouds apart before they can make stars, yet these formed only about 200 million years ago. The team that studied them in 2005 called it an enigma."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Supermassive black hole"
+      },
+      {
+        "label": "Mass",
+        "value": "About 140 million Suns"
+      },
+      {
+        "label": "Constellation",
+        "value": "Andromeda"
+      },
+      {
+        "label": "First strong evidence",
+        "value": "1988"
+      },
+      {
+        "label": "Nearby stars",
+        "value": "Over 400, in a disk 1 light-year across"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble finds mysterious disk of blue stars around a black hole (ESA/Hubble)",
+        "url": "https://esahubble.org/news/heic0512/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Andromeda Galaxy (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Andromeda_Galaxy",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Astronomers reveal first image of the black hole at the heart of our galaxy (ESO)",
+        "url": "https://www.eso.org/public/news/eso2208-eht-mw/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Hubble Messier Catalog: Messier 31 (NASA)",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "m31-v1": {
+    "name": "Hubble's star V1 in Andromeda",
+    "kind": "extragalactic",
+    "parentId": "m31",
+    "raDeg": 10.36246,
+    "decDeg": 41.16833,
+    "ly": 2500000,
+    "paragraphs": [
+      "This one star made the universe much bigger. In the early 1900s most astronomers thought the Milky Way was everything there was, and that faint spirals like Andromeda were just small clouds inside it.",
+      "In October 1923 Edwin Hubble photographed Andromeda and marked a speck as an exploding star. Comparing older photographs, he saw it brighten and fade in a steady rhythm. He crossed out his note and wrote \"VAR!\" for variable star.",
+      "Stars that pulse this way reveal their true brightness, so Hubble could work out how far away it was. His answer, about a million light-years, was too small, but it still put Andromeda well outside our galaxy. Harlow Shapley, who had argued otherwise, called Hubble's news \"the letter that destroyed my universe\"."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Cepheid variable, a star that pulses regularly"
+      },
+      {
+        "label": "Pulse",
+        "value": "Once every 31.4 days"
+      },
+      {
+        "label": "Constellation",
+        "value": "Andromeda"
+      },
+      {
+        "label": "Discovered",
+        "value": "October 1923, by Edwin Hubble"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble Views the Star that Changed the Universe (NASA)",
+        "url": "https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "M31 Cepheid Variable Star V1 (NASA)",
+        "url": "https://science.nasa.gov/asset/hubble/m31-cepheid-variable-star-v1/",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "ngc-604": {
+    "name": "NGC 604",
+    "kind": "extragalactic",
+    "parentId": "m33",
+    "raDeg": 23.63833,
+    "decDeg": 30.785,
+    "ly": 2878000,
+    "distanceNote": "This is the distance to its home galaxy; NASA gives about 2.73 million light-years for NGC 604.",
+    "paragraphs": [
+      "NGC 604 is a glowing cloud where stars are born, and it is enormous. It stretches around 1,300 to 1,500 light-years, which makes the famous Orion Nebula in our own galaxy look tiny.",
+      "More than 200 brilliant young stars light it up from inside. The biggest are over 120 times as massive as the Sun, with surfaces as hot as 40,000 kelvin. Orion's central group has just four bright stars.",
+      "Winds from those stars have blown huge bubbles in the gas, leaving a hollow near the middle. The Webb telescope's infrared picture shows these hollows in detail, along with orange streaks of carbon-based molecules."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Star-forming nebula"
+      },
+      {
+        "label": "Size across",
+        "value": "About 1,300 to 1,500 light-years"
+      },
+      {
+        "label": "Age of its bright stars",
+        "value": "About 3 million years"
+      },
+      {
+        "label": "Constellation",
+        "value": "Triangulum"
+      },
+      {
+        "label": "Discovered",
+        "value": "1784, by William Herschel"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Firestorm of Star Birth in Galaxy M33 (NASA)",
+        "url": "https://science.nasa.gov/asset/hubble/firestorm-of-star-birth-in-galaxy-m33/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "NGC 604 (NIRCam image) (NASA)",
+        "url": "https://science.nasa.gov/asset/webb/ngc-604-nircam-image/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Hubble Messier Catalog: Messier 33 (NASA)",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-33/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "NGC 604 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/NGC_604",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Triangulum Galaxy (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Triangulum_Galaxy",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "m33-x7": {
+    "name": "M33 X-7",
+    "kind": "extragalactic",
+    "parentId": "m33",
+    "raDeg": 23.39221,
+    "decDeg": 30.53647,
+    "ly": 2878000,
+    "distanceNote": "This is the distance to its home galaxy; the system itself has been measured at about 2.7 million light-years.",
+    "paragraphs": [
+      "Here a black hole and a giant blue star are locked in a tight dance, circling each other every three and a half days. The black hole weighs almost 16 times as much as the Sun, and its partner about 70 times.",
+      "The star gives off a wind of gas, and the black hole drags some of it into a disk that circles around it. The whole system shines brightly in X-rays. The black hole's pull is strong enough to stretch the star slightly out of shape.",
+      "From Earth we see the star pass in front of the black hole on every lap, briefly cutting off the X-rays. Timing those blackouts told astronomers how big the star is. When it was announced in 2007, this was the heaviest black hole known to have come from a collapsed star, a record since beaten."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Black hole with a companion star"
+      },
+      {
+        "label": "Mass of black hole",
+        "value": "About 15.7 Suns"
+      },
+      {
+        "label": "Mass of companion",
+        "value": "About 70 Suns"
+      },
+      {
+        "label": "Time per orbit",
+        "value": "About 3.45 days"
+      },
+      {
+        "label": "Constellation",
+        "value": "Triangulum"
+      }
+    ],
+    "sources": [
+      {
+        "title": "M33 X-7 (Chandra)",
+        "url": "https://chandra.si.edu/photo/2007/m33x7/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "M33 X-7 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/M33_X-7",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Triangulum Galaxy (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Triangulum_Galaxy",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "m87-star": {
+    "name": "M87* (Pōwehi)",
+    "kind": "extragalactic",
+    "parentId": "m87",
+    "raDeg": 187.70593,
+    "decDeg": 12.39112,
+    "ly": 53500000,
+    "distanceNote": "Placed at the centre of the galaxy M87, using the distance to the galaxy as a whole.",
+    "paragraphs": [
+      "This was the first black hole ever photographed. The picture, released in April 2019, shows a lopsided ring of glowing gas around a dark middle, which is the black hole's shadow. The black hole itself gives off no light to see.",
+      "Taking the picture needed a telescope as big as the Earth. Astronomers got there by linking eight radio observatories, on mountains and volcanoes from Hawaii to Spain and even in Antarctica, so that they worked as one.",
+      "The black hole weighs about 6.5 billion Suns, more than a thousand times as much as the one in the Milky Way. It was given the Hawaiian name Pōwehi, meaning \"the adorned fathomless dark creation\", from an ancient chant."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Supermassive black hole"
+      },
+      {
+        "label": "Mass",
+        "value": "About 6.5 billion Suns"
+      },
+      {
+        "label": "Width of the glowing ring",
+        "value": "About 103 billion kilometres"
+      },
+      {
+        "label": "Constellation",
+        "value": "Virgo"
+      },
+      {
+        "label": "First image released",
+        "value": "10 April 2019"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Astronomers capture first image of a black hole (ESO)",
+        "url": "https://www.eso.org/public/news/eso1907/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Astronomers reveal first image of the black hole at the heart of our galaxy (ESO)",
+        "url": "https://www.eso.org/public/news/eso2208-eht-mw/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Messier 87 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Messier_87",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "m51-uls-1b": {
+    "name": "M51-ULS-1b",
+    "kind": "extragalactic",
+    "parentId": "m51",
+    "raDeg": 202.43046,
+    "decDeg": 47.193,
+    "ly": 31000000,
+    "distanceNote": "This is the distance to its home galaxy, the Whirlpool.",
+    "paragraphs": [
+      "This might be a planet in another galaxy, but nobody knows for sure. No planet outside the Milky Way has ever been confirmed, and M51-ULS-1b is only a candidate.",
+      "The clue was a brief blackout. NASA's Chandra telescope was watching a bright X-ray source in the Whirlpool Galaxy, where a neutron star or black hole feeds on a companion star. The X-rays dipped to nothing, then came back, as if something had crossed in front.",
+      "If it is a planet, it is probably a little smaller than Saturn. The researchers favour that explanation, but a passing cloud of gas could also have blocked the X-rays.",
+      "Checking will take patience. The object's path is so wide that it would not cross in front again for about 70 years."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Possible planet"
+      },
+      {
+        "label": "Size",
+        "value": "Slightly smaller than Saturn, if it is real"
+      },
+      {
+        "label": "Time per orbit",
+        "value": "About 70 years, if it is real"
+      },
+      {
+        "label": "Constellation",
+        "value": "Canes Venatici"
+      },
+      {
+        "label": "Reported",
+        "value": "September 2020; study published October 2021"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Whirlpool Galaxy: possible planet candidate (Chandra)",
+        "url": "https://chandra.si.edu/photo/2021/m51/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "M51-ULS-1 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/M51-ULS-1",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Extragalactic planet (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Extragalactic_planet",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Hubble Messier Catalog: Messier 51 (NASA)",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-51/",
+        "accessed": "2026-12-26"
+      }
+    ],
+    "status": "Unconfirmed candidate"
+  },
+  "3c-273": {
+    "name": "3C 273",
+    "kind": "extragalactic",
+    "raDeg": 187.27792,
+    "decDeg": 2.0525,
+    "ly": 2200000000,
+    "distanceNote": "Because space has been stretching, 3C 273 is about 2.2 billion light-years away today, although its light travelled for only about 2 billion years to reach us (both calculated from its redshift).",
+    "paragraphs": [
+      "Through a small telescope this looks like an ordinary faint star. It is really the blazing centre of a distant galaxy, called a quasar, and it is the brightest quasar in our sky.",
+      "Its power comes from a black hole of nearly 900 million Suns. Gas spirals in, heats up and glows. If 3C 273 were just 30 light-years away, it would look as bright to us as the Sun does.",
+      "It was also the first quasar to be recognised. In 1963 Maarten Schmidt and Bev Oke showed that its light was stretched by an amount that put it billions of light-years away. A jet of material some 200,000 light-years long streams out of it."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Quasar, in a giant elliptical galaxy"
+      },
+      {
+        "label": "Mass of black hole",
+        "value": "About 886 million Suns"
+      },
+      {
+        "label": "Length of its jet",
+        "value": "About 200,000 light-years"
+      },
+      {
+        "label": "Redshift",
+        "value": "0.158"
+      },
+      {
+        "label": "Constellation",
+        "value": "Virgo"
+      },
+      {
+        "label": "Identified as a quasar",
+        "value": "1963"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Best image of bright quasar 3C 273 (ESA/Hubble)",
+        "url": "https://esahubble.org/images/potw1346a/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "3C 273 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/3C_273",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "ton-618": {
+    "name": "TON 618",
+    "kind": "extragalactic",
+    "raDeg": 187.10375,
+    "decDeg": 31.47722,
+    "ly": 18200000000,
+    "distanceNote": "TON 618 is about 18.2 billion light-years away today, but its light travelled for only about 10.8 billion years, because space kept stretching along the way.",
+    "paragraphs": [
+      "TON 618 holds one of the heaviest black holes ever found. One estimate puts it at 66 billion Suns, more than all the stars in the Milky Way put together. A newer study in 2019 lowered that to about 41 billion.",
+      "Hot gas falling towards it shines as brightly as 140 trillion Suns. The glare is so strong that the galaxy around it cannot be seen at all.",
+      "It hid in plain sight for years. A Mexican survey in 1957 listed it as a faint blue star, number 618 in the Tonantzintla catalogue. Radio signals picked up in 1970 gave it away as something much farther off and far more powerful. Around it lies a glowing cloud of hydrogen at least 330,000 light-years wide."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Quasar"
+      },
+      {
+        "label": "Mass of black hole",
+        "value": "Estimated at 40.7 or 66 billion Suns"
+      },
+      {
+        "label": "Brightness",
+        "value": "About 140 trillion Suns"
+      },
+      {
+        "label": "Redshift",
+        "value": "2.219"
+      },
+      {
+        "label": "Constellation",
+        "value": "On the border of Canes Venatici and Coma Berenices"
+      },
+      {
+        "label": "First catalogued",
+        "value": "1957, by Iriarte and Chavira"
+      }
+    ],
+    "sources": [
+      {
+        "title": "TON 618 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/TON_618",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "icarus": {
+    "name": "Icarus (MACS J1149 Lensed Star 1)",
+    "kind": "extragalactic",
+    "raDeg": 177.39829,
+    "decDeg": 22.3965,
+    "ly": 14400000000,
+    "distanceNote": "Icarus is about 14.4 billion light-years away today, but its light travelled for only about 9 billion years, because space kept stretching along the way.",
+    "paragraphs": [
+      "Icarus is a single star seen from more than halfway across the universe. When it was announced in 2018, it was the farthest individual star ever spotted. It has since lost that title.",
+      "Normally it would be far too faint for any telescope. But a massive cluster of galaxies lies in between, and its gravity bends light like a giant magnifying glass, making the star look about 600 times brighter.",
+      "In 2016 a star inside that cluster drifted across the line of sight and boosted the glow to about 2,000 times. That short-lived flare is how it was noticed, and why it was named after the boy in Greek myth who flew too near the Sun."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Blue supergiant star"
+      },
+      {
+        "label": "Surface temperature",
+        "value": "About twice as hot as the Sun"
+      },
+      {
+        "label": "Redshift",
+        "value": "1.49"
+      },
+      {
+        "label": "Constellation",
+        "value": "Leo"
+      },
+      {
+        "label": "Discovery announced",
+        "value": "2018, from Hubble images"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble Uncovers the Farthest Star Ever Seen (NASA)",
+        "url": "https://science.nasa.gov/missions/hubble/hubble-uncovers-the-farthest-star-ever-seen/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "MACS J1149 Lensed Star 1 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/MACS_J1149_Lensed_Star_1",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Earendel (WHL0137-LS) (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/WHL0137-LS",
+        "accessed": "2026-12-26"
+      }
+    ]
+  },
+  "earendel": {
+    "name": "Earendel",
+    "kind": "extragalactic",
+    "raDeg": 24.3468,
+    "decDeg": -8.4645,
+    "ly": 28000000000,
+    "distanceNote": "Earendel is about 28 billion light-years away today, but its light travelled for only about 12.9 billion years, because space kept stretching along the way.",
+    "paragraphs": [
+      "The light we see from Earendel set out when the universe was only about 900 million years old. When Hubble's discovery was announced in 2022, it was hailed as the most distant single star ever seen.",
+      "We can only spot it thanks to a lucky line-up. A huge cluster of galaxies sits in between, and its gravity warps space, brightening the light behind it and smearing the home galaxy into a long red curve known as the Sunrise Arc.",
+      "It may not be one star after all. A 2025 study using Webb telescope data found that it is magnified less than first thought, and that it is more likely to be a whole cluster of stars. The question is still open. The name comes from an Old English word for \"morning star\"."
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "A massive star or a star cluster"
+      },
+      {
+        "label": "Mass",
+        "value": "At least 50 Suns, if it is a single star"
+      },
+      {
+        "label": "Redshift",
+        "value": "6.2"
+      },
+      {
+        "label": "Constellation",
+        "value": "Cetus"
+      },
+      {
+        "label": "Discovery announced",
+        "value": "30 March 2022"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Record Broken: Hubble Spots Farthest Star Ever Seen (NASA)",
+        "url": "https://science.nasa.gov/missions/hubble/record-broken-hubble-spots-farthest-star-ever-seen/",
+        "accessed": "2026-12-26"
+      },
+      {
+        "title": "Earendel (WHL0137-LS) (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/WHL0137-LS",
+        "accessed": "2026-12-26"
+      }
+    ],
+    "status": "Single star or star cluster: still debated"
+  }
+}
