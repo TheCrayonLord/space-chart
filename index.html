@@ -15,15 +15,19 @@
 <nav id="panel" aria-label="Find an object">
   <h1>Space Chart</h1>
   <button id="start-tour" type="button">Take the tour</button>
+  <button id="open-tonight" type="button" class="quiet">Tonight’s sky</button>
   <input id="search" type="search" placeholder="Search everything…" aria-label="Search" autocomplete="off" spellcheck="false">
   <div id="results" hidden></div>
   <div id="groups"></div>
   <details class="group" id="layers"><summary>Show or hide</summary></details>
+  <details class="group" id="sat-types"><summary>Satellites by type</summary></details>
   <button id="about" type="button" class="link">About and credits</button>
 </nav>
-<aside id="info" aria-label="Information" hidden></aside>
+<aside id="info" class="side" aria-label="Information" hidden></aside>
+<aside id="tonight" class="side" aria-label="Tonight’s sky" hidden></aside>
 <div id="ruler" role="status" hidden></div>
 <section id="tour" aria-label="Guided tour" hidden></section>
+<section id="replay" aria-label="Trip replay" hidden></section>
 <p id="notice" role="status" hidden></p>
 <footer id="bottom">
   <div id="scale" role="img" aria-label="Scale bar"></div>

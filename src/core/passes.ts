@@ -35,7 +35,7 @@ export function inSunlight(p: Vec3, sun: Vec3): boolean {
 }
 export const compass = (az: number) => ['north', 'north-east', 'east', 'south-east', 'south', 'south-west', 'west', 'north-west'][Math.round(az / 45) % 8]
 
-export function nextPasses(at: (t: Date) => Vec3 | null, place: Place, from: Date, sunAt?: (t: Date) => Vec3): Passes {
+export function nextPasses(at: (t: Date) => Vec3 | null, place: Place, from: Date, sunAt?: (t: Date) => Vec3, most = MOST, span = SPAN): Passes {
   const look = (ms: number) => { const t = new Date(ms), p = at(t); return p && lookFrom(place, p, t) }
   const edge = (a: number, b: number) => {
     const wasUp = look(a)!.up > LOW
@@ -46,7 +46,7 @@ export function nextPasses(at: (t: Date) => Vec3 | null, place: Place, from: Dat
   if (!first) return { kind: 'nodata' }
   const passes: Pass[] = []
   let began: number | null = first.up > LOW ? +from : null, best = first.up, bestAt = +from, t = +from, wentDown = false
-  while (t < +from + SPAN && passes.length < MOST) {
+  while (t < +from + span && passes.length < most) {
     const next = t + STEP, l = look(next)
     if (!l) break
     if (l.up > LOW && began === null) { began = edge(t, next); best = -90 }

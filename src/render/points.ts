@@ -34,12 +34,15 @@ export class Cloud {
   private geometry = new THREE.BufferGeometry()
   private material: THREE.ShaderMaterial
   private hidden = -1
+  private sizes: number[]
+  /** Which dots are switched off. */
+  private off: Uint8Array | null = null
   private kept: [number, number, number] = [0, 0, 0]
   readonly ids: string[]
   readonly unitKm: number
 
   constructor(ids: string[], unitKm: number, local: Float32Array, colors: string[], sizes: number[], glow = true) {
-    this.ids = ids; this.unitKm = unitKm; this.local = local
+    this.ids = ids; this.unitKm = unitKm; this.local = local; this.sizes = sizes
     const tint = new Float32Array(ids.length * 3), c = new THREE.Color()
     colors.forEach((s, k) => { c.set(s).convertLinearToSRGB().toArray(tint, k * 3) })
     this.geometry.setAttribute('position', new THREE.BufferAttribute(local, 3))
@@ -55,6 +58,15 @@ export class Cloud {
   }
   /** Tell the graphics card that `local` changed. */
   touch() { this.geometry.attributes.position.needsUpdate = true }
+  /** Shows only some of the dots, bigger when there are few of them. */
+  filter(keep: (k: number) => boolean) {
+    const a = this.geometry.attributes.size as THREE.BufferAttribute
+    this.off = Uint8Array.from(this.ids, (_, k) => (keep(k) ? 0 : 1))
+    const left = this.off.reduce((n, x) => n - x, this.ids.length), grow = left < 1200 ? 2.7 : left < 4000 ? 1.4 : 1
+    this.sizes.forEach((s, k) => a.setX(k, this.off![k] ? 0 : s * grow))
+    a.needsUpdate = true
+  }
+  isOff(k: number) { return this.off?.[k] === 1 }
   /** Hides the dot of an object that is drawn properly elsewhere. */
   hide(id: string | null) {
     const k = id === null ? -1 : this.ids.indexOf(id)

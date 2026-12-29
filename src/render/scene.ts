@@ -3,9 +3,12 @@ import type { Registry } from '../catalog/registry'
 import { flight, kmPerPixel, toRender, zoom, type View } from '../core/camera'
 import type { Clock } from '../core/clock'
 import { norm, sub } from '../core/frames'
+import type { SatType } from '../catalog/satellite-groups'
 import type { SpaceObject, Vec3 } from '../core/types'
 import { AU_KM, LY_KM } from '../core/units'
 import { BodyMesh, glowTexture } from './bodies'
+import { CRAFT, craftKm, CraftMesh } from './craft'
+import { JourneyLines } from './journey'
 import { pick, placeLabels, type PickItem } from './labels'
 import { OrbitLine } from './orbits'
 import type { Cloud } from './points'
@@ -37,6 +40,10 @@ export class SpaceScene {
   /** Direction each drawn galaxy faces, so we arrive looking at its disc. */
   facing = new Map<string, Vec3>()
   ruler: { from: string; to: string | null } | null = null
+  /** Kinds of satellite that are switched off. */
+  hiddenTypes = new Set<SatType>()
+  /** A spacecraft whose route is always drawn, even with orbit lines off. */
+  pathId: string | null = null
   /** Screen space covered by panels, so the focus stays centred in what is left. */
   inset = { left: 0, right: 0, bottom: 0 }
 
@@ -48,6 +55,8 @@ export class SpaceScene {
   private light = new THREE.PointLight('#ffffff', 3.4, 0, 0)
   private bodies = new Map<string, BodyMesh>()
   private orbits = new Map<string, OrbitLine>()
+  private crafts = new Map<string, CraftMesh>()
+  private journeys = new Map<string, JourneyLines>()
   private glows = new Map<string, THREE.Sprite>()
   private glowMap = glowTexture()
   private clouds: CloudEntry[] = []
@@ -87,11 +96,14 @@ export class SpaceScene {
   get headingFor() { return this.trip?.toId ?? this.focusId }
   get flying() { return this.trip !== null }
 
-  private minKm(o: SpaceObject | undefined) { return o?.radiusKm ? o.radiusKm * 1.2 : (o?.viewKm ?? 100) * 0.02 }
+  private minKm(o: SpaceObject | undefined) { return o && craftKm(o.id) ? craftKm(o.id) * 0.6 : o?.radiusKm ? o.radiusKm * 1.2 : (o?.viewKm ?? 100) * 0.02 }
+  /** How much farther back to stand on a narrow screen. */
+  get room() { return Math.max(1, 0.8 / this.camera.aspect) }
+  closeKm(id: string) { return craftKm(id) * 2.1 * this.room }
   private framing(o: SpaceObject, t: Date): View {
     const p = o.position(t) ?? this.view.focus
     // On a narrow phone the width is what limits us.
-    const room = Math.max(1, 0.8 / this.camera.aspect)
+    const room = this.room
     const distanceKm = Math.min((o.radiusKm && o.kind !== 'star' ? o.radiusKm * 4.6 : o.radiusKm ? o.radiusKm * 7 : (o.viewKm ?? 1000) * 3.4) * room, 1e24)
     // Arrive on the sunlit side.
     const star = this.systemStar(o)?.position(t) ?? [0, 0, 0]
@@ -125,13 +137,18 @@ export class SpaceScene {
   }
 
   canGo(id: string) { return !!this.registry.get(id)?.position(this.clock.now()) }
+  /** Ids of the spacecraft drawn as solid shapes right now. */
+  get drawnCraft() { return [...this.crafts].filter(([, c]) => c.group.visible).map(([id]) => id) }
+  get drawnRoutes() { return [...this.journeys.keys()] }
   get drawnBodies() { return this.bodies.size }
-  goTo(id: string, instant = false, distanceKm?: number) {
+  goTo(id: string, instant = false, distanceKm?: number, pitch?: number) {
     const o = this.registry.get(id)
     const t = this.clock.now()
     if (!o || !o.position(t)) return
     const to = this.framing(o, t)
     if (distanceKm) to.distanceKm = distanceKm
+    if (pitch) to.pitch = pitch
+    if (distanceKm && distanceKm < craftKm(id) * 9) to.yaw += CRAFT[id].turn ?? 0
     if (instant) { this.view = to; this.focusId = id; this.trip = null; return }
     const gap = norm(sub(to.focus, this.view.focus))
     const span = Math.abs(Math.log10(Math.max(gap, to.distanceKm, this.view.distanceKm) / Math.min(to.distanceKm, this.view.distanceKm)))
@@ -226,7 +243,7 @@ export class SpaceScene {
     }
     if (this.layers.stars && sunKm > 0.02 * LY_KM && sunKm < 2e4 * LY_KM) for (const o of this.namedStars) set.add(o)
     if (this.layers.galaxies && sunKm > 1.5e4 * LY_KM) for (const o of this.farObjects) set.add(o)
-    return [...set]
+    return this.hiddenTypes.size ? [...set].filter((o) => !o.satType || !this.hiddenTypes.has(o.satType) || o.id === this.focusId || o.id === this.selectedId) : [...set]
   }
   near: SpaceObject[] = []
   namedStars: SpaceObject[] = []
@@ -284,6 +301,20 @@ export class SpaceScene {
       if (!b) { b = new BodyMesh(s.o); this.bodies.set(s.o.id, b); this.scene.add(b.group) }
       b.place(s.at, radiusKm / v.distanceKm, px, t)
     }
+    const earth = this.registry.get('earth')!.position(t)!
+    for (const c of this.crafts.values()) c.group.visible = false
+    for (const s of this.shown) {
+      const km = craftKm(s.o.id), px = km ? ((km / v.distanceKm) * focal) / norm(s.at) : 0
+      if (px < 5) continue
+      let c = this.crafts.get(s.o.id)
+      if (!c) { c = new CraftMesh(s.o); this.crafts.set(s.o.id, c); this.scene.add(c.group) }
+      c.place(s.at, v.distanceKm, t, earth)
+      if (c.ready) s.radiusPx = px / 2
+    }
+    for (const [id, c] of this.crafts) {
+      if (this.crafts.size <= 4) break
+      if (!c.group.visible) { this.scene.remove(c.group); c.dispose(); this.crafts.delete(id) }
+    }
     for (const [id, b] of this.bodies) {
       if (this.bodies.size <= 40) break
       if (!b.group.visible) { this.scene.remove(b.group); b.dispose(); this.bodies.delete(id) }
@@ -324,11 +355,19 @@ export class SpaceScene {
   }
 
   private placeOrbits(t: Date) {
-    const wanted = new Set<string>()
+    const wanted = new Set<string>(), routes = new Set<string>()
+    for (const { o } of this.shown) {
+      if (!o.journey || !(o.id === this.pathId || (this.layers.orbits && o.id === this.selectedId))) continue
+      routes.add(o.id)
+      let j = this.journeys.get(o.id)
+      if (!j) { j = new JourneyLines(o, (id) => this.registry.get(id)); this.journeys.set(o.id, j); this.scene.add(j.group) }
+      j.place(this.view, t)
+    }
+    for (const [id, j] of this.journeys) if (!routes.has(id)) { this.scene.remove(j.group); j.dispose(); this.journeys.delete(id) }
     for (const { o } of this.layers.orbits ? this.shown : []) {
       const parent = o.parentId ? this.registry.get(o.parentId) : undefined
       const strong = o.id === this.selectedId
-      if (!parent || o.kind === 'extragalactic' || (!strong && (o.importance < 0.25 || o.kind === 'station' || o.kind === 'probe' || o.id === 'hubble'))) continue
+      if (!parent || o.journey || o.kind === 'extragalactic' || (!strong && (o.importance < 0.25 || o.kind === 'station' || o.kind === 'probe' || o.id === 'hubble'))) continue
       wanted.add(o.id)
       let line = this.orbits.get(o.id)
       if (line?.stale(t)) { this.scene.remove(line.line); line.dispose(); line = undefined }
@@ -422,7 +461,7 @@ export class SpaceScene {
       if (c.pickable === false || c.cloud.opacity < 0.15) continue
       const { local, ids, points } = c.cloud, k = points.scale.x, o = points.position
       for (let n = 0; n < ids.length; n++) {
-        if (n === c.cloud.hiddenIndex || (local[n * 3] === 0 && local[n * 3 + 1] === 0)) continue
+        if (n === c.cloud.hiddenIndex || c.cloud.isOff(n) || (local[n * 3] === 0 && local[n * 3 + 1] === 0)) continue
         const s = this.project([o.x + local[n * 3] * k, o.y + local[n * 3 + 1] * k, o.z + local[n * 3 + 2] * k])
         if (Math.abs(s.x - x) < reach && Math.abs(s.y - y) < reach && !this.covered(s)) items.push({ id: ids[n], x: s.x, y: s.y, importance: 0.05 })
       }

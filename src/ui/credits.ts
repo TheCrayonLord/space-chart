@@ -3,6 +3,7 @@ import { h } from './dom'
 const CREDITS: [string, string, string, string][] = [
   ['Planet and Sun pictures', 'Solar System Scope, made smaller for the web', 'CC BY 4.0', 'https://www.solarsystemscope.com/textures/'],
   ['Moons, spacecraft, asteroids and comets', 'NASA JPL Solar System Dynamics', 'Public data', 'https://ssd.jpl.nasa.gov/'],
+  ['3D spacecraft', 'NASA 3D Resources, made smaller for the web. The Space Station’s colours were added', 'Free to use', 'https://github.com/nasa/NASA-3D-Resources'],
   ['Satellites', 'CelesTrak', 'Public data', 'https://celestrak.org/'],
   ['Planets of other stars', 'NASA Exoplanet Archive, operated by Caltech under contract with NASA', 'Public data', 'https://exoplanetarchive.ipac.caltech.edu/'],
   ['Stars', 'HYG database by David Nash, shortened', 'CC BY-SA 4.0', 'https://github.com/astronexus/HYG-Database'],

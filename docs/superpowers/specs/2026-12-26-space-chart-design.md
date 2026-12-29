@@ -91,3 +91,11 @@ Visual styling details, marker icons, wording of short interface messages.
 - Five improvements were added at the end: a ruler, a guided tour, a living Earth (clouds, city lights, air), spiral shapes for well-known galaxies (illustrations), and travel times.
 - Left out for lack of a usable orbit: Saturn's S/2009 S 1, Haumea's Hi'iaka and Namaka, and Makemake's MK 2.
 - Satellites are hidden at one hour a second and faster, and more than seven days from their tracking data.
+
+## Added 29 December 2026: sky, spacecraft, routes, filters
+
+- **Tonight's sky** always uses the real present, not the chart's clock. Night means the Sun is more than 6° below the horizon. Satellites are listed only when lit by the Sun in a dark sky.
+- **Satellite types** come from CelesTrak's lists, saved with the daily data; names sort the big networks. If a list cannot be fetched, the earlier one is kept.
+- **Spacecraft** are drawn at real size and fetched only when close. Shapes not from NASA, and the direction every craft faces, are labelled as illustration or guess.
+- **Routes** are JPL Horizons data thinned to a set error. Our planets come from a simpler formula and can be thousands of km from JPL's, so near a planet the craft's place *relative to that planet* is kept exact and eased in and out. Close to a planet a second, planet-centred line replaces the Sun-centred one, which is too coarse for the graphics card there.
+- **Replay** drives the clock itself and puts it back afterwards. With reduced motion it only steps between moments.

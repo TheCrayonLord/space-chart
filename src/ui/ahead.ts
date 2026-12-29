@@ -4,6 +4,7 @@ import { scale } from '../core/frames'
 import { groundPoint, inSunlight, nextPasses, type Place } from '../core/passes'
 import type { Fact, SpaceObject } from '../core/types'
 import { h } from './dom'
+import { createPlaceForm, savedPlace } from './place'
 
 const day = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
 const GIANTS = ['jupiter', 'saturn', 'uranus', 'neptune']
@@ -43,11 +44,6 @@ export function createAhead(o: SpaceObject, opt: AheadOptions) {
   return { el, tick }
 }
 
-const PLACE = 'space-chart-place'
-function savedPlace(): Place | null {
-  try { const p = JSON.parse(localStorage.getItem(PLACE) ?? 'null'); return p && valid(p) ? p : null } catch { return null }
-}
-const valid = (p: Place) => Number.isFinite(p.lat) && Number.isFinite(p.lon) && Math.abs(p.lat) <= 90 && Math.abs(p.lon) <= 180
 const time = (d: Date) => d.toLocaleString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })
 
 /** The same for a satellite: where it is over Earth, and when it next crosses your sky. */
@@ -56,27 +52,11 @@ function createPasses(o: SpaceObject, at: NonNullable<SpaceObject['aroundEarth']
   const sunAt = (t: Date) => scale(earth.position(t)!, -1)
   let place = savedPlace(), from = 0, until = 0, made = -1e9
   const now = h('dl', { class: 'facts' }), dates = h('div', { class: 'dates' }), say = h('p', { class: 'note', role: 'status' })
-  const field = (label: string, max: number, value?: number) => h('input', { type: 'number', step: 'any', min: String(-max), max: String(max), value: value === undefined ? '' : String(value), required: true })
-  const lat = field('Latitude', 90, place?.lat), lon = field('Longitude', 180, place?.lon)
   const use = (p: Place) => {
     place = p
-    try { localStorage.setItem(PLACE, JSON.stringify(p)) } catch { /* private browsing: fine without it */ }
     made = -1e9; from = Infinity; tick()
   }
-  const find = () => {
-    const no = () => { say.textContent = 'Your device did not share a location. You can type your latitude and longitude instead.' }
-    if (!navigator.geolocation) { no(); return }
-    say.textContent = 'Finding your location…'
-    navigator.geolocation.getCurrentPosition((g) => {
-      const p = { lat: Number(g.coords.latitude.toFixed(2)), lon: Number(g.coords.longitude.toFixed(2)) }
-      lat.value = String(p.lat); lon.value = String(p.lon); use(p)
-    }, no, { timeout: 10000, maximumAge: 600000 })
-  }
-  const form = h('form', { class: 'place', onsubmit: (e: Event) => {
-    e.preventDefault()
-    const p = { lat: Number(lat.value), lon: Number(lon.value) }
-    if (valid(p)) use(p)
-  } }, h('div', { class: 'pair' }, h('label', {}, 'Latitude', lat), h('label', {}, 'Longitude', lon)), h('div', { class: 'pair' }, h('button', { type: 'submit', class: 'quiet' }, 'Show passes'), h('button', { type: 'button', class: 'quiet', onclick: find }, 'Use my location')))
+  const form = createPlaceForm('Show passes', use, (t) => { say.textContent = t })
   const jump = (d: Date, realTime = false) => { opt.setDate(d, realTime); tick() }
 
   function tick() {

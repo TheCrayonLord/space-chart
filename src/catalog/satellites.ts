@@ -5,10 +5,11 @@ import { formatNumber } from '../core/units'
 import { helio } from './solar'
 import { Body } from 'astronomy-engine'
 import { epochMs, frameFor, propagateTo, toSatrec, type OmmRecord } from './satellite-math'
+import { SAT_TYPES, sorter, type Groups } from './satellite-groups'
 export type { OmmRecord } from './satellite-math'
 
-export interface PackedSatellites { generated: string; rows: (string | number)[][] }
-export interface SatelliteSet { epoch: Date; records: OmmRecord[]; origin: 'saved' | 'live' }
+export interface PackedSatellites { generated: string; rows: (string | number)[][]; groups?: Groups }
+export interface SatelliteSet { epoch: Date; records: OmmRecord[]; origin: 'saved' | 'live'; groups?: Groups }
 
 const FIELDS = ['OBJECT_NAME', 'NORAD_CAT_ID', 'OBJECT_ID', 'EPOCH', 'MEAN_MOTION', 'ECCENTRICITY', 'INCLINATION',
   'RA_OF_ASC_NODE', 'ARG_OF_PERICENTER', 'MEAN_ANOMALY', 'BSTAR', 'MEAN_MOTION_DOT', 'MEAN_MOTION_DDOT'] as const
@@ -35,14 +36,14 @@ export async function loadSatellites(now: Date, fetchFn: typeof fetch = fetch): 
   const res = await fetchFn(`${import.meta.env?.BASE_URL ?? '/'}data/satellites.json`)
   if (!res.ok) throw new Error('Saved satellite data is missing')
   const saved = (await res.json()) as PackedSatellites
-  const savedSet: SatelliteSet = { epoch: new Date(saved.generated), records: unpack(saved), origin: 'saved' }
+  const savedSet: SatelliteSet = { epoch: new Date(saved.generated), records: unpack(saved), origin: 'saved', groups: saved.groups }
   if (now.getTime() - savedSet.epoch.getTime() <= SAVED_FRESH_MS) return savedSet
   if (live && Math.abs(now.getTime() - live.at) < LIVE_REUSE_MS) return live.set
   const stored = await readStored(now)
-  if (stored) { live = stored; return stored.set }
+  if (stored) { live = { at: stored.at, set: { ...stored.set, groups: saved.groups } }; return live.set }
   try {
     const records = await fetchLive(fetchFn)
-    live = { at: now.getTime(), set: { epoch: now, records, origin: 'live' } }
+    live = { at: now.getTime(), set: { epoch: now, records, origin: 'live', groups: saved.groups } }
     void writeStored({ generated: now.toISOString(), rows: pack(records) })
     return live.set
   } catch (e) {
@@ -89,16 +90,19 @@ export function launchYear(objectId: string): string | null {
   return /^(\d{4})-\d{3}/.exec(objectId)?.[1] ?? null
 }
 
-export function satelliteObjects(records: OmmRecord[], accessed = new Date().toISOString().slice(0, 10)): SpaceObject[] {
+export function satelliteObjects(records: OmmRecord[], accessed = new Date().toISOString().slice(0, 10), groups: Groups = {}): SpaceObject[] {
+  const sort = sorter(groups)
   return records.map((r): SpaceObject => {
     const k = KNOWN[r.NORAD_CAT_ID]
+    const type = SAT_TYPES.find((x) => x.id === (r.NORAD_CAT_ID === 20580 ? 'science' : sort(r)))!
     return {
       id: satelliteId(r.NORAD_CAT_ID), name: k?.name ?? r.OBJECT_NAME, aliases: k?.aliases, kind: k?.kind ?? 'satellite', parentId: 'earth',
-      importance: k?.importance ?? 0.05, color: k ? '#ffffff' : '#7fd4ff', viewKm: 500, orbitPeriodDays: 1 / r.MEAN_MOTION,
+      importance: k?.importance ?? 0.05, color: type.color, satType: type.id, viewKm: 500, orbitPeriodDays: 1 / r.MEAN_MOTION,
       aroundEarth: (t) => satellitePosition(r, t),
       position: (t) => { const p = satellitePosition(r, t); return p && add(helio(Body.Earth, t), p) },
       get facts(): Fact[] {
         return [
+          { label: 'Purpose', value: type.one },
           { label: 'Launch year', value: launchYear(r.OBJECT_ID) ?? 'Not known' },
           { label: 'Circles Earth every', value: `${formatNumber(1440 / r.MEAN_MOTION)} minutes` },
           { label: 'Orbit tilt', value: `${r.INCLINATION.toFixed(1)}°` },

@@ -3,6 +3,7 @@ import type { Elements, Vec3 } from './types'
 const RAD = Math.PI / 180
 /** Dynamical time runs about 69 s ahead of UTC, which is what JPL epochs use. */
 export const dateToJd = (t: Date) => (t.getTime() + 69184) / 86400000 + 2440587.5
+export const jdToDate = (jd: number) => new Date((jd - 2440587.5) * 86400000 - 69184)
 
 function eccentricAnomaly(e: number, maDeg: number): number {
   const m = ((((maDeg % 360) + 360) % 360)) * RAD

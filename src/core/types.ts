@@ -1,3 +1,5 @@
+import type { SatType } from '../catalog/satellite-groups'
+
 export type Vec3 = [number, number, number]
 export type Kind =
   | 'star' | 'planet' | 'dwarf' | 'moon' | 'station' | 'satellite' | 'probe' | 'exoplanet' | 'asteroid' | 'comet' | 'exomoon' | 'galaxy' | 'extragalactic'
@@ -18,6 +20,8 @@ export interface SpaceObject {
   position(t: Date): Vec3 | null
   /** Satellites only: position measured from Earth's centre. */
   aroundEarth?: (t: Date) => Vec3 | null
+  /** Satellites only: what it is for. */
+  satType?: SatType
   orbitPeriodDays?: number
   /** Radius that frames the object nicely when it has no known size (km). */
   viewKm?: number
@@ -27,6 +31,10 @@ export interface SpaceObject {
   /** Orbit shape, when known in closed form, for drawing smooth paths. */
   elements?: Elements
   conic?: { q: number; e: number; i: number; om: number; w: number; tp: number }
+  /** Spacecraft: the whole trip from launch, and when it was near a planet. */
+  journey?: { track: { jd: number[]; pos: Vec3[]; vel: Vec3[] }; near: { body: string; from: number; to: number; at: number; km: number }[] }
+  /** When that trip was downloaded, because plans change. */
+  routeDate?: string
   magnitude?: number
   accuracyNote?: string
   status?: string
